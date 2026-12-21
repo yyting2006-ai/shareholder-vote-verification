@@ -1,0 +1,395 @@
+{
+  "VEEV-2026-06-18-018796": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "VEEV-2025-06-23-017353": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "MRNA-2025-11-13-000062": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "CME-2026-06-10-020500": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "FLEX-2026-11-05-413189": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "DASH-2026-08-11-000018": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "FOX-2026-10-14-062480": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "KKR-2026-05-29-007164": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "KKR-2026-05-28-007164": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "KKR-2026-04-24-007164": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "BEN-2025-02-07-050019": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "RKT-2026-06-10-000056": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "RKT-2025-06-17-000071": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "APP-2025-06-09-000041": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "DDOG-2026-04-22-079146": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "CRH-2026-05-21-021560": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "ECHO-2025-05-06-003470": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "CHTR-2025-04-25-008627": {
+    "exclude": "No applicable annual advisory pay tally in this meeting return."
+  },
+  "PSX-2025-05-28-000972": {
+    "exclude": "Dissident proxy for the same Phillips 66 meeting. Use the company proxy."
+  },
+  "DDOG-2026-06-16-079146": {
+    "exclude": "Datadog special-meeting proxy incorrectly paired to the annual return. Use the annual proxy."
+  },
+  "CVNA-2025-05-06-000105": {
+    "exclude": "Non-integer voting weights in one or both vote counts."
+  },
+  "EW-2025-05-08-000013": {
+    "exclude": "Non-integer voting weights in one or both vote counts."
+  },
+  "MOS-2026-05-29-000061": {
+    "exclude": "No common exact date in the proxy and report. The proxy shows May 28 and the original report is dated May 29."
+  },
+  "TT-2026-06-05-026679": {
+    "date": "2026-06-04",
+    "note": "The date in the 8-K cover is printed in numeric month/day/year format and agrees with the proxy and form date."
+  },
+  "TT-2025-06-06-000114": {
+    "date": "2025-06-05",
+    "note": "The date in the 8-K cover is printed in numeric month/day/year format and agrees with the proxy and form date."
+  },
+  "NVR-2026-05-08-000029": {
+    "counts": [
+      2356887,
+      84062
+    ],
+    "note": "Use the second cell even though it is under 100,000. The last is a broker non-vote.",
+    "proxy_span": [
+      166663,
+      167069
+    ]
+  },
+  "IVZ-2026-05-22-140019": {
+    "counts": [
+      339412197,
+      4992802
+    ],
+    "note": "The broker non-vote count precedes the table. Use the first two columns."
+  },
+  "IVZ-2025-05-27-066755": {
+    "counts": [
+      307275572,
+      11943264
+    ],
+    "note": "The broker non-vote count precedes the table. Use the first two columns."
+  },
+  "CME-2026-05-19-020500": {
+    "counts": [
+      259576112,
+      34530288
+    ],
+    "note": "The broker non-vote count precedes the FOR and AGAINST row."
+  },
+  "GWW-2026-05-01-025575": {
+    "counts": [
+      35714133,
+      1299429
+    ],
+    "note": "The first count measures attendance. Read the votes cast for and against in the sentence."
+  },
+  "GWW-2025-05-05-021496": {
+    "counts": [
+      38660828,
+      1786810
+    ],
+    "note": "The first count measures attendance. Read the votes cast for and against in the sentence."
+  },
+  "PSX-2025-05-28-000088": {
+    "proxy_span": [
+      183567,
+      183837
+    ]
+  },
+  "IBKR-2026-04-29-000066": {
+    "proxy_span": [
+      140728,
+      140930
+    ]
+  },
+  "FAST-2026-04-24-000017": {
+    "proxy_span": [
+      106396,
+      106661
+    ]
+  },
+  "ALLE-2026-06-09-044597": {
+    "proxy_span": [
+      110329,
+      110629
+    ]
+  },
+  "NVR-2025-05-07-000042": {
+    "proxy_span": [
+      167342,
+      167752
+    ]
+  },
+  "ALL-2026-05-27-000063": {
+    "proxy_span": [
+      121908,
+      122240
+    ]
+  },
+  "CB-2026-05-22-039513": {
+    "proxy_span": [
+      161081,
+      161302
+    ]
+  },
+  "CB-2025-05-16-030554": {
+    "proxy_span": [
+      9459,
+      9554
+    ]
+  },
+  "PGR-2026-05-12-000099": {
+    "proxy_span": [
+      253126,
+      253598
+    ]
+  },
+  "PGR-2025-05-13-000018": {
+    "proxy_span": [
+      245882,
+      246370
+    ]
+  },
+  "RMD-2026-11-19-000080": {
+    "proxy_span": [
+      134881,
+      135144
+    ]
+  },
+  "RMD-2025-11-20-000079": {
+    "proxy_span": [
+      145019,
+      145396
+    ]
+  },
+  "NI-2026-05-12-011851": {
+    "proxy_span": [
+      199465,
+      199761
+    ]
+  },
+  "NI-2025-05-13-011195": {
+    "proxy_span": [
+      197844,
+      198186
+    ]
+  },
+  "ES-2025-05-01-026671": {
+    "proxy_span": [
+      291918,
+      292386
+    ]
+  },
+  "YUM-2026-05-19-142078": {
+    "proxy_span": [
+      91001,
+      91515
+    ]
+  },
+  "YUM-2025-05-20-051113": {
+    "proxy_span": [
+      93334,
+      93862
+    ]
+  },
+  "AOS-2026-04-17-089938": {
+    "proxy_span": [
+      212868,
+      213403
+    ]
+  },
+  "AOS-2025-04-14-037641": {
+    "proxy_span": [
+      198132,
+      198655
+    ]
+  },
+  "TDG-2026-03-05-000009": {
+    "proxy_span": [
+      207006,
+      209427
+    ]
+  },
+  "TDG-2025-03-07-000007": {
+    "proxy_span": [
+      210992,
+      214825
+    ]
+  },
+  "CHRW-2026-05-11-000011": {
+    "proxy_span": [
+      251253,
+      251817
+    ]
+  },
+  "FFIV-2026-03-13-000012": {
+    "proxy_span": [
+      256946,
+      257261
+    ]
+  },
+  "WRB-2025-06-13-096949": {
+    "proxy_span": [
+      59044,
+      59418
+    ]
+  },
+  "ROST-2026-05-27-000013": {
+    "proxy_span": [
+      116562,
+      116886
+    ]
+  },
+  "FIX-2026-05-21-000245": {
+    "proxy_span": [
+      96438,
+      96719
+    ]
+  },
+  "FIX-2025-05-22-000407": {
+    "proxy_span": [
+      95075,
+      95353
+    ]
+  },
+  "DDOG-2026-06-16-028118": {
+    "proxy_span": [
+      21577,
+      21851
+    ]
+  },
+  "DDOG-2025-06-05-000108": {
+    "proxy_span": [
+      22144,
+      22438
+    ]
+  },
+  "MET-2025-06-20-000126": {
+    "proxy_span": [
+      20889,
+      21134
+    ]
+  },
+  "TRV-2026-05-22-000103": {
+    "proxy_span": [
+      12369,
+      12487
+    ]
+  },
+  "TRV-2025-05-23-000019": {
+    "proxy_span": [
+      12800,
+      12917
+    ]
+  },
+  "REGN-2026-06-17-000340": {
+    "proxy_span": [
+      347484,
+      347768
+    ]
+  },
+  "SYK-2025-05-13-000051": {
+    "proxy_span": [
+      94622,
+      94927
+    ]
+  },
+  "SOLV-2026-05-20-000017": {
+    "proxy_span": [
+      18033,
+      18234
+    ]
+  },
+  "SOLV-2025-05-02-000038": {
+    "proxy_span": [
+      93665,
+      93947
+    ]
+  },
+  "ALLE-2025-06-09-036159": {
+    "proxy_span": [
+      111946,
+      112168
+    ]
+  },
+  "TJX-2026-06-11-000015": {
+    "proxy_span": [
+      21320,
+      21669
+    ]
+  },
+  "TJX-2025-06-13-000024": {
+    "proxy_span": [
+      21062,
+      21411
+    ]
+  },
+  "HIG-2025-05-22-000040": {
+    "proxy_span": [
+      107795,
+      108126
+    ]
+  },
+  "EFX-2026-05-13-127556": {
+    "proxy_span": [
+      54905,
+      55059
+    ]
+  },
+  "HPQ-2026-04-21-000015": {
+    "proxy_span": [
+      124109,
+      124326
+    ]
+  },
+  "HPQ-2025-04-17-000014": {
+    "proxy_span": [
+      137907,
+      138077
+    ]
+  },
+  "MSCI-2026-04-23-000023": {
+    "proxy_span": [
+      167903,
+      168079
+    ]
+  },
+  "MET-2026-06-22-000026": {
+    "proxy_span": [
+      16727,
+      16896
+    ]
+  }
+}

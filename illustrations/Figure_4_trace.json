@@ -1,0 +1,135 @@
+{
+  "source": "3f446745338c34122e8cf1e11bcd0c1cb800b766de7bf6182e304c592ae9c5d8",
+  "svg": "4ce95e34ae12848039769006f383caede85aa7f46e94290066b196e4f441d06e",
+  "pdf": "efb49d1b8bf92a5501a10a531387d6b61d1e84403782b293e5784a103a6556e5",
+  "originalPixels": [
+    1729,
+    910
+  ],
+  "publicationWidth": 468,
+  "contours": 306,
+  "beziers": 9952,
+  "meanAbsoluteRGB": 0.005363713428899017,
+  "blackPixelMAE": 0.03197729181830041,
+  "inkIntersectionOverUnion": 0.9844664503065103,
+  "pixelsOver90": 10,
+  "regionCount": 29,
+  "groups": [
+    [
+      "source-ground",
+      1
+    ],
+    [
+      "first-fold-hairline",
+      1
+    ],
+    [
+      "case-file",
+      8
+    ],
+    [
+      "gaps",
+      19
+    ],
+    [
+      "alerts",
+      15
+    ],
+    [
+      "main-fork",
+      2
+    ],
+    [
+      "common-action",
+      17
+    ],
+    [
+      "uniform-draw",
+      15
+    ],
+    [
+      "left-branches",
+      1
+    ],
+    [
+      "right-branches",
+      1
+    ],
+    [
+      "papers",
+      7
+    ],
+    [
+      "verify",
+      13
+    ],
+    [
+      "folder",
+      4
+    ],
+    [
+      "lottery",
+      15
+    ],
+    [
+      "agreed",
+      13
+    ],
+    [
+      "checks-left",
+      9
+    ],
+    [
+      "unchecked",
+      15
+    ],
+    [
+      "checks-right",
+      9
+    ],
+    [
+      "automatic-two",
+      22
+    ],
+    [
+      "found",
+      16
+    ],
+    [
+      "automatic-zero",
+      23
+    ],
+    [
+      "random",
+      19
+    ],
+    [
+      "left-brace",
+      1
+    ],
+    [
+      "right-brace",
+      1
+    ],
+    [
+      "flag-left",
+      3
+    ],
+    [
+      "flag-right",
+      3
+    ],
+    [
+      "expected",
+      29
+    ],
+    [
+      "teal-check",
+      1
+    ],
+    [
+      "retained",
+      23
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-17T14:28:00.876573+00:00",
+  "files": {
+    "protocol/funds.md": "153a31754a2cc5ad42d117da8fdc92b844154f1ddcd5b0409a9cddfe2552cab5",
+    "funds/receipts.csv": "0f374797f523b8662a4c7a57be410ee58a3956f2f8db3721a465e0f023f1bd0d",
+    "funds/matched.csv": "41cf2a106d9af610242117a3a5c1737d83b939c2ff37acf455ec354d43136f4d",
+    "funds/review.csv": "e191c708868523ecc215933fdad0c3d97fd51cd356cb692e560ae165b52e62a7",
+    "code/funds_link.py": "0008be47669a04bd7b0df6946121315542cf945603f06f4b7291f2b09347ebc8",
+    "code/funds_collect.py": "0510f3908cda01a6ac6540098ab960807ace3289aa993f8b2d7458671c32bbeb",
+    "code/funds_read.py": "6306348256e039bec84eecf5c63004b7005a80c81d12bc58667f3daef62aadc5",
+    "code/gaps.py": "d3deef1a731daa5b6440fde1a7f757f813c27696b9ccb6f6a8089c4af8c7025d",
+    "protocol/pricing.md": "d9277a4f517c9941faa0cbabb7a9e0c9f96fff3419f6ef2ac954bc0f36383810"
+  }
+}

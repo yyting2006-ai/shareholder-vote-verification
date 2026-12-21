@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-17T14:35:17.347836+00:00",
+  "files": {
+    "protocol/reserve.md": "1d3340955ab19d68e2ca04d6a46fe99394a368aefac18165a49a7eab852793b0",
+    "reserve/frame.csv": "afc903467d9b5db3a93fa14d5ba22a339550b43addc99206e3838e391989737e",
+    "code/resolve.py": "5c41deb53c701eabc281143bf42f5b8f6bae6868cfa34e61c7c9f4ab1e6dceca",
+    "code/reserve_collect.py": "4ec63798a8e7936b48b6737c0366fb8a7adca0c57152fe6546b77d8437e5daee",
+    "code/readout.py": "c569ffea0d1502aafbad3136b9eb21d3b79f42c866aeb624969ef5ffb00e2d08",
+    "code/external_read.py": "ac7ed6990863a834b987f91bd3a4e06408a8db27853a71be17172383bfbb899e",
+    "code/external_verify.py": "f6b2cf8f0771f73e2b86c6910c10eda69b0fcff8390387a762177f85f7924b06",
+    "code/decisions.py": "c2d25d4e12eb7fdef171ce6902c25697b327a03dbeb24d4c16db811de79bccc5",
+    "code/generate.py": "463918ba593aa71ab9c9712eefa5f419f99a5546ed5249a7ad4e7b23e3e5cd40"
+  }
+}

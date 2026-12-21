@@ -1,0 +1,654 @@
+{
+  "status": "Completed records in the released evaluation",
+  "platform": "Windows 11 x64",
+  "processor": "AMD Ryzen 9 9955HX",
+  "accelerator": "NVIDIA GeForce RTX 5070 Laptop GPU (8 GB)",
+  "python": "3.11.9",
+  "engine": "llama.cpp b10229 (c745be2a2)",
+  "generation": "Greedy, seed 20261217. Limits 96 structured, 64 count-only, 32 decision-only. Q8_0 K/V. Six CPU threads, one server at a time.",
+  "placement": "The layer argument requests offload and is not a measurement of actual placement. Placement was adjusted on a shared workstation. Requests resumed by hash. Timing is for provenance only.",
+  "checkpoint": "Primary Llama run resumed after 3904 saved short queries with a different layer limit. First 3904 lines verified against the saved prefix.",
+  "prefix_sha256": "5e1cc50e847cbd24c502071e66aecacc54af49981dc5aa05d593573a81825470",
+  "groups": [
+    {
+      "stage": "predictions",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 5084,
+      "first_completed": "2026-12-17T13:58:49.200689+00:00",
+      "last_completed": "2026-12-17T14:26:06.483526+00:00",
+      "max_total_tokens": 425,
+      "stop_reasons": {
+        "stop": 5084
+      }
+    },
+    {
+      "stage": "predictions",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 966,
+      "first_completed": "2026-12-17T14:26:55.512998+00:00",
+      "last_completed": "2026-12-17T14:42:03.480001+00:00",
+      "max_total_tokens": 2505,
+      "stop_reasons": {
+        "stop": 966
+      }
+    },
+    {
+      "stage": "predictions",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 93,
+      "first_completed": "2026-12-17T14:43:24.550556+00:00",
+      "last_completed": "2026-12-17T14:45:53.002970+00:00",
+      "max_total_tokens": 3050,
+      "stop_reasons": {
+        "stop": 93
+      }
+    },
+    {
+      "stage": "predictions",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 5084,
+      "first_completed": "2026-12-17T14:47:44.160174+00:00",
+      "last_completed": "2026-12-17T15:08:22.484780+00:00",
+      "max_total_tokens": 379,
+      "stop_reasons": {
+        "stop": 5084
+      }
+    },
+    {
+      "stage": "predictions",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 966,
+      "first_completed": "2026-12-17T15:10:15.337822+00:00",
+      "last_completed": "2026-12-17T15:20:57.766995+00:00",
+      "max_total_tokens": 1829,
+      "stop_reasons": {
+        "stop": 966
+      }
+    },
+    {
+      "stage": "predictions",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 93,
+      "first_completed": "2026-12-17T15:22:32.431702+00:00",
+      "last_completed": "2026-12-17T15:24:31.819232+00:00",
+      "max_total_tokens": 2628,
+      "stop_reasons": {
+        "stop": 93
+      }
+    },
+    {
+      "stage": "predictions",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 3904,
+      "first_completed": "2026-12-17T15:26:12.417957+00:00",
+      "last_completed": "2026-12-17T15:57:57.432646+00:00",
+      "max_total_tokens": 390,
+      "stop_reasons": {
+        "stop": 3904
+      }
+    },
+    {
+      "stage": "predictions",
+      "model": "llama",
+      "requested_gpu_layers": "26",
+      "planned_slots": 8,
+      "requests": 1180,
+      "first_completed": "2026-12-17T16:00:40.431755+00:00",
+      "last_completed": "2026-12-17T16:38:34.566131+00:00",
+      "max_total_tokens": 388,
+      "stop_reasons": {
+        "stop": 1180
+      }
+    },
+    {
+      "stage": "predictions",
+      "model": "llama",
+      "requested_gpu_layers": "26",
+      "planned_slots": 2,
+      "requests": 966,
+      "first_completed": "2026-12-17T16:40:23.801355+00:00",
+      "last_completed": "2026-12-17T17:21:22.543277+00:00",
+      "max_total_tokens": 1867,
+      "stop_reasons": {
+        "stop": 966
+      }
+    },
+    {
+      "stage": "predictions",
+      "model": "llama",
+      "requested_gpu_layers": "26",
+      "planned_slots": 1,
+      "requests": 93,
+      "first_completed": "2026-12-17T17:22:32.827059+00:00",
+      "last_completed": "2026-12-17T17:27:32.939631+00:00",
+      "max_total_tokens": 2658,
+      "stop_reasons": {
+        "stop": 93
+      }
+    },
+    {
+      "stage": "external",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 183,
+      "first_completed": "2026-12-17T17:28:54.746171+00:00",
+      "last_completed": "2026-12-17T17:31:31.239957+00:00",
+      "max_total_tokens": 2290,
+      "stop_reasons": {
+        "stop": 183
+      }
+    },
+    {
+      "stage": "external",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 7,
+      "first_completed": "2026-12-17T17:32:50.626592+00:00",
+      "last_completed": "2026-12-17T17:32:59.375123+00:00",
+      "max_total_tokens": 3454,
+      "stop_reasons": {
+        "stop": 7
+      }
+    },
+    {
+      "stage": "external",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 183,
+      "first_completed": "2026-12-17T17:43:01.140246+00:00",
+      "last_completed": "2026-12-17T17:44:38.868483+00:00",
+      "max_total_tokens": 1700,
+      "stop_reasons": {
+        "stop": 183
+      }
+    },
+    {
+      "stage": "external",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 7,
+      "first_completed": "2026-12-17T17:45:50.590551+00:00",
+      "last_completed": "2026-12-17T17:45:56.693560+00:00",
+      "max_total_tokens": 2774,
+      "stop_reasons": {
+        "stop": 7
+      }
+    },
+    {
+      "stage": "external",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 183,
+      "first_completed": "2026-12-17T17:54:16.107828+00:00",
+      "last_completed": "2026-12-17T17:56:54.079860+00:00",
+      "max_total_tokens": 1727,
+      "stop_reasons": {
+        "stop": 183
+      }
+    },
+    {
+      "stage": "external",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 7,
+      "first_completed": "2026-12-17T17:57:59.025302+00:00",
+      "last_completed": "2026-12-17T17:58:09.480585+00:00",
+      "max_total_tokens": 2797,
+      "stop_reasons": {
+        "stop": 7
+      }
+    },
+    {
+      "stage": "sensitivity",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 652,
+      "first_completed": "2026-12-17T17:34:07.398487+00:00",
+      "last_completed": "2026-12-17T17:35:21.746881+00:00",
+      "max_total_tokens": 326,
+      "stop_reasons": {
+        "stop": 652
+      }
+    },
+    {
+      "stage": "sensitivity",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 352,
+      "first_completed": "2026-12-17T17:36:26.157964+00:00",
+      "last_completed": "2026-12-17T17:40:18.108178+00:00",
+      "max_total_tokens": 2252,
+      "stop_reasons": {
+        "stop": 352
+      }
+    },
+    {
+      "stage": "sensitivity",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 23,
+      "first_completed": "2026-12-17T17:41:21.924849+00:00",
+      "last_completed": "2026-12-17T17:41:47.457752+00:00",
+      "max_total_tokens": 2848,
+      "stop_reasons": {
+        "stop": 23
+      }
+    },
+    {
+      "stage": "sensitivity",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 652,
+      "first_completed": "2026-12-17T17:47:16.837113+00:00",
+      "last_completed": "2026-12-17T17:48:11.327262+00:00",
+      "max_total_tokens": 309,
+      "stop_reasons": {
+        "stop": 652
+      }
+    },
+    {
+      "stage": "sensitivity",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 352,
+      "first_completed": "2026-12-17T17:49:22.932339+00:00",
+      "last_completed": "2026-12-17T17:51:35.015693+00:00",
+      "max_total_tokens": 1635,
+      "stop_reasons": {
+        "stop": 348,
+        "length": 4
+      }
+    },
+    {
+      "stage": "sensitivity",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 23,
+      "first_completed": "2026-12-17T17:52:46.380604+00:00",
+      "last_completed": "2026-12-17T17:53:10.895609+00:00",
+      "max_total_tokens": 2208,
+      "stop_reasons": {
+        "stop": 22,
+        "length": 1
+      }
+    },
+    {
+      "stage": "sensitivity",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 652,
+      "first_completed": "2026-12-17T17:59:21.948780+00:00",
+      "last_completed": "2026-12-17T18:01:21.893587+00:00",
+      "max_total_tokens": 319,
+      "stop_reasons": {
+        "stop": 652
+      }
+    },
+    {
+      "stage": "sensitivity",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 352,
+      "first_completed": "2026-12-17T18:02:27.564968+00:00",
+      "last_completed": "2026-12-17T18:06:34.050753+00:00",
+      "max_total_tokens": 1651,
+      "stop_reasons": {
+        "stop": 352
+      }
+    },
+    {
+      "stage": "sensitivity",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 23,
+      "first_completed": "2026-12-17T18:07:42.489181+00:00",
+      "last_completed": "2026-12-17T18:08:10.452748+00:00",
+      "max_total_tokens": 2230,
+      "stop_reasons": {
+        "stop": 23
+      }
+    },
+    {
+      "stage": "intervention",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 1271,
+      "first_completed": "2026-12-17T18:09:31.993090+00:00",
+      "last_completed": "2026-12-17T18:15:32.598825+00:00",
+      "max_total_tokens": 424,
+      "stop_reasons": {
+        "stop": 1271
+      }
+    },
+    {
+      "stage": "intervention",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 1159,
+      "first_completed": "2026-12-17T18:16:37.079820+00:00",
+      "last_completed": "2026-12-17T18:32:51.836458+00:00",
+      "max_total_tokens": 2504,
+      "stop_reasons": {
+        "stop": 1159
+      }
+    },
+    {
+      "stage": "intervention",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 112,
+      "first_completed": "2026-12-17T18:34:16.330075+00:00",
+      "last_completed": "2026-12-17T18:42:03.913639+00:00",
+      "max_total_tokens": 3049,
+      "stop_reasons": {
+        "stop": 112
+      }
+    },
+    {
+      "stage": "intervention",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 1271,
+      "first_completed": "2026-12-17T18:44:44.136956+00:00",
+      "last_completed": "2026-12-17T18:49:33.166670+00:00",
+      "max_total_tokens": 378,
+      "stop_reasons": {
+        "stop": 1271
+      }
+    },
+    {
+      "stage": "intervention",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 1159,
+      "first_completed": "2026-12-17T18:51:24.530647+00:00",
+      "last_completed": "2026-12-17T19:30:12.317123+00:00",
+      "max_total_tokens": 1830,
+      "stop_reasons": {
+        "stop": 1159
+      }
+    },
+    {
+      "stage": "intervention",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 112,
+      "first_completed": "2026-12-17T19:31:51.541189+00:00",
+      "last_completed": "2026-12-17T19:39:37.035511+00:00",
+      "max_total_tokens": 2628,
+      "stop_reasons": {
+        "stop": 112
+      }
+    },
+    {
+      "stage": "intervention",
+      "model": "llama",
+      "requested_gpu_layers": "15",
+      "planned_slots": 8,
+      "requests": 1271,
+      "first_completed": "2026-12-17T19:41:30.299401+00:00",
+      "last_completed": "2026-12-17T20:42:32.933386+00:00",
+      "max_total_tokens": 389,
+      "stop_reasons": {
+        "stop": 1271
+      }
+    },
+    {
+      "stage": "intervention",
+      "model": "llama",
+      "requested_gpu_layers": "15",
+      "planned_slots": 2,
+      "requests": 1159,
+      "first_completed": "2026-12-17T20:44:01.459603+00:00",
+      "last_completed": "2026-12-17T22:21:23.538157+00:00",
+      "max_total_tokens": 1867,
+      "stop_reasons": {
+        "stop": 1159
+      }
+    },
+    {
+      "stage": "intervention",
+      "model": "llama",
+      "requested_gpu_layers": "15",
+      "planned_slots": 1,
+      "requests": 112,
+      "first_completed": "2026-12-17T22:22:57.092567+00:00",
+      "last_completed": "2026-12-17T22:35:29.988022+00:00",
+      "max_total_tokens": 2658,
+      "stop_reasons": {
+        "stop": 112
+      }
+    },
+    {
+      "stage": "reserve",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 370,
+      "first_completed": "2026-12-17T22:36:55.239472+00:00",
+      "last_completed": "2026-12-17T22:41:31.303723+00:00",
+      "max_total_tokens": 2316,
+      "stop_reasons": {
+        "stop": 370
+      }
+    },
+    {
+      "stage": "reserve",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 6,
+      "first_completed": "2026-12-17T22:42:50.403771+00:00",
+      "last_completed": "2026-12-17T22:42:58.108208+00:00",
+      "max_total_tokens": 4312,
+      "stop_reasons": {
+        "stop": 6
+      }
+    },
+    {
+      "stage": "reserve",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 370,
+      "first_completed": "2026-12-17T22:44:28.141689+00:00",
+      "last_completed": "2026-12-17T22:47:58.874201+00:00",
+      "max_total_tokens": 1774,
+      "stop_reasons": {
+        "stop": 370
+      }
+    },
+    {
+      "stage": "reserve",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 6,
+      "first_completed": "2026-12-17T22:49:27.202898+00:00",
+      "last_completed": "2026-12-17T22:49:32.891804+00:00",
+      "max_total_tokens": 3901,
+      "stop_reasons": {
+        "stop": 6
+      }
+    },
+    {
+      "stage": "reserve",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 370,
+      "first_completed": "2026-12-17T22:50:54.491127+00:00",
+      "last_completed": "2026-12-17T22:56:39.887326+00:00",
+      "max_total_tokens": 1791,
+      "stop_reasons": {
+        "stop": 370
+      }
+    },
+    {
+      "stage": "reserve",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 6,
+      "first_completed": "2026-12-17T22:57:55.832324+00:00",
+      "last_completed": "2026-12-17T22:58:05.496727+00:00",
+      "max_total_tokens": 3936,
+      "stop_reasons": {
+        "stop": 6
+      }
+    },
+    {
+      "stage": "decision",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 1125,
+      "first_completed": "2026-12-17T22:59:20.118962+00:00",
+      "last_completed": "2026-12-17T23:02:58.959822+00:00",
+      "max_total_tokens": 144,
+      "stop_reasons": {
+        "stop": 1125
+      }
+    },
+    {
+      "stage": "decision",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 1125,
+      "first_completed": "2026-12-17T23:04:27.285017+00:00",
+      "last_completed": "2026-12-17T23:11:27.176531+00:00",
+      "max_total_tokens": 127,
+      "stop_reasons": {
+        "stop": 1024,
+        "length": 101
+      }
+    },
+    {
+      "stage": "decision",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 8,
+      "requests": 1125,
+      "first_completed": "2026-12-17T23:12:56.037235+00:00",
+      "last_completed": "2026-12-17T23:18:58.032382+00:00",
+      "max_total_tokens": 137,
+      "stop_reasons": {
+        "stop": 1125
+      }
+    },
+    {
+      "stage": "mid",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 372,
+      "first_completed": "2026-12-17T23:20:17.050053+00:00",
+      "last_completed": "2026-12-17T23:24:26.961388+00:00",
+      "max_total_tokens": 2337,
+      "stop_reasons": {
+        "stop": 372
+      }
+    },
+    {
+      "stage": "mid",
+      "model": "qwen",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 5,
+      "first_completed": "2026-12-17T23:25:42.267286+00:00",
+      "last_completed": "2026-12-17T23:25:48.008105+00:00",
+      "max_total_tokens": 3262,
+      "stop_reasons": {
+        "stop": 5
+      }
+    },
+    {
+      "stage": "mid",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 372,
+      "first_completed": "2026-12-17T23:27:12.683917+00:00",
+      "last_completed": "2026-12-17T23:30:22.087348+00:00",
+      "max_total_tokens": 1746,
+      "stop_reasons": {
+        "stop": 372
+      }
+    },
+    {
+      "stage": "mid",
+      "model": "phi",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 5,
+      "first_completed": "2026-12-17T23:31:47.252828+00:00",
+      "last_completed": "2026-12-17T23:31:51.420298+00:00",
+      "max_total_tokens": 2597,
+      "stop_reasons": {
+        "stop": 5
+      }
+    },
+    {
+      "stage": "mid",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 2,
+      "requests": 372,
+      "first_completed": "2026-12-17T23:33:10.163006+00:00",
+      "last_completed": "2026-12-17T23:38:44.317525+00:00",
+      "max_total_tokens": 1765,
+      "stop_reasons": {
+        "stop": 372
+      }
+    },
+    {
+      "stage": "mid",
+      "model": "llama",
+      "requested_gpu_layers": "auto",
+      "planned_slots": 1,
+      "requests": 5,
+      "first_completed": "2026-12-17T23:40:05.462799+00:00",
+      "last_completed": "2026-12-17T23:40:12.894828+00:00",
+      "max_total_tokens": 2626,
+      "stop_reasons": {
+        "stop": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "model": "qwen",
+    "requests": 1027,
+    "sha256": "83b71d3ed730788666802229ad1110b493f7582452903715aa9981b8f7c169f7"
+  },
+  {
+    "model": "phi",
+    "requests": 1027,
+    "sha256": "8e2401dc0c7f58abf89869439b634d225dc07a36dd78409b8e7b00c37aae4e7e"
+  },
+  {
+    "model": "llama",
+    "requests": 1027,
+    "sha256": "42741492ee87c0e0170a0f09337496c866c208c973e9d6242416a4c523359dc0"
+  }
+]

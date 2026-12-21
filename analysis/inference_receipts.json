@@ -1,0 +1,41 @@
+[
+  {
+    "model": "qwen",
+    "sha256": "8baa16e034ee184739656cd925c37988ff9b67c42d4200ad789d8557e7d1e772",
+    "valid_json": 6143,
+    "finished": {
+      "stop": 6143
+    },
+    "n": 6143,
+    "prompt_tokens": 2927015,
+    "generated_tokens": 266165,
+    "first_time": "2026-12-17T13:58:49.200689+00:00",
+    "last_time": "2026-12-17T14:45:53.002970+00:00"
+  },
+  {
+    "model": "phi",
+    "sha256": "9caf648e44cf3ab9b0a3e8581368aeee7146c1c42daa406380868b4c654ad47b",
+    "valid_json": 6143,
+    "finished": {
+      "stop": 6143
+    },
+    "n": 6143,
+    "prompt_tokens": 2382758,
+    "generated_tokens": 215418,
+    "first_time": "2026-12-17T14:47:44.160174+00:00",
+    "last_time": "2026-12-17T15:24:31.819232+00:00"
+  },
+  {
+    "model": "llama",
+    "sha256": "ce88396d088fb456c7ba72d30aad125ad1cca547de05e5b9f5886a4cd8329b0f",
+    "valid_json": 6143,
+    "finished": {
+      "stop": 6143
+    },
+    "n": 6143,
+    "prompt_tokens": 2459719,
+    "generated_tokens": 215358,
+    "first_time": "2026-12-17T15:26:12.418956+00:00",
+    "last_time": "2026-12-17T17:27:32.939631+00:00"
+  }
+]

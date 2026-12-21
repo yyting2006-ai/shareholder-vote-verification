@@ -1,0 +1,381 @@
+{
+  "AXTA-2026-08-05-166838": {
+    "exclude": "Special meeting or merger vote, outside the regular annual pay-vote scope."
+  },
+  "BCO-2026-06-30-032745": {
+    "exclude": "Special meeting or merger vote, outside the regular annual pay-vote scope."
+  },
+  "HZN-2026-04-02-113958": {
+    "exclude": "Special meeting or merger vote, outside the regular annual pay-vote scope."
+  },
+  "PEN-2026-05-07-000010": {
+    "exclude": "Special meeting or merger vote, outside the regular annual pay-vote scope."
+  },
+  "SLAB-2026-04-30-102113": {
+    "exclude": "Special meeting or merger vote, outside the regular annual pay-vote scope."
+  },
+  "SYNA-2026-11-17-000075": {
+    "exclude": "Special meeting or merger vote, outside the regular annual pay-vote scope."
+  },
+  "WFRD-2026-09-03-302022": {
+    "exclude": "Special meeting or merger vote, outside the regular annual pay-vote scope."
+  },
+  "MTN-2026-12-15-024966": {
+    "exclude": "Annual announcement with no tally in the Item 5.07 passage. Multiple proxy documents."
+  },
+  "MTN-2026-12-15-004347": {
+    "exclude": "Annual announcement with no tally in the Item 5.07 passage. Multiple proxy documents."
+  },
+  "MTN-2026-12-15-000155": {
+    "exclude": "Annual announcement with no tally in the Item 5.07 passage. Multiple proxy documents."
+  },
+  "MOG.A-2026-02-11-000136": {
+    "exclude": "No applicable advisory compensation tally."
+  },
+  "WMG-2026-03-06-001664": {
+    "exclude": "No applicable advisory compensation tally."
+  },
+  "GHC-2026-05-05-120813": {
+    "exclude": "The Against cell has a dash only. The integer reference requires a numeric value."
+  },
+  "ORA-2026-06-05-166752": {
+    "exclude": "No shared exact meeting date between the original proxy and report."
+  },
+  "WEX-2026-05-14-040033": {
+    "exclude": "No shared exact meeting date between the original proxy and report."
+  },
+  "WEX-2026-05-14-000953": {
+    "exclude": "Dissident proxy with no shared exact date. A second proxy names the same issuer."
+  },
+  "BTSG-2026-05-21-151207": {
+    "exclude": "Fractional weights in the vote for or against. No rounding to whole ballots."
+  },
+  "CMC-2026-01-15-294507": {
+    "exclude": "Fractional weights in the vote for or against. No rounding to whole ballots."
+  },
+  "FAF-2026-05-15-130349": {
+    "exclude": "Fractional weights in the vote for or against. No rounding to whole ballots."
+  },
+  "LAMR-2026-05-19-140058": {
+    "exclude": "Fractional weights in the vote for or against. No rounding to whole ballots."
+  },
+  "LNTH-2026-05-01-117649": {
+    "exclude": "Fractional weights in the vote for or against. No rounding to whole ballots."
+  },
+  "OGS-2026-05-27-137922": {
+    "exclude": "Fractional weights in the vote for or against. No rounding to whole ballots."
+  },
+  "PAYC-2026-05-07-140064": {
+    "exclude": "Fractional weights in the vote for or against. No rounding to whole ballots."
+  },
+  "WING-2026-05-22-140360": {
+    "exclude": "Fractional weights in the vote for or against. No rounding to whole ballots."
+  },
+  "ALSN-2026-05-08-011093": {
+    "counts": [
+      70176855,
+      2759179
+    ],
+    "note": "Proposal 3, not the first director election."
+  },
+  "COLM-2026-06-16-000062": {
+    "counts": [
+      47847695,
+      98053
+    ],
+    "note": "The second vote count is below 100,000. It is followed by abstentions and broker non-votes."
+  },
+  "EXLS-2026-06-16-181891": {
+    "counts": [
+      115764818,
+      5557651
+    ],
+    "note": "Proposal 3 say-on-pay follows director and audit votes."
+  },
+  "FORM-2026-05-19-000016": {
+    "counts": [
+      64373166,
+      862263
+    ],
+    "note": "The vote precedes the stated size of a subsequent plan increase."
+  },
+  "GEF-2026-02-25-001556": {
+    "counts": [
+      17169199,
+      79944
+    ],
+    "note": "The second vote count is less than 100,000. The last is a broker non-vote."
+  },
+  "IBOC-2026-05-20-045414": {
+    "counts": [
+      49397712,
+      1592585
+    ],
+    "note": "The non-binding resolution follows directors and the audit vote."
+  },
+  "LSTR-2026-05-06-118697": {
+    "counts": [
+      28709272,
+      1650850
+    ],
+    "note": "Use the affirmative and negative counts in the advisory-vote sentence.",
+    "proxy_span": [
+      239481,
+      239915
+    ]
+  },
+  "NYT-2026-04-23-000016": {
+    "counts": [
+      754431,
+      0
+    ],
+    "note": "Class B advisory vote. The Against cell is an explicit numeric zero.",
+    "proxy_span": [
+      14644,
+      15078
+    ]
+  },
+  "PCTY-2026-12-04-000144": {
+    "counts": [
+      37469703,
+      5669941
+    ],
+    "note": "Use proposal 3 rather than the subsequent incentive plan."
+  },
+  "SBRA-2026-06-17-175398": {
+    "counts": [
+      199568777,
+      7867562
+    ],
+    "note": "Use the advisory compensation vote following directors and auditors."
+  },
+  "UGI-2026-02-04-122095": {
+    "counts": [
+      162770981,
+      8703819
+    ],
+    "note": "The first number precedes the headings. Use the two cells after FOR AGAINST ABSTENTIONS BROKER NON-VOTES."
+  },
+  "AAL-2026-06-10-187096": {
+    "proxy_span": [
+      137911,
+      138345
+    ]
+  },
+  "ACI-2026-08-11-025819": {
+    "proxy_span": [
+      87389,
+      88037
+    ]
+  },
+  "BDC-2026-05-26-000011": {
+    "proxy_span": [
+      60499,
+      60933
+    ]
+  },
+  "BJ-2026-06-18-019305": {
+    "proxy_span": [
+      76332,
+      76766
+    ]
+  },
+  "BRX-2026-04-24-026381": {
+    "proxy_span": [
+      211318,
+      211752
+    ]
+  },
+  "CDP-2026-05-20-000017": {
+    "proxy_span": [
+      177122,
+      177556
+    ]
+  },
+  "CHE-2026-05-19-000005": {
+    "proxy_span": [
+      165245,
+      165679
+    ]
+  },
+  "CNO-2026-05-13-000029": {
+    "proxy_span": [
+      112572,
+      113220
+    ]
+  },
+  "DAR-2026-05-08-116042": {
+    "proxy_span": [
+      303913,
+      304561
+    ]
+  },
+  "DCI-2026-11-24-000115": {
+    "proxy_span": [
+      6983,
+      7417
+    ]
+  },
+  "DOCU-2026-06-03-000043": {
+    "proxy_span": [
+      246696,
+      247017
+    ]
+  },
+  "DT-2026-08-27-000031": {
+    "proxy_span": [
+      116000,
+      116434
+    ]
+  },
+  "EGP-2026-05-26-000019": {
+    "proxy_span": [
+      95169,
+      95817
+    ]
+  },
+  "EXEL-2026-05-29-000046": {
+    "proxy_span": [
+      215809,
+      216243
+    ]
+  },
+  "FBIN-2026-05-07-132105": {
+    "proxy_span": [
+      206400,
+      207048
+    ]
+  },
+  "FTI-2026-05-01-019819": {
+    "proxy_span": [
+      95736,
+      96384
+    ]
+  },
+  "GGG-2026-04-27-101267": {
+    "proxy_span": [
+      184959,
+      185393
+    ]
+  },
+  "JAZZ-2026-07-24-000029": {
+    "proxy_span": [
+      154680,
+      155328
+    ]
+  },
+  "JHX-2026-08-21-046522": {
+    "proxy_span": [
+      40176,
+      40824
+    ]
+  },
+  "KTOS-2026-05-15-000040": {
+    "proxy_span": [
+      198610,
+      199044
+    ]
+  },
+  "LOPE-2026-06-10-047719": {
+    "proxy_span": [
+      146049,
+      146483
+    ]
+  },
+  "MKSI-2026-05-12-133378": {
+    "proxy_span": [
+      107767,
+      108415
+    ]
+  },
+  "MZTI-2026-11-12-000025": {
+    "proxy_span": [
+      154953,
+      155601
+    ]
+  },
+  "OHI-2026-06-05-045753": {
+    "proxy_span": [
+      93527,
+      93961
+    ]
+  },
+  "OLLI-2026-06-15-018292": {
+    "proxy_span": [
+      102297,
+      102945
+    ]
+  },
+  "OVV-2026-05-08-124351": {
+    "proxy_span": [
+      29562,
+      30210
+    ]
+  },
+  "PEN-2026-06-22-000010": {
+    "proxy_span": [
+      110534,
+      110968
+    ]
+  },
+  "PII-2026-05-01-000087": {
+    "proxy_span": [
+      189033,
+      189467
+    ]
+  },
+  "PNFP-2026-05-22-000031": {
+    "proxy_span": [
+      138664,
+      139312
+    ]
+  },
+  "SUI-2026-05-18-000141": {
+    "proxy_span": [
+      119409,
+      119843
+    ]
+  },
+  "TOL-2026-03-11-000037": {
+    "proxy_span": [
+      16647,
+      17087
+    ]
+  },
+  "TOST-2026-06-15-000098": {
+    "proxy_span": [
+      96945,
+      97379
+    ]
+  },
+  "TXCP-2026-04-23-000040": {
+    "proxy_span": [
+      490319,
+      490640
+    ]
+  },
+  "TXRH-2026-05-22-041771": {
+    "proxy_span": [
+      323980,
+      324414
+    ]
+  },
+  "VNT-2026-06-04-024579": {
+    "proxy_span": [
+      160967,
+      161401
+    ]
+  },
+  "WFRD-2026-06-11-166847": {
+    "proxy_span": [
+      115638,
+      116072
+    ]
+  },
+  "WWD-2026-02-03-317453": {
+    "proxy_span": [
+      86936,
+      87370
+    ]
+  }
+}

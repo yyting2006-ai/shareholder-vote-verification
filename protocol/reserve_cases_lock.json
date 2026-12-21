@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-17T14:53:38.531990+00:00",
+  "files": {
+    "code/reserve_reference.py": "b9b8478b9bc0534518ddd412adb9721a7101f4e1d1619acbf153bb85f9974fac",
+    "code/reserve_infer.py": "50228a668b3d6d955af2e7fde2c8abed38a83890b369bde958971f25e083a60d",
+    "code/resolve.py": "5c41deb53c701eabc281143bf42f5b8f6bae6868cfa34e61c7c9f4ab1e6dceca",
+    "code/resolution.py": "2401d9ea84d29d42951c34e8823a568a832b3d861fd0d46b1c68682ba2915534",
+    "code/extra.py": "da8de19f982d32e87c83aa61fb5f1ecc53edb12dcb60b1c61d34c22a13647875",
+    "reserve/corrections.json": "56db0c251ac21c73c081bd7732ebbb17685217edeaab4e8f4692745783f1d5e2",
+    "reserve/checks.csv": "56cbf9b83e210d904f7ece6fe4839badc60b76ad233dea3350225511319c6f46",
+    "reserve/inputs.jsonl": "175e59685f38f3acdc69c0751e5058e98760fb2dbdab516187ce68d14e5ab5f8",
+    "reserve/items.jsonl": "e3f1156828de9f5f2c9b2ef9e816aef8a836a344c76cc0fdb4ea18f4d6cc552b",
+    "reserve/evidence.json": "6fc7b3474d0c010dbde17d5653b6e1bb64195b76fdf8522aebce9b6f891eea0c",
+    "reserve/items.csv": "6034c8fff6d165e884d5217a518312c3ea2198ebb5d1d55a1bb992305fd2c80a",
+    "reserve/excluded.csv": "c93936a81296f16fdcda36c0d24101396cce77c343220633d7bec65f22dba467",
+    "protocol/reserve.md": "1d3340955ab19d68e2ca04d6a46fe99394a368aefac18165a49a7eab852793b0"
+  }
+}

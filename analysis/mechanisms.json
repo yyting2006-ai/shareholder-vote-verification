@@ -1,0 +1,107 @@
+{
+  "primary": [
+    0.78125,
+    0.6875,
+    0.8645833333333334
+  ],
+  "replication": [
+    0.8645833333333334,
+    0.8020833333333334,
+    0.9270833333333334
+  ],
+  "court_selection": [
+    {
+      "model": "deepseek-chat",
+      "gold": "divided",
+      "size": 32,
+      "sum": 12.0
+    },
+    {
+      "model": "deepseek-chat",
+      "gold": "unanimous",
+      "size": 32,
+      "sum": 32.0
+    },
+    {
+      "model": "qwen-plus",
+      "gold": "divided",
+      "size": 32,
+      "sum": 12.0
+    },
+    {
+      "model": "qwen-plus",
+      "gold": "unanimous",
+      "size": 32,
+      "sum": 32.0
+    }
+  ],
+  "court_visible_share": [
+    0.7272727272727273,
+    0.6153846153846154,
+    0.8888888888888888
+  ],
+  "un_deepseek-chat_leads": {
+    "n": 96,
+    "base": 51,
+    "required": 78,
+    "effect": [
+      0.28125,
+      0.19791666666666666,
+      0.3645833333333333
+    ]
+  },
+  "un_qwen-plus_leads": {
+    "n": 96,
+    "base": 80,
+    "required": 80,
+    "effect": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "un2_deepseek-chat_leads": {
+    "n": 48,
+    "base": 30,
+    "required": 41,
+    "effect": [
+      0.22916666666666666,
+      0.10416666666666667,
+      0.375
+    ]
+  },
+  "un2_qwen-plus_leads": {
+    "n": 48,
+    "base": 41,
+    "required": 41,
+    "effect": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "excerpts_current": {
+    "n": 128,
+    "availability": 82,
+    "candidate": 114,
+    "nli": 36
+  },
+  "excerpts_other": {
+    "n": 128,
+    "availability": 46,
+    "candidate": 60,
+    "nli": 24
+  },
+  "excerpts_cover": {
+    "n": 128,
+    "availability": 0,
+    "candidate": 0,
+    "nli": 0
+  },
+  "excerpts_forced": {
+    "n": 64,
+    "availability": 41,
+    "candidate": 12,
+    "nli": 0
+  }
+}

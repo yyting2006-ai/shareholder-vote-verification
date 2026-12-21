@@ -1,0 +1,26 @@
+{
+  "qwen": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "env": "DSS_QWEN",
+    "repo": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+    "filename": "Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "sha256": "2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e",
+    "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688"
+  },
+  "phi": {
+    "model": "microsoft/Phi-4-mini-instruct",
+    "env": "DSS_PHI",
+    "repo": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
+    "filename": "microsoft_Phi-4-mini-instruct-Q4_K_M.gguf",
+    "sha256": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+    "revision": "7ff82c2aaa4dde30121698a973765f39be5288c0"
+  },
+  "llama": {
+    "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "env": "DSS_LLAMA",
+    "repo": "bartowski/Meta-Llama-3-8B-Instruct-GGUF",
+    "filename": "Meta-Llama-3-8B-Instruct-Q4_K_M.gguf",
+    "sha256": "8ba9baf3a7345f705a11878397500fb25174034f0fd784e83aa4a96aaa47735f",
+    "revision": "4ebc4aa83d60a5d6f9e1e1e9272a4d6306d770c1"
+  }
+}

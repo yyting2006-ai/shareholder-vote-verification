@@ -1,0 +1,377 @@
+task,key,flags,tally_same_row,report_start,report_end,note
+STE-2026-07-31-PAY,STE-2026-08-06-267599,advisory check_vote,0,2083,5508,matched advisory vote
+STE-2025-07-31-PAY,STE-2025-08-06-139947,advisory check_vote,0,6827,10111,matched advisory vote
+PSX-2026-05-13-PAY,PSX-2026-05-14-000010,check_vote proxy,1,1964,3726,matched advisory vote
+PSX-2025-05-21-PAY,PSX-2025-05-28-000088,vote_weak check_vote,1,1965,5753,matched advisory vote
+A-2026-03-18-PAY,A-2026-03-20-040286,check_vote,1,3900,5939,matched advisory vote
+A-2025-03-13-PAY,A-2025-03-17-011439,check_vote,1,1973,4117,matched advisory vote
+AIG-2026-05-13-PAY,AIG-2026-05-14-000039,check_vote,1,3229,4809,matched advisory vote
+AIG-2025-05-14-PAY,AIG-2025-05-16-000025,vote_weak check_vote,1,1973,4309,matched advisory vote
+IBKR-2026-04-23-PAY,IBKR-2026-04-29-000066,proxy,1,1987,4685,matched advisory vote
+IBKR-2025-04-17-PAY,IBKR-2025-04-23-007437,,1,1961,4432,matched advisory vote
+MPC-2026-04-29-PAY,MPC-2026-05-01-000023,check_vote,1,2141,4782,matched advisory vote
+MPC-2025-04-30-PAY,MPC-2025-05-02-000023,check_vote,1,2141,5047,matched advisory vote
+ITW-2026-05-08-PAY,ITW-2026-05-12-127599,check_vote proxy,1,2377,4535,matched advisory vote
+ITW-2025-05-02-PAY,ITW-2025-05-07-042901,vote_weak check_vote proxy,1,2377,4902,matched advisory vote
+ADSK-2026-06-17-PAY,ADSK-2026-06-18-000030,columns,1,3113,5105,matched advisory vote
+ADSK-2025-06-18-PAY,ADSK-2025-06-20-000058,columns,1,3792,5604,matched advisory vote
+MAA-2026-05-19-PAY,MAA-2026-05-20-013212,vote_weak check_vote,1,2233,4438,matched advisory vote
+MAA-2025-05-20-PAY,MAA-2025-05-21-011461,vote_weak check_vote,1,2215,4537,matched advisory vote
+FAST-2026-04-23-PAY,FAST-2026-04-24-000017,vote_weak,1,1981,5892,matched advisory vote
+FAST-2025-04-24-PAY,FAST-2025-04-25-000070,,1,3902,6553,matched advisory vote
+PLD-2026-04-28-PAY,PLD-2026-04-30-115132,check_vote,1,2294,4043,matched advisory vote
+PLD-2025-05-08-PAY,PLD-2025-05-13-067058,check_vote,1,2359,4367,matched advisory vote
+ADP-2026-11-11-PAY,ADP-2026-11-16-000409,check_vote,1,2001,4039,matched advisory vote
+ADP-2025-11-12-PAY,ADP-2025-11-17-000607,check_vote,1,1993,3980,matched advisory vote
+AVY-2026-04-30-PAY,AVY-2026-05-01-102965,vote_weak check_vote,1,2154,4612,matched advisory vote
+AVY-2025-04-24-PAY,AVY-2025-04-28-048919,vote_weak check_vote,1,2098,4894,matched advisory vote
+AZO-2025-12-17-PAY,AZO-2025-12-19-103210,check_vote,1,2005,3963,matched advisory vote
+KMI-2026-05-13-PAY,KMI-2026-05-19-000024,vote_weak check_vote,1,1937,4449,matched advisory vote
+KMI-2025-05-15-PAY,KMI-2025-05-20-000017,vote_weak check_vote,1,1937,4447,matched advisory vote
+HAL-2026-05-20-PAY,HAL-2026-05-20-000033,vote_weak check_vote,0,2014,4993,matched advisory vote
+HAL-2025-05-21-PAY,HAL-2025-05-21-000025,vote_weak check_vote,0,1997,3735,matched advisory vote
+FRT-2026-05-06-PAY,FRT-2026-05-06-127642,columns check_vote proxy,1,2498,3663,matched advisory vote
+FRT-2025-05-07-PAY,FRT-2025-05-09-066328,columns check_vote proxy,1,3200,4290,matched advisory vote
+ALLE-2026-06-04-PAY,ALLE-2026-06-09-044597,vote_weak check_vote proxy,1,2304,5570,matched advisory vote
+ALLE-2025-06-05-PAY,ALLE-2025-06-09-036159,check_vote,1,2065,4912,matched advisory vote
+FCX-2026-06-10-PAY,FCX-2026-06-10-173666,vote_weak check_vote,1,1899,4275,matched advisory vote
+FCX-2025-06-11-PAY,FCX-2025-06-12-095175,vote_weak check_vote,1,3985,6341,matched advisory vote
+VMC-2026-05-08-PAY,VMC-2026-05-11-020812,check_vote,1,2230,4058,matched advisory vote
+VMC-2025-05-09-PAY,VMC-2025-05-12-010021,check_vote,1,2922,4779,matched advisory vote
+NVR-2026-05-07-PAY,NVR-2026-05-08-000029,check_vote proxy,1,1987,3953,"Use the second cell even though it is under 100,000. The last is a broker non-vote."
+NVR-2025-05-06-PAY,NVR-2025-05-07-000042,check_vote proxy,1,1987,3410,matched advisory vote
+TROW-2026-05-07-PAY,TROW-2026-05-11-028876,check_vote,1,2034,3654,matched advisory vote
+TROW-2025-05-08-PAY,TROW-2025-05-12-028002,check_vote,1,1971,3648,matched advisory vote
+STX-2026-10-24-PAY,STX-2026-10-28-000207,check_vote,1,2309,4498,matched advisory vote
+STX-2025-10-25-PAY,STX-2025-10-28-000211,check_vote,1,4087,6572,matched advisory vote
+MRNA-2026-05-06-PAY,MRNA-2026-05-11-000081,vote_weak,1,2957,5508,matched advisory vote
+MRNA-2025-04-30-PAY,MRNA-2025-05-05-000082,,1,1929,3724,matched advisory vote
+DOC-2026-04-30-PAY,DOC-2026-05-04-027086,check_vote,1,1989,4027,matched advisory vote
+DOC-2025-04-24-PAY,DOC-2025-04-28-000098,,1,3961,6017,matched advisory vote
+CMG-2026-06-11-PAY,CMG-2026-06-17-017294,check_vote,1,2016,3669,matched advisory vote
+CMG-2025-06-11-PAY,CMG-2025-06-13-015614,check_vote,1,2016,3723,matched advisory vote
+URI-2026-05-08-PAY,URI-2026-05-08-124113,vote_weak check_vote,1,2186,4556,matched advisory vote
+URI-2025-05-08-PAY,URI-2025-05-08-045191,vote_weak check_vote,1,2186,4440,matched advisory vote
+NOC-2026-05-20-PAY,NOC-2026-05-21-000007,check_vote proxy,1,1976,4347,matched advisory vote
+NOC-2025-05-21-PAY,NOC-2025-05-23-000016,vote_weak check_vote proxy,1,1976,4443,matched advisory vote
+CTAS-2026-10-27-PAY,CTAS-2026-10-30-000040,check_vote proxy,1,1962,3891,matched advisory vote
+CTAS-2025-10-28-PAY,CTAS-2025-10-31-000025,check_vote,1,1962,3705,matched advisory vote
+DLTR-2026-06-16-PAY,DLTR-2026-06-23-053500,advisory check_vote proxy,1,2324,4255,matched advisory vote
+DLTR-2025-06-19-PAY,DLTR-2025-06-20-044819,advisory check_vote proxy,1,2327,4296,matched advisory vote
+COO-2026-04-07-PAY,COO-2026-04-08-011110,check_vote,1,2144,4074,matched advisory vote
+COO-2025-04-02-PAY,COO-2025-04-02-000003,,1,2144,4140,matched advisory vote
+ACGL-2026-05-05-PAY,ACGL-2026-05-07-000038,check_vote proxy,1,2316,7299,matched advisory vote
+ACGL-2025-05-07-PAY,ACGL-2025-05-08-000031,check_vote proxy,1,2316,7668,matched advisory vote
+ALL-2026-05-22-PAY,ALL-2026-05-27-000063,vote_weak advisory check_vote,1,2466,4860,matched advisory vote
+ALL-2025-05-29-PAY,ALL-2025-06-04-000030,advisory check_vote,1,2466,4565,matched advisory vote
+FANG-2026-05-20-PAY,FANG-2026-05-20-000242,vote_weak,1,3661,7262,matched advisory vote
+FANG-2025-05-21-PAY,FANG-2025-05-21-000434,check_vote,1,4733,7562,matched advisory vote
+UDR-2026-05-21-PAY,UDR-2026-05-27-000037,vote_weak advisory check_vote,1,2002,4754,matched advisory vote
+UDR-2025-05-15-PAY,UDR-2025-05-20-000024,vote_weak advisory check_vote,1,2001,4814,matched advisory vote
+ILMN-2026-05-21-PAY,ILMN-2026-05-26-149669,check_vote,1,1969,4865,matched advisory vote
+ILMN-2025-05-21-PAY,ILMN-2025-05-23-076900,check_vote,1,3256,5899,matched advisory vote
+CVNA-2026-05-05-PAY,CVNA-2026-05-06-000024,check_vote,1,4304,7856,matched advisory vote
+EXPE-2026-06-17-PAY,EXPE-2026-06-23-000022,check_vote,1,2021,4874,matched advisory vote
+EXPE-2025-06-03-PAY,EXPE-2025-06-06-000019,check_vote,1,2020,4868,matched advisory vote
+XYL-2026-05-14-PAY,XYL-2026-05-18-036678,check_vote,1,1754,3880,matched advisory vote
+XYL-2025-05-13-PAY,XYL-2025-05-16-047304,check_vote,1,1754,3881,matched advisory vote
+EW-2026-05-07-PAY,EW-2026-05-08-000015,check_vote,1,2990,4731,matched advisory vote
+IEX-2026-05-06-PAY,IEX-2026-05-08-125451,advisory columns check_vote,0,1927,3468,matched advisory vote
+IEX-2025-05-08-PAY,IEX-2025-05-12-063089,advisory columns check_vote,0,1927,3779,matched advisory vote
+CB-2026-05-21-PAY,CB-2026-05-22-039513,vote_weak check_vote,1,4156,11611,matched advisory vote
+CB-2025-05-15-PAY,CB-2025-05-16-030554,vote_weak check_vote,1,3402,11143,matched advisory vote
+AEE-2026-05-14-PAY,AEE-2026-05-18-037756,check_vote,1,2986,5882,matched advisory vote
+AEE-2025-05-08-PAY,AEE-2025-05-12-027821,check_vote,1,2985,5968,matched advisory vote
+SNPS-2026-04-16-PAY,SNPS-2026-04-20-000007,check_vote,0,3415,6240,matched advisory vote
+SNPS-2025-04-10-PAY,SNPS-2025-04-11-000008,check_vote,0,4654,7679,matched advisory vote
+EQT-2026-04-14-PAY,EQT-2026-04-15-020027,check_vote,1,3634,5856,matched advisory vote
+EQT-2025-04-16-PAY,EQT-2025-04-17-019408,check_vote,1,4577,7211,matched advisory vote
+HON-2026-05-22-PAY,HON-2026-05-27-000029,check_vote proxy,1,2231,4395,matched advisory vote
+HON-2025-05-20-PAY,HON-2025-05-23-000030,check_vote proxy,1,2480,4608,matched advisory vote
+PGR-2026-05-08-PAY,PGR-2026-05-12-000099,vote_weak columns,0,2863,5015,matched advisory vote
+PGR-2025-05-09-PAY,PGR-2025-05-13-000018,vote_weak columns,0,1988,4174,matched advisory vote
+TSCO-2026-05-14-PAY,TSCO-2026-05-15-126620,vote_weak check_vote,1,2097,4485,matched advisory vote
+TSCO-2025-05-15-PAY,TSCO-2025-05-16-065591,vote_weak check_vote,1,2097,4883,matched advisory vote
+EQIX-2026-05-13-PAY,EQIX-2026-05-15-000073,check_vote proxy,1,2444,5447,matched advisory vote
+EQIX-2025-05-21-PAY,EQIX-2025-05-27-017318,check_vote,1,2444,5679,matched advisory vote
+RMD-2026-11-18-PAY,RMD-2026-11-19-000080,vote_weak,1,7259,8925,matched advisory vote
+RMD-2025-11-19-PAY,RMD-2025-11-20-000079,vote_weak,1,5377,7491,matched advisory vote
+PPG-2026-04-16-PAY,PPG-2026-04-21-000088,check_vote,1,5464,7651,matched advisory vote
+PPG-2025-04-17-PAY,PPG-2025-04-23-002350,check_vote,1,2238,4148,matched advisory vote
+TJX-2026-06-09-PAY,TJX-2026-06-11-000015,check_vote,1,1974,3636,matched advisory vote
+TJX-2025-06-10-PAY,TJX-2025-06-13-000024,check_vote,1,1974,3637,matched advisory vote
+VTR-2026-05-13-PAY,VTR-2026-05-15-000010,check_vote,1,3232,20167,matched advisory vote
+VTR-2025-05-13-PAY,VTR-2025-05-15-000098,check_vote,1,3983,7623,matched advisory vote
+MCHP-2026-08-18-PAY,MCHP-2026-08-19-000026,check_vote,1,2847,4443,matched advisory vote
+MCHP-2025-08-19-PAY,MCHP-2025-08-20-000099,check_vote,1,2165,3431,matched advisory vote
+F-2026-05-14-PAY,F-2026-05-19-000164,check_vote proxy,1,2082,5254,matched advisory vote
+F-2025-05-08-PAY,F-2025-05-13-029100,check_vote,1,5249,7915,matched advisory vote
+DLR-2026-05-29-PAY,DLR-2026-06-01-000296,check_vote,1,2232,3887,matched advisory vote
+DLR-2025-06-06-PAY,DLR-2025-06-10-000509,check_vote,1,2228,4012,matched advisory vote
+CPRT-2026-12-01-PAY,CPRT-2026-12-07-428904,advisory check_vote proxy,1,2083,5224,matched advisory vote
+CPRT-2025-12-05-PAY,CPRT-2025-12-11-249664,advisory check_vote proxy,1,2076,4401,matched advisory vote
+ON-2026-05-14-PAY,ON-2026-05-18-000010,check_vote,1,2724,4753,matched advisory vote
+ON-2025-05-15-PAY,ON-2025-05-21-000008,check_vote,1,1984,3873,matched advisory vote
+VRSK-2026-05-19-PAY,VRSK-2026-05-21-141398,vote_weak check_vote,1,1961,4381,matched advisory vote
+VRSK-2025-05-20-PAY,VRSK-2025-05-27-072921,check_vote,1,4665,8259,matched advisory vote
+TRMB-2026-05-26-PAY,TRMB-2026-05-27-000042,check_vote,1,1898,6425,matched advisory vote
+TRMB-2025-06-17-PAY,TRMB-2025-06-18-000100,vote_weak check_vote,1,1899,3125,matched advisory vote
+ALGN-2026-05-20-PAY,ALGN-2026-05-20-000023,check_vote proxy,1,2012,3697,matched advisory vote
+ALGN-2025-05-21-PAY,ALGN-2025-05-21-000021,check_vote proxy,1,2955,5294,matched advisory vote
+ATO-2026-02-04-PAY,ATO-2026-02-10-000076,check_vote,1,5356,8655,matched advisory vote
+ATO-2025-02-05-PAY,ATO-2025-02-11-000035,check_vote,1,1947,4174,matched advisory vote
+VLTO-2026-05-13-PAY,VLTO-2026-05-14-000016,check_vote proxy,0,2221,3510,matched advisory vote
+VLTO-2025-05-14-PAY,VLTO-2025-05-15-000058,check_vote proxy,0,4408,6198,matched advisory vote
+APH-2026-05-21-PAY,APH-2026-05-22-040688,vote_weak,1,2038,3748,matched advisory vote
+APH-2025-05-15-PAY,APH-2025-05-16-032005,vote_weak,1,2829,4995,matched advisory vote
+CEG-2026-04-28-PAY,CEG-2026-05-01-000140,vote_weak check_vote,1,1945,3984,matched advisory vote
+CEG-2025-04-29-PAY,CEG-2025-05-01-000090,vote_weak check_vote,1,1945,3451,matched advisory vote
+ULTA-2026-06-09-PAY,ULTA-2026-06-09-046308,,1,6134,10986,matched advisory vote
+ULTA-2025-06-11-PAY,ULTA-2025-06-13-005260,,1,2049,5618,matched advisory vote
+PEG-2026-04-21-PAY,PEG-2026-04-23-104270,proxy,1,1957,5246,matched advisory vote
+PEG-2025-04-22-PAY,PEG-2025-04-25-053984,proxy,1,0,5316,matched advisory vote
+NDSN-2026-03-02-PAY,NDSN-2026-03-04-014662,advisory check_vote,1,1949,3586,matched advisory vote
+NDSN-2025-03-04-PAY,NDSN-2025-03-10-008068,advisory check_vote,1,1949,3962,matched advisory vote
+ZBH-2026-05-22-PAY,ZBH-2026-05-27-135661,vote_weak check_vote,1,2135,4019,matched advisory vote
+ZBH-2025-05-29-PAY,ZBH-2025-06-03-053494,vote_weak check_vote,1,5282,7464,matched advisory vote
+IVZ-2026-05-21-PAY,IVZ-2026-05-22-140019,columns check_vote,1,2006,5064,The broker non-vote count precedes the table. Use the first two columns.
+IVZ-2025-05-23-PAY,IVZ-2025-05-27-066755,columns check_vote,1,2042,6192,The broker non-vote count precedes the table. Use the first two columns.
+WMB-2026-04-28-PAY,WMB-2026-05-04-112643,check_vote,1,3495,7515,matched advisory vote
+WMB-2025-04-29-PAY,WMB-2025-05-02-057277,vote_weak check_vote proxy,1,1999,4732,matched advisory vote
+CFG-2026-04-23-PAY,CFG-2026-04-24-000064,check_vote,0,2450,4540,matched advisory vote
+CFG-2025-04-24-PAY,CFG-2025-04-25-000044,check_vote,0,2274,4198,matched advisory vote
+JKHY-2026-11-19-PAY,JKHY-2026-11-23-000088,check_vote,1,2019,3424,matched advisory vote
+JKHY-2025-11-12-PAY,JKHY-2025-11-14-000079,check_vote,1,3016,4800,matched advisory vote
+COHR-2026-11-18-PAY,COHR-2026-11-20-114847,advisory check_vote,1,1982,4094,matched advisory vote
+COHR-2025-11-13-PAY,COHR-2025-11-17-096170,advisory check_vote,1,1982,4533,matched advisory vote
+NI-2026-05-11-PAY,NI-2026-05-12-011851,proxy,1,1900,3922,matched advisory vote
+NI-2025-05-12-PAY,NI-2025-05-13-011195,proxy,1,1900,4281,matched advisory vote
+CF-2026-04-28-PAY,CF-2026-05-04-029482,check_vote,1,2008,3832,matched advisory vote
+CF-2025-05-06-PAY,CF-2025-05-08-027767,check_vote,1,2005,3930,matched advisory vote
+ES-2026-05-06-PAY,ES-2026-05-06-036077,check_vote proxy,1,4523,7315,matched advisory vote
+ES-2025-05-01-PAY,ES-2025-05-01-026671,check_vote proxy,1,5674,8685,matched advisory vote
+SHW-2026-04-22-PAY,SHW-2026-04-24-000025,check_vote,1,1915,4336,matched advisory vote
+SHW-2025-04-16-PAY,SHW-2025-04-21-047877,check_vote,1,6976,9469,matched advisory vote
+ALB-2026-05-05-PAY,ALB-2026-05-08-000050,check_vote proxy,1,3600,6640,matched advisory vote
+ALB-2025-05-06-PAY,ALB-2025-05-09-000072,check_vote proxy,1,2334,4895,matched advisory vote
+WELL-2026-05-21-PAY,WELL-2026-05-22-000014,check_vote,1,2152,4634,matched advisory vote
+WELL-2025-05-22-PAY,WELL-2025-05-23-000013,check_vote,1,2152,4870,matched advisory vote
+TTWO-2026-09-17-PAY,TTWO-2026-09-22-049813,vote_weak check_vote proxy,1,3250,5963,matched advisory vote
+TTWO-2025-09-18-PAY,TTWO-2025-09-19-036188,vote_weak check_vote proxy,1,3343,6055,matched advisory vote
+MGM-2026-05-06-PAY,MGM-2026-05-08-129074,check_vote,1,1985,3684,matched advisory vote
+MGM-2025-05-07-PAY,MGM-2025-05-09-066345,check_vote,1,1985,3685,matched advisory vote
+PSA-2026-05-06-PAY,PSA-2026-05-11-128991,check_vote,1,4016,6581,matched advisory vote
+PSA-2025-05-07-PAY,PSA-2025-05-08-046747,check_vote,1,3909,6088,matched advisory vote
+GLW-2026-04-30-PAY,GLW-2026-05-04-000148,advisory check_vote,1,2081,4526,matched advisory vote
+GLW-2025-05-01-PAY,GLW-2025-05-05-000146,advisory check_vote,1,2693,4661,matched advisory vote
+J-2026-01-28-PAY,J-2026-02-03-325103,vote_weak check_vote,1,2033,5742,matched advisory vote
+J-2025-01-29-PAY,J-2025-02-03-279694,vote_weak check_vote,1,3990,7398,matched advisory vote
+YUM-2026-05-14-PAY,YUM-2026-05-19-142078,check_vote proxy,0,1989,4000,matched advisory vote
+YUM-2025-05-15-PAY,YUM-2025-05-20-051113,check_vote proxy,0,2764,5539,matched advisory vote
+CRL-2026-05-05-PAY,CRL-2026-05-11-037367,check_vote,1,2988,4842,matched advisory vote
+CRL-2025-05-20-PAY,CRL-2025-05-23-030908,check_vote,1,3172,5526,matched advisory vote
+AOS-2026-04-13-PAY,AOS-2026-04-17-089938,vote_weak check_vote proxy,0,2022,5017,matched advisory vote
+AOS-2025-04-08-PAY,AOS-2025-04-14-037641,vote_weak check_vote proxy,0,2021,3899,matched advisory vote
+OKTA-2026-06-18-PAY,OKTA-2026-06-23-000036,check_vote,1,3851,6146,matched advisory vote
+OKTA-2025-06-24-PAY,OKTA-2025-06-25-000077,vote_weak check_vote,1,2964,6081,matched advisory vote
+FTV-2026-06-09-PAY,FTV-2026-06-11-189078,check_vote proxy,0,1929,3513,matched advisory vote
+FTV-2025-06-03-PAY,FTV-2025-06-06-056329,check_vote,0,2863,5008,matched advisory vote
+TDG-2026-03-05-PAY,TDG-2026-03-05-000009,vote_weak check_vote,0,1998,3945,matched advisory vote
+TDG-2025-03-06-PAY,TDG-2025-03-07-000007,vote_weak check_vote,0,1998,3959,matched advisory vote
+CHRW-2026-05-07-PAY,CHRW-2026-05-11-000011,vote_weak check_vote proxy,1,2023,4330,matched advisory vote
+CHRW-2025-05-08-PAY,CHRW-2025-05-12-000014,vote_weak check_vote,1,2023,4341,matched advisory vote
+ETR-2026-05-08-PAY,ETR-2026-05-12-000211,vote_weak check_vote,1,2000,4121,matched advisory vote
+ETR-2025-05-02-PAY,ETR-2025-05-02-000026,vote_weak check_vote,1,2000,3996,matched advisory vote
+CLX-2026-11-18-PAY,CLX-2026-11-19-000516,vote_weak check_vote,1,1954,3532,matched advisory vote
+CLX-2025-11-19-PAY,CLX-2025-11-20-000311,vote_weak check_vote,1,1954,3584,matched advisory vote
+TT-2026-06-04-PAY,TT-2026-06-05-026679,date check_vote,1,2338,5143,The date in the 8-K cover is printed in numeric month/day/year format and agrees with the proxy and form date.
+TT-2025-06-05-PAY,TT-2025-06-06-000114,date check_vote,1,2338,5202,The date in the 8-K cover is printed in numeric month/day/year format and agrees with the proxy and form date.
+CME-2026-05-14-PAY,CME-2026-05-19-020500,,1,2270,5234,The broker non-vote count precedes the FOR and AGAINST row.
+CME-2025-05-08-PAY,CME-2025-05-09-000077,,1,2268,5891,matched advisory vote
+HIG-2026-05-20-PAY,HIG-2026-05-21-000025,check_vote,1,2218,4245,matched advisory vote
+HIG-2025-05-21-PAY,HIG-2025-05-22-000040,check_vote,1,2218,4391,matched advisory vote
+L-2026-05-12-PAY,L-2026-05-12-000023,check_vote,1,2008,3506,matched advisory vote
+L-2025-05-13-PAY,L-2025-05-13-011755,check_vote,1,2008,3730,matched advisory vote
+PNW-2026-05-14-PAY,PNW-2026-05-19-023516,check_vote,1,1814,3245,matched advisory vote
+PNW-2025-05-21-PAY,PNW-2025-05-22-000035,check_vote,1,1814,3801,matched advisory vote
+RL-2026-07-30-PAY,RL-2026-08-03-025788,,1,2042,4456,matched advisory vote
+RL-2025-07-31-PAY,RL-2025-08-04-023186,,1,2041,4432,matched advisory vote
+FLEX-2026-08-05-PAY,FLEX-2026-08-07-000365,vote_weak check_vote,1,1986,5573,matched advisory vote
+FLEX-2025-08-06-PAY,FLEX-2025-08-07-000552,vote_weak check_vote,1,1986,5570,matched advisory vote
+FFIV-2026-03-12-PAY,FFIV-2026-03-13-000012,check_vote proxy,1,3012,4884,matched advisory vote
+FFIV-2025-03-13-PAY,FFIV-2025-03-17-002078,check_vote,1,1959,3993,matched advisory vote
+CDW-2026-05-21-PAY,CDW-2026-05-26-000251,check_vote,1,3951,6388,matched advisory vote
+CDW-2025-05-20-PAY,CDW-2025-05-22-000419,check_vote,1,2118,4290,matched advisory vote
+MCK-2026-07-22-PAY,MCK-2026-07-24-000169,check_vote,1,2089,4891,matched advisory vote
+MCK-2025-07-30-PAY,MCK-2025-08-01-000061,check_vote,1,2141,5001,matched advisory vote
+WAB-2026-05-12-PAY,WAB-2026-05-15-022197,check_vote,1,2065,3129,matched advisory vote
+WAB-2025-05-15-PAY,WAB-2025-05-19-016372,check_vote,1,2065,3128,matched advisory vote
+WST-2026-05-04-PAY,WST-2026-05-05-026778,check_vote,1,2035,4155,matched advisory vote
+WST-2025-05-06-PAY,WST-2025-05-08-003461,check_vote,1,2035,4405,matched advisory vote
+DASH-2026-06-10-PAY,DASH-2026-06-12-000018,vote_weak check_vote,1,2217,4673,matched advisory vote
+DASH-2025-06-24-PAY,DASH-2025-06-26-020666,vote_weak check_vote,1,2217,4669,matched advisory vote
+BDX-2026-01-27-PAY,BDX-2026-01-30-057846,check_vote,1,5538,7539,matched advisory vote
+BDX-2025-01-28-PAY,BDX-2025-01-31-000096,check_vote,1,2463,4153,matched advisory vote
+HPE-2026-04-01-PAY,HPE-2026-04-03-000019,check_vote,1,3395,5814,matched advisory vote
+HPE-2025-04-02-PAY,HPE-2025-04-04-000024,check_vote,1,3996,6666,matched advisory vote
+WRB-2026-06-03-PAY,WRB-2026-06-05-170583,vote_weak check_vote proxy,1,2279,4232,matched advisory vote
+WRB-2025-06-11-PAY,WRB-2025-06-13-096949,vote_weak check_vote,1,2280,4831,matched advisory vote
+JBHT-2026-04-23-PAY,JBHT-2026-04-24-007732,check_vote proxy,0,1890,3351,matched advisory vote
+JBHT-2025-04-24-PAY,JBHT-2025-04-25-007646,check_vote proxy,0,1938,3402,matched advisory vote
+DGX-2026-05-20-PAY,DGX-2026-05-21-013356,check_vote,1,1943,3599,matched advisory vote
+DGX-2025-05-15-PAY,DGX-2025-05-22-001171,check_vote,1,1941,3564,matched advisory vote
+CNP-2026-04-16-PAY,CNP-2026-04-17-023457,check_vote,1,3413,5677,matched advisory vote
+CNP-2025-04-16-PAY,CNP-2025-04-16-020886,check_vote,1,1943,4479,matched advisory vote
+EXPD-2026-05-05-PAY,EXPD-2026-05-06-121388,vote_weak check_vote proxy,1,2021,3764,matched advisory vote
+EXPD-2025-05-06-PAY,EXPD-2025-05-07-044161,vote_weak check_vote proxy,1,2021,3765,matched advisory vote
+TFC-2026-04-28-PAY,TFC-2026-05-01-107144,,1,3753,6657,matched advisory vote
+TFC-2025-04-29-PAY,TFC-2025-05-02-055156,,1,2628,4897,matched advisory vote
+FOX-2026-11-04-PAY,FOX-2026-11-04-062480,check_vote,0,2015,3472,matched advisory vote
+FOX-2025-11-14-PAY,FOX-2025-11-17-042772,vote_weak check_vote,0,2027,4253,matched advisory vote
+ROST-2026-05-20-PAY,ROST-2026-05-27-000013,check_vote proxy,1,1929,3985,matched advisory vote
+ROST-2025-05-21-PAY,ROST-2025-05-28-000015,check_vote proxy,1,1929,3841,matched advisory vote
+IT-2026-05-28-PAY,IT-2026-06-02-000159,check_vote,0,1986,3506,matched advisory vote
+IT-2025-05-29-PAY,IT-2025-06-03-000018,check_vote,0,1988,3381,matched advisory vote
+ODFL-2026-05-20-PAY,ODFL-2026-05-21-000006,check_vote,1,1997,4596,matched advisory vote
+ODFL-2025-05-21-PAY,ODFL-2025-05-22-056052,check_vote,1,3066,5971,matched advisory vote
+PWR-2026-05-21-PAY,PWR-2026-05-27-150293,advisory check_vote,1,1991,5523,matched advisory vote
+PWR-2025-05-22-PAY,PWR-2025-05-29-078453,advisory check_vote,1,3393,6187,matched advisory vote
+AMCR-2026-11-11-PAY,AMCR-2026-11-12-000025,,1,2271,4491,matched advisory vote
+AMCR-2025-11-06-PAY,AMCR-2025-11-10-000032,vote_weak,1,2126,4804,matched advisory vote
+PYPL-2026-05-19-PAY,PYPL-2026-05-21-145721,vote_weak,0,4158,7535,matched advisory vote
+PYPL-2025-06-05-PAY,PYPL-2025-06-09-087307,vote_weak,0,3280,6667,matched advisory vote
+FDS-2025-12-18-PAY,FDS-2025-12-22-046442,check_vote,0,4349,6389,matched advisory vote
+TGT-2026-06-10-PAY,TGT-2026-06-12-027508,,0,2530,5878,matched advisory vote
+TGT-2025-06-11-PAY,TGT-2025-06-13-020275,,0,1990,4664,matched advisory vote
+CDNS-2026-05-07-PAY,CDNS-2026-05-12-124264,check_vote,1,3738,5658,matched advisory vote
+CDNS-2025-05-08-PAY,CDNS-2025-05-12-062605,check_vote,1,1927,4936,matched advisory vote
+HLT-2026-05-14-PAY,HLT-2026-05-18-000023,vote_weak check_vote,1,3493,6262,matched advisory vote
+HLT-2025-05-14-PAY,HLT-2025-05-16-000078,check_vote,1,4613,7109,matched advisory vote
+GPN-2026-04-30-PAY,GPN-2026-05-04-029453,vote_weak check_vote,1,2072,4231,matched advisory vote
+GPN-2025-04-24-PAY,GPN-2025-04-28-023451,check_vote,1,2917,4619,matched advisory vote
+SWKS-2026-05-13-PAY,SWKS-2026-05-19-039476,check_vote proxy,1,2917,6614,matched advisory vote
+SWKS-2025-05-14-PAY,SWKS-2025-05-16-029381,check_vote,1,2004,4367,matched advisory vote
+NWS-2026-11-05-PAY,NWS-2026-11-05-109969,vote_weak check_vote,0,2033,4723,matched advisory vote
+NWS-2025-11-19-PAY,NWS-2025-11-19-037696,check_vote,0,8407,11331,matched advisory vote
+Q-2026-05-21-PAY,Q-2026-05-22-024259,vote_weak check_vote proxy,1,2002,4114,matched advisory vote
+MRSH-2026-05-21-PAY,MRSH-2026-05-22-133303,advisory check_vote,1,1998,4226,matched advisory vote
+MRSH-2025-05-15-PAY,MRSH-2025-05-19-066228,advisory check_vote,1,1938,4318,matched advisory vote
+TPR-2025-11-13-PAY,TPR-2025-11-14-036303,check_vote,1,1857,3371,matched advisory vote
+SW-2026-05-01-PAY,SW-2026-05-01-026094,columns check_vote proxy,1,1930,4824,matched advisory vote
+SW-2025-05-02-PAY,SW-2025-05-02-025323,vote_weak columns check_vote proxy,1,1936,5809,matched advisory vote
+CIEN-2026-03-26-PAY,CIEN-2026-03-31-047977,,1,2008,4013,matched advisory vote
+CIEN-2025-03-27-PAY,CIEN-2025-04-01-019400,,1,2008,3956,matched advisory vote
+NRG-2026-04-30-PAY,NRG-2026-05-01-030844,check_vote,1,2007,4359,matched advisory vote
+NRG-2025-05-01-PAY,NRG-2025-05-01-025550,check_vote,1,3098,5155,matched advisory vote
+KHC-2026-05-14-PAY,KHC-2026-05-19-141397,check_vote,1,2125,4141,matched advisory vote
+KHC-2025-05-08-PAY,KHC-2025-05-13-000266,check_vote,1,2124,4861,matched advisory vote
+EFX-2026-05-07-PAY,EFX-2026-05-13-127556,,0,1968,4721,matched advisory vote
+EFX-2025-05-08-PAY,EFX-2025-05-09-029348,,0,1968,4121,matched advisory vote
+HCA-2026-04-23-PAY,HCA-2026-04-28-106142,check_vote,1,2016,4298,matched advisory vote
+HCA-2025-04-24-PAY,HCA-2025-04-29-054832,check_vote,1,6746,9695,matched advisory vote
+ICE-2026-05-15-PAY,ICE-2026-05-19-134700,check_vote,1,1999,4808,matched advisory vote
+ICE-2025-05-16-PAY,ICE-2025-05-21-047824,check_vote,1,1982,4438,matched advisory vote
+FIX-2026-05-18-PAY,FIX-2026-05-21-000245,,1,1959,3899,matched advisory vote
+FIX-2025-05-16-PAY,FIX-2025-05-22-000407,,1,1958,5377,matched advisory vote
+BEN-2026-02-03-PAY,BEN-2026-02-05-046314,check_vote,1,3352,5972,matched advisory vote
+LVS-2026-05-14-PAY,LVS-2026-05-18-000031,check_vote,1,2021,3653,matched advisory vote
+LVS-2025-05-15-PAY,LVS-2025-05-16-000082,check_vote,1,2021,3706,matched advisory vote
+HPQ-2026-04-16-PAY,HPQ-2026-04-21-000015,check_vote,1,3205,5302,matched advisory vote
+HPQ-2025-04-14-PAY,HPQ-2025-04-17-000014,check_vote,1,1873,4108,matched advisory vote
+VTRS-2026-05-15-PAY,VTRS-2026-05-15-013002,check_vote,1,1897,4481,matched advisory vote
+VTRS-2025-12-05-PAY,VTRS-2025-12-05-039263,check_vote,1,1901,4403,matched advisory vote
+LYV-2026-06-11-PAY,LYV-2026-06-12-174146,vote_weak check_vote,1,2073,3998,matched advisory vote
+LYV-2025-06-12-PAY,LYV-2025-06-13-094918,vote_weak check_vote,1,2456,4180,matched advisory vote
+CMI-2026-05-12-PAY,CMI-2026-05-14-039158,check_vote proxy,1,1916,4900,matched advisory vote
+CMI-2025-05-13-PAY,CMI-2025-05-15-029877,check_vote,1,1916,4279,matched advisory vote
+D-2026-05-05-PAY,D-2026-05-07-115180,vote_weak check_vote,1,1991,4527,matched advisory vote
+D-2025-05-07-PAY,D-2025-05-09-046340,vote_weak check_vote,1,1991,3976,matched advisory vote
+SPG-2026-05-13-PAY,SPG-2026-05-15-038320,check_vote,1,2088,4151,matched advisory vote
+SPG-2025-05-14-PAY,SPG-2025-05-15-004238,check_vote,1,3088,12019,matched advisory vote
+MSCI-2026-04-21-PAY,MSCI-2026-04-23-000023,,1,2056,3852,matched advisory vote
+MSCI-2025-04-22-PAY,MSCI-2025-04-24-000098,,1,2056,4089,matched advisory vote
+EXC-2026-04-28-PAY,EXC-2026-04-30-000040,,1,1907,3565,matched advisory vote
+EXC-2025-04-29-PAY,EXC-2025-05-05-000074,,1,1904,3559,matched advisory vote
+APP-2026-06-03-PAY,APP-2026-06-05-000028,check_vote,1,1999,5416,matched advisory vote
+CNC-2026-05-12-PAY,CNC-2026-05-15-000077,check_vote,1,2006,4645,matched advisory vote
+CNC-2025-05-13-PAY,CNC-2025-05-14-000063,check_vote,1,2006,4356,matched advisory vote
+NSC-2026-05-07-PAY,NSC-2026-05-08-127620,check_vote,1,2014,3788,matched advisory vote
+NSC-2025-05-08-PAY,NSC-2025-05-09-066914,check_vote,1,2036,3754,matched advisory vote
+DDOG-2026-06-15-PAY,DDOG-2026-06-16-028118,check_vote proxy,1,2029,4091,matched advisory vote
+DDOG-2025-06-03-PAY,DDOG-2025-06-05-000108,check_vote proxy,1,3530,5727,matched advisory vote
+MET-2026-06-16-PAY,MET-2026-06-22-000026,vote_weak columns check_vote proxy,1,2363,3986,matched advisory vote
+MET-2025-06-17-PAY,MET-2025-06-20-000126,vote_weak columns check_vote,1,2363,3977,matched advisory vote
+CRH-2026-05-07-PAY,CRH-2026-05-07-021560,,1,2556,7016,matched advisory vote
+CRH-2025-05-08-PAY,CRH-2025-05-09-015342,vote_weak,1,6381,10660,matched advisory vote
+TDY-2026-04-22-PAY,TDY-2026-04-23-104187,,0,11690,15001,matched advisory vote
+TDY-2025-04-23-PAY,TDY-2025-04-24-054478,,0,4370,6650,matched advisory vote
+IDXX-2026-05-12-PAY,IDXX-2026-05-15-000064,check_vote,0,4766,7195,matched advisory vote
+IDXX-2025-05-07-PAY,IDXX-2025-05-09-000054,check_vote,0,5611,8012,matched advisory vote
+HUM-2026-04-16-PAY,HUM-2026-04-20-024393,check_vote,1,1964,4642,matched advisory vote
+HUM-2025-04-17-PAY,HUM-2025-04-18-048976,check_vote,1,1964,4197,matched advisory vote
+LHX-2026-05-11-PAY,LHX-2026-05-12-038170,check_vote,1,1939,4514,matched advisory vote
+LHX-2025-04-18-PAY,LHX-2025-04-22-002451,check_vote,1,1941,4628,matched advisory vote
+ELV-2026-05-13-PAY,ELV-2026-05-13-000031,check_vote,1,2028,3804,matched advisory vote
+ELV-2025-05-14-PAY,ELV-2025-05-14-000046,check_vote,1,2028,3554,matched advisory vote
+LITE-2026-11-18-PAY,LITE-2026-11-23-000420,check_vote,1,2025,3664,matched advisory vote
+LITE-2025-11-19-PAY,LITE-2025-11-24-000615,check_vote,1,2848,4464,matched advisory vote
+STLD-2026-05-06-PAY,STLD-2026-05-08-035826,vote_weak check_vote,1,1976,4429,matched advisory vote
+STLD-2025-04-25-PAY,STLD-2025-04-29-002901,vote_weak check_vote,1,1979,4283,matched advisory vote
+OTIS-2026-05-27-PAY,OTIS-2026-05-29-015389,check_vote,1,2401,4767,matched advisory vote
+OTIS-2025-05-15-PAY,OTIS-2025-05-16-012360,check_vote,1,2401,4832,matched advisory vote
+VLO-2026-05-07-PAY,VLO-2026-05-08-019806,,0,2430,8769,matched advisory vote
+VLO-2025-05-06-PAY,VLO-2025-05-09-000010,,0,2312,8546,matched advisory vote
+PKG-2026-05-12-PAY,PKG-2026-05-13-127602,vote_weak advisory,0,1910,3208,matched advisory vote
+PKG-2025-05-07-PAY,PKG-2025-05-12-064584,vote_weak advisory,0,1909,3267,matched advisory vote
+FSLR-2026-05-13-PAY,FSLR-2026-05-15-000096,check_vote,1,2003,4431,matched advisory vote
+FSLR-2025-05-14-PAY,FSLR-2025-05-16-000023,check_vote,1,2006,4099,matched advisory vote
+TRV-2026-05-20-PAY,TRV-2026-05-22-000103,vote_weak check_vote,1,2960,4737,matched advisory vote
+TRV-2025-05-21-PAY,TRV-2025-05-23-000019,vote_weak check_vote,1,2918,5126,matched advisory vote
+PCAR-2026-04-28-PAY,PCAR-2026-05-01-113876,advisory check_vote proxy,1,3765,5505,matched advisory vote
+PCAR-2025-04-29-PAY,PCAR-2025-05-02-057811,advisory check_vote proxy,1,3681,5748,matched advisory vote
+REGN-2026-06-12-PAY,REGN-2026-06-17-000340,check_vote,0,1977,3574,matched advisory vote
+REGN-2025-06-13-PAY,REGN-2025-06-18-000518,check_vote,0,1994,5459,matched advisory vote
+GWW-2026-04-29-PAY,GWW-2026-05-01-025575,columns,0,1968,4124,The first count measures attendance. Read the votes cast for and against in the sentence.
+GWW-2025-04-30-PAY,GWW-2025-05-05-021496,columns,0,1965,5359,The first count measures attendance. Read the votes cast for and against in the sentence.
+EXR-2026-05-14-PAY,EXR-2026-05-15-000027,,1,1983,3619,matched advisory vote
+EXR-2025-05-21-PAY,EXR-2025-05-23-015917,,1,3278,4975,matched advisory vote
+ECHO-2026-10-30-PAY,ECHO-2026-11-03-108960,vote_weak check_vote,0,1998,3542,matched advisory vote
+SN-2026-06-18-PAY,SN-2026-06-18-000022,vote_weak,1,3304,6225,matched advisory vote
+BIIB-2026-06-09-PAY,BIIB-2026-06-10-187303,check_vote,1,1980,3516,matched advisory vote
+BIIB-2025-06-17-PAY,BIIB-2025-06-23-097747,check_vote,1,1987,3649,matched advisory vote
+GDDY-2026-06-03-PAY,GDDY-2026-06-05-000030,check_vote,1,3465,5790,matched advisory vote
+GDDY-2025-06-04-PAY,GDDY-2025-06-10-000070,check_vote,1,4051,6701,matched advisory vote
+AKAM-2026-05-13-PAY,AKAM-2026-05-13-000042,check_vote,0,7302,9602,matched advisory vote
+AKAM-2025-05-14-PAY,AKAM-2025-05-16-070445,check_vote,0,2819,7118,matched advisory vote
+AIZ-2026-05-21-PAY,AIZ-2026-05-22-000018,check_vote,1,3192,4955,matched advisory vote
+AIZ-2025-05-21-PAY,AIZ-2025-05-23-000018,check_vote,1,5272,7680,matched advisory vote
+HSY-2026-05-05-PAY,HSY-2026-05-08-021065,check_vote,1,1977,4149,matched advisory vote
+HSY-2025-05-06-PAY,HSY-2025-05-08-000035,check_vote,1,1977,4391,matched advisory vote
+SYK-2026-05-06-PAY,SYK-2026-05-08-000013,check_vote,1,2239,3696,matched advisory vote
+SYK-2025-05-08-PAY,SYK-2025-05-13-000051,check_vote,1,4281,6559,matched advisory vote
+CHTR-2026-04-21-PAY,CHTR-2026-04-23-009220,check_vote,1,3113,5718,matched advisory vote
+TWLO-2026-06-16-PAY,TWLO-2026-06-17-017444,check_vote,1,3681,6093,matched advisory vote
+TWLO-2025-06-10-PAY,TWLO-2025-06-11-015756,check_vote,1,3416,6484,matched advisory vote
+ADI-2026-03-11-PAY,ADI-2026-03-12-000010,check_vote,1,3603,6489,matched advisory vote
+ADI-2025-03-12-PAY,ADI-2025-03-13-000016,check_vote,1,2578,5581,matched advisory vote
+VRT-2026-06-17-PAY,VRT-2026-06-18-174898,check_vote,1,1924,4144,matched advisory vote
+VRT-2025-06-18-PAY,VRT-2025-06-20-094674,check_vote,1,1921,4077,matched advisory vote
+MPWR-2026-06-11-PAY,MPWR-2026-06-12-014084,vote_weak check_vote,1,2223,3944,matched advisory vote
+MPWR-2025-06-12-PAY,MPWR-2025-06-16-013745,vote_weak check_vote,1,4711,7061,matched advisory vote
+KEYS-2026-03-19-PAY,KEYS-2026-03-24-002381,check_vote,1,1981,3860,matched advisory vote
+KEYS-2025-03-20-PAY,KEYS-2025-03-25-002064,vote_weak check_vote,1,1981,4801,matched advisory vote
+SOLV-2026-05-15-PAY,SOLV-2026-05-20-000017,check_vote,1,2090,3592,matched advisory vote
+SOLV-2025-04-30-PAY,SOLV-2025-05-02-000038,vote_weak check_vote,1,2123,4264,matched advisory vote
+SBAC-2026-05-22-PAY,SBAC-2026-05-22-149656,vote_weak,1,2011,3553,matched advisory vote
+SBAC-2025-05-23-PAY,SBAC-2025-05-23-074669,vote_weak,1,2010,3536,matched advisory vote
+MOS-2025-05-29-PAY,MOS-2025-06-02-000025,vote_weak check_vote,1,1981,4447,matched advisory vote
+KDP-2026-06-16-PAY,KDP-2026-06-18-177266,check_vote,1,2007,4261,matched advisory vote
+KDP-2025-06-18-PAY,KDP-2025-06-23-096767,check_vote,1,2012,3637,matched advisory vote
+MSI-2026-05-18-PAY,MSI-2026-05-20-139004,check_vote,1,1999,3549,matched advisory vote
+MSI-2025-05-15-PAY,MSI-2025-05-19-064714,check_vote,1,1999,3813,matched advisory vote
+ETN-2026-04-22-PAY,ETN-2026-04-23-105117,check_vote,1,2588,4879,matched advisory vote
+ETN-2025-04-23-PAY,ETN-2025-04-24-000129,check_vote,1,1925,4360,matched advisory vote
+VST-2026-04-29-PAY,VST-2026-05-04-019029,vote_weak,1,1981,4330,matched advisory vote
+VST-2025-04-30-PAY,VST-2025-05-05-057930,vote_weak check_vote,1,6037,10056,matched advisory vote
+IFF-2026-04-29-PAY,IFF-2026-05-04-009960,vote_weak check_vote,1,2091,4209,matched advisory vote
+IFF-2025-05-01-PAY,IFF-2025-05-07-009165,vote_weak check_vote,1,2089,4198,matched advisory vote

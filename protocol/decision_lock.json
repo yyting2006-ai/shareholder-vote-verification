@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-17T14:47:18.881288+00:00",
+  "files": {
+    "code/decision_probe.py": "2305f77aa7095a97c7c8a4356f96924255254fcad472b28e9be13afffdb87ea9",
+    "protocol/decision_probe.md": "6b12396642a1f46ac1b48c5aae0918925cd1b50dfecdbc83ec5336aa9f91fd59",
+    "decision/inputs.jsonl": "dd6a4c19f9c1d04048611521b04949c922763eb5ccaf42d605a6883339e3fe4e",
+    "protocol/checkpoints.json": "4f0f6e82121b3027afb83f48fa08d46d1449b80ca38ac3018913c2a75f392e93",
+    "code/generate.py": "463918ba593aa71ab9c9712eefa5f419f99a5546ed5249a7ad4e7b23e3e5cd40"
+  }
+}

@@ -1,0 +1,1125 @@
+{"task":"AAPL-2025-02-25-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 8,397,138,183.\nVotes AGAINST: 691,312,529."}
+{"task":"AAPL-2025-02-25-PAY","condition":"opposition","prompt":"Votes opposing the board: 691,312,529.\nTotal FOR plus AGAINST: 9,088,450,712."}
+{"task":"AAPL-2025-02-25-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.6065%."}
+{"task":"AAPL-2025-02-25-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,041,899,819.\nVotes AGAINST: 7,963,197,675."}
+{"task":"AAPL-2025-02-25-SH04","condition":"opposition","prompt":"Votes opposing the board: 1,041,899,819.\nTotal FOR plus AGAINST: 9,005,097,494."}
+{"task":"AAPL-2025-02-25-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 11.5701%."}
+{"task":"AAPL-2025-02-25-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 802,117,145.\nVotes AGAINST: 8,198,486,901."}
+{"task":"AAPL-2025-02-25-SH05","condition":"opposition","prompt":"Votes opposing the board: 802,117,145.\nTotal FOR plus AGAINST: 9,000,604,046."}
+{"task":"AAPL-2025-02-25-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 8.9118%."}
+{"task":"AAPL-2025-02-25-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 210,451,697.\nVotes AGAINST: 8,843,175,086."}
+{"task":"AAPL-2025-02-25-SH06","condition":"opposition","prompt":"Votes opposing the board: 210,451,697.\nTotal FOR plus AGAINST: 9,053,626,783."}
+{"task":"AAPL-2025-02-25-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 2.3245%."}
+{"task":"AAPL-2025-02-25-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 169,119,141.\nVotes AGAINST: 8,884,470,350."}
+{"task":"AAPL-2025-02-25-SH07","condition":"opposition","prompt":"Votes opposing the board: 169,119,141.\nTotal FOR plus AGAINST: 9,053,589,491."}
+{"task":"AAPL-2025-02-25-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 1.8680%."}
+{"task":"AAPL-2026-02-24-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 8,304,055,118.\nVotes AGAINST: 781,645,634."}
+{"task":"AAPL-2026-02-24-PAY","condition":"opposition","prompt":"Votes opposing the board: 781,645,634.\nTotal FOR plus AGAINST: 9,085,700,752."}
+{"task":"AAPL-2026-02-24-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.6030%."}
+{"task":"AAPL-2026-02-24-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 129,158,181.\nVotes AGAINST: 8,939,194,258."}
+{"task":"AAPL-2026-02-24-SH05","condition":"opposition","prompt":"Votes opposing the board: 129,158,181.\nTotal FOR plus AGAINST: 9,068,352,439."}
+{"task":"AAPL-2026-02-24-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 1.4243%."}
+{"task":"ABBV-2025-05-09-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,196,778,926.\nVotes AGAINST: 78,389,723."}
+{"task":"ABBV-2025-05-09-PAY","condition":"opposition","prompt":"Votes opposing the board: 78,389,723.\nTotal FOR plus AGAINST: 1,275,168,649."}
+{"task":"ABBV-2025-05-09-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.1474%."}
+{"task":"ABBV-2025-05-09-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 629,404,864.\nVotes AGAINST: 646,785,440."}
+{"task":"ABBV-2025-05-09-SH05","condition":"opposition","prompt":"Votes opposing the board: 629,404,864.\nTotal FOR plus AGAINST: 1,276,190,304."}
+{"task":"ABBV-2025-05-09-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 49.3190%."}
+{"task":"ABBV-2026-05-08-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,228,615,745.\nVotes AGAINST: 69,336,359."}
+{"task":"ABBV-2026-05-08-PAY","condition":"opposition","prompt":"Votes opposing the board: 69,336,359.\nTotal FOR plus AGAINST: 1,297,952,104."}
+{"task":"ABBV-2026-05-08-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.3420%."}
+{"task":"ABBV-2026-05-08-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 515,626,009.\nVotes AGAINST: 787,253,970."}
+{"task":"ABBV-2026-05-08-SH05","condition":"opposition","prompt":"Votes opposing the board: 515,626,009.\nTotal FOR plus AGAINST: 1,302,879,979."}
+{"task":"ABBV-2026-05-08-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 39.5759%."}
+{"task":"ABT-2025-04-25-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,224,503,868.\nVotes AGAINST: 130,699,445."}
+{"task":"ABT-2025-04-25-PAY","condition":"opposition","prompt":"Votes opposing the board: 130,699,445.\nTotal FOR plus AGAINST: 1,355,203,313."}
+{"task":"ABT-2025-04-25-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 9.6443%."}
+{"task":"ABT-2026-04-24-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,228,911,693.\nVotes AGAINST: 126,315,146."}
+{"task":"ABT-2026-04-24-PAY","condition":"opposition","prompt":"Votes opposing the board: 126,315,146.\nTotal FOR plus AGAINST: 1,355,226,839."}
+{"task":"ABT-2026-04-24-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 9.3206%."}
+{"task":"ACN-2025-02-06-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 413,337,606.\nVotes AGAINST: 45,189,482."}
+{"task":"ACN-2025-02-06-PAY","condition":"opposition","prompt":"Votes opposing the board: 45,189,482.\nTotal FOR plus AGAINST: 458,527,088."}
+{"task":"ACN-2025-02-06-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 9.8554%."}
+{"task":"ACN-2026-01-28-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 400,199,445.\nVotes AGAINST: 55,968,491."}
+{"task":"ACN-2026-01-28-PAY","condition":"opposition","prompt":"Votes opposing the board: 55,968,491.\nTotal FOR plus AGAINST: 456,167,936."}
+{"task":"ACN-2026-01-28-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 12.2693%."}
+{"task":"ADBE-2025-04-22-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 259,027,865.\nVotes AGAINST: 63,389,204."}
+{"task":"ADBE-2025-04-22-PAY","condition":"opposition","prompt":"Votes opposing the board: 63,389,204.\nTotal FOR plus AGAINST: 322,417,069."}
+{"task":"ADBE-2025-04-22-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 19.6606%."}
+{"task":"ADBE-2025-04-22-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 153,733,558.\nVotes AGAINST: 168,426,385."}
+{"task":"ADBE-2025-04-22-SH05","condition":"opposition","prompt":"Votes opposing the board: 153,733,558.\nTotal FOR plus AGAINST: 322,159,943."}
+{"task":"ADBE-2025-04-22-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 47.7196%."}
+{"task":"ADBE-2026-04-15-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 148,837,167.\nVotes AGAINST: 144,993,886."}
+{"task":"ADBE-2026-04-15-PAY","condition":"opposition","prompt":"Votes opposing the board: 144,993,886.\nTotal FOR plus AGAINST: 293,831,053."}
+{"task":"ADBE-2026-04-15-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 49.3460%."}
+{"task":"ADBE-2026-04-15-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 23,956,990.\nVotes AGAINST: 269,589,945."}
+{"task":"ADBE-2026-04-15-SH05","condition":"opposition","prompt":"Votes opposing the board: 23,956,990.\nTotal FOR plus AGAINST: 293,546,935."}
+{"task":"ADBE-2026-04-15-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 8.1612%."}
+{"task":"ADBE-2026-04-15-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 38,813,057.\nVotes AGAINST: 253,504,241."}
+{"task":"ADBE-2026-04-15-SH06","condition":"opposition","prompt":"Votes opposing the board: 38,813,057.\nTotal FOR plus AGAINST: 292,317,298."}
+{"task":"ADBE-2026-04-15-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 13.2777%."}
+{"task":"ADBE-2026-04-15-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,501,051.\nVotes AGAINST: 290,666,105."}
+{"task":"ADBE-2026-04-15-SH07","condition":"opposition","prompt":"Votes opposing the board: 1,501,051.\nTotal FOR plus AGAINST: 292,167,156."}
+{"task":"ADBE-2026-04-15-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 0.5138%."}
+{"task":"ADBE-2026-04-15-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 26,993,426.\nVotes AGAINST: 249,732,648."}
+{"task":"ADBE-2026-04-15-SH08","condition":"opposition","prompt":"Votes opposing the board: 26,993,426.\nTotal FOR plus AGAINST: 276,726,074."}
+{"task":"ADBE-2026-04-15-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 9.7546%."}
+{"task":"AMAT-2025-03-06-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 544,787,137.\nVotes AGAINST: 47,074,703."}
+{"task":"AMAT-2025-03-06-PAY","condition":"opposition","prompt":"Votes opposing the board: 47,074,703.\nTotal FOR plus AGAINST: 591,861,840."}
+{"task":"AMAT-2025-03-06-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.9537%."}
+{"task":"AMAT-2026-03-12-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 552,486,796.\nVotes AGAINST: 41,457,649."}
+{"task":"AMAT-2026-03-12-PAY","condition":"opposition","prompt":"Votes opposing the board: 41,457,649.\nTotal FOR plus AGAINST: 593,944,445."}
+{"task":"AMAT-2026-03-12-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.9801%."}
+{"task":"AMD-2025-05-14-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 760,451,927.\nVotes AGAINST: 127,503,584."}
+{"task":"AMD-2025-05-14-PAY","condition":"opposition","prompt":"Votes opposing the board: 127,503,584.\nTotal FOR plus AGAINST: 887,955,511."}
+{"task":"AMD-2025-05-14-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 14.3592%."}
+{"task":"AMD-2026-05-13-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 924,311,642.\nVotes AGAINST: 73,373,753."}
+{"task":"AMD-2026-05-13-PAY","condition":"opposition","prompt":"Votes opposing the board: 73,373,753.\nTotal FOR plus AGAINST: 997,685,395."}
+{"task":"AMD-2026-05-13-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.3544%."}
+{"task":"AMGN-2025-05-23-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 381,269,281.\nVotes AGAINST: 21,382,050."}
+{"task":"AMGN-2025-05-23-PAY","condition":"opposition","prompt":"Votes opposing the board: 21,382,050.\nTotal FOR plus AGAINST: 402,651,331."}
+{"task":"AMGN-2025-05-23-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.3103%."}
+{"task":"AMGN-2026-05-19-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 399,315,381.\nVotes AGAINST: 11,987,682."}
+{"task":"AMGN-2026-05-19-PAY","condition":"opposition","prompt":"Votes opposing the board: 11,987,682.\nTotal FOR plus AGAINST: 411,303,063."}
+{"task":"AMGN-2026-05-19-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 2.9146%."}
+{"task":"AMGN-2026-05-19-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 72,902,413.\nVotes AGAINST: 338,465,655."}
+{"task":"AMGN-2026-05-19-SH04","condition":"opposition","prompt":"Votes opposing the board: 72,902,413.\nTotal FOR plus AGAINST: 411,368,068."}
+{"task":"AMGN-2026-05-19-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 17.7219%."}
+{"task":"AMT-2025-05-14-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 378,040,886.\nVotes AGAINST: 22,168,168."}
+{"task":"AMT-2025-05-14-PAY","condition":"opposition","prompt":"Votes opposing the board: 22,168,168.\nTotal FOR plus AGAINST: 400,209,054."}
+{"task":"AMT-2025-05-14-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.5391%."}
+{"task":"AMT-2026-05-20-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 377,995,948.\nVotes AGAINST: 24,171,637."}
+{"task":"AMT-2026-05-20-PAY","condition":"opposition","prompt":"Votes opposing the board: 24,171,637.\nTotal FOR plus AGAINST: 402,167,585."}
+{"task":"AMT-2026-05-20-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.0103%."}
+{"task":"AMZN-2025-05-21-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 6,059,926,829.\nVotes AGAINST: 1,705,963,330."}
+{"task":"AMZN-2025-05-21-PAY","condition":"opposition","prompt":"Votes opposing the board: 1,705,963,330.\nTotal FOR plus AGAINST: 7,765,890,159."}
+{"task":"AMZN-2025-05-21-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 21.9674%."}
+{"task":"AMZN-2026-05-20-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 7,391,737,243.\nVotes AGAINST: 470,466,853."}
+{"task":"AMZN-2026-05-20-PAY","condition":"opposition","prompt":"Votes opposing the board: 470,466,853.\nTotal FOR plus AGAINST: 7,862,204,096."}
+{"task":"AMZN-2026-05-20-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.9839%."}
+{"task":"ANET-2025-05-30-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 613,624,231.\nVotes AGAINST: 374,475,398."}
+{"task":"ANET-2025-05-30-PAY","condition":"opposition","prompt":"Votes opposing the board: 374,475,398.\nTotal FOR plus AGAINST: 988,099,629."}
+{"task":"ANET-2025-05-30-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 37.8985%."}
+{"task":"ANET-2026-05-29-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 624,907,669.\nVotes AGAINST: 410,157,079."}
+{"task":"ANET-2026-05-29-PAY","condition":"opposition","prompt":"Votes opposing the board: 410,157,079.\nTotal FOR plus AGAINST: 1,035,064,748."}
+{"task":"ANET-2026-05-29-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 39.6262%."}
+{"task":"AVGO-2025-04-21-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 3,387,380,526.\nVotes AGAINST: 274,703,048."}
+{"task":"AVGO-2025-04-21-PAY","condition":"opposition","prompt":"Votes opposing the board: 274,703,048.\nTotal FOR plus AGAINST: 3,662,083,574."}
+{"task":"AVGO-2025-04-21-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.5013%."}
+{"task":"AVGO-2026-04-20-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,433,503,375.\nVotes AGAINST: 1,232,879,962."}
+{"task":"AVGO-2026-04-20-PAY","condition":"opposition","prompt":"Votes opposing the board: 1,232,879,962.\nTotal FOR plus AGAINST: 3,666,383,337."}
+{"task":"AVGO-2026-04-20-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 33.6266%."}
+{"task":"AXP-2025-04-29-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 5,356,660.\nVotes AGAINST: 555,835,471."}
+{"task":"AXP-2025-04-29-SH04","condition":"opposition","prompt":"Votes opposing the board: 5,356,660.\nTotal FOR plus AGAINST: 561,192,131."}
+{"task":"AXP-2025-04-29-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 0.9545%."}
+{"task":"AXP-2025-04-29-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 5,702,288.\nVotes AGAINST: 554,154,397."}
+{"task":"AXP-2025-04-29-SH05","condition":"opposition","prompt":"Votes opposing the board: 5,702,288.\nTotal FOR plus AGAINST: 559,856,685."}
+{"task":"AXP-2025-04-29-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 1.0185%."}
+{"task":"AXP-2026-05-05-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 514,533,900.\nVotes AGAINST: 36,826,160."}
+{"task":"AXP-2026-05-05-PAY","condition":"opposition","prompt":"Votes opposing the board: 36,826,160.\nTotal FOR plus AGAINST: 551,360,060."}
+{"task":"AXP-2026-05-05-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.6791%."}
+{"task":"AXP-2026-05-05-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 2,337,250.\nVotes AGAINST: 545,381,232."}
+{"task":"AXP-2026-05-05-SH04","condition":"opposition","prompt":"Votes opposing the board: 2,337,250.\nTotal FOR plus AGAINST: 547,718,482."}
+{"task":"AXP-2026-05-05-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 0.4267%."}
+{"task":"AXP-2026-05-05-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 4,726,442.\nVotes AGAINST: 543,455,686."}
+{"task":"AXP-2026-05-05-SH05","condition":"opposition","prompt":"Votes opposing the board: 4,726,442.\nTotal FOR plus AGAINST: 548,182,128."}
+{"task":"AXP-2026-05-05-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 0.8622%."}
+{"task":"BA-2025-04-24-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 435,222,142.\nVotes AGAINST: 73,027,076."}
+{"task":"BA-2025-04-24-PAY","condition":"opposition","prompt":"Votes opposing the board: 73,027,076.\nTotal FOR plus AGAINST: 508,249,218."}
+{"task":"BA-2025-04-24-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 14.3684%."}
+{"task":"BA-2025-04-24-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 16,406,375.\nVotes AGAINST: 490,525,504."}
+{"task":"BA-2025-04-24-SH04","condition":"opposition","prompt":"Votes opposing the board: 16,406,375.\nTotal FOR plus AGAINST: 506,931,879."}
+{"task":"BA-2025-04-24-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 3.2364%."}
+{"task":"BA-2025-04-24-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 33,150,447.\nVotes AGAINST: 468,394,292."}
+{"task":"BA-2025-04-24-SH05","condition":"opposition","prompt":"Votes opposing the board: 33,150,447.\nTotal FOR plus AGAINST: 501,544,739."}
+{"task":"BA-2025-04-24-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 6.6097%."}
+{"task":"BA-2026-04-17-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 484,097,165.\nVotes AGAINST: 55,595,642."}
+{"task":"BA-2026-04-17-PAY","condition":"opposition","prompt":"Votes opposing the board: 55,595,642.\nTotal FOR plus AGAINST: 539,692,807."}
+{"task":"BA-2026-04-17-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 10.3013%."}
+{"task":"BA-2026-04-17-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 13,933,081.\nVotes AGAINST: 521,642,088."}
+{"task":"BA-2026-04-17-SH04","condition":"opposition","prompt":"Votes opposing the board: 13,933,081.\nTotal FOR plus AGAINST: 535,575,169."}
+{"task":"BA-2026-04-17-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 2.6015%."}
+{"task":"BA-2026-04-17-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 214,181,855.\nVotes AGAINST: 325,275,102."}
+{"task":"BA-2026-04-17-SH05","condition":"opposition","prompt":"Votes opposing the board: 214,181,855.\nTotal FOR plus AGAINST: 539,456,957."}
+{"task":"BA-2026-04-17-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 39.7032%."}
+{"task":"BAC-2025-04-22-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 4,134,323,650.\nVotes AGAINST: 1,483,801,400."}
+{"task":"BAC-2025-04-22-PAY","condition":"opposition","prompt":"Votes opposing the board: 1,483,801,400.\nTotal FOR plus AGAINST: 5,618,125,050."}
+{"task":"BAC-2025-04-22-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 26.4110%."}
+{"task":"BAC-2025-04-22-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 93,403,817.\nVotes AGAINST: 5,521,489,525."}
+{"task":"BAC-2025-04-22-SH05","condition":"opposition","prompt":"Votes opposing the board: 93,403,817.\nTotal FOR plus AGAINST: 5,614,893,342."}
+{"task":"BAC-2025-04-22-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 1.6635%."}
+{"task":"BAC-2025-04-22-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 357,167,054.\nVotes AGAINST: 5,229,397,462."}
+{"task":"BAC-2025-04-22-SH06","condition":"opposition","prompt":"Votes opposing the board: 357,167,054.\nTotal FOR plus AGAINST: 5,586,564,516."}
+{"task":"BAC-2025-04-22-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 6.3933%."}
+{"task":"BAC-2025-04-22-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 907,063,904.\nVotes AGAINST: 4,690,427,599."}
+{"task":"BAC-2025-04-22-SH07","condition":"opposition","prompt":"Votes opposing the board: 907,063,904.\nTotal FOR plus AGAINST: 5,597,491,503."}
+{"task":"BAC-2025-04-22-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 16.2048%."}
+{"task":"BAC-2025-04-22-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 916,014,683.\nVotes AGAINST: 4,684,750,242."}
+{"task":"BAC-2025-04-22-SH08","condition":"opposition","prompt":"Votes opposing the board: 916,014,683.\nTotal FOR plus AGAINST: 5,600,764,925."}
+{"task":"BAC-2025-04-22-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 16.3552%."}
+{"task":"BAC-2026-05-04-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 5,057,118,573.\nVotes AGAINST: 249,905,462."}
+{"task":"BAC-2026-05-04-PAY","condition":"opposition","prompt":"Votes opposing the board: 249,905,462.\nTotal FOR plus AGAINST: 5,307,024,035."}
+{"task":"BAC-2026-05-04-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.7090%."}
+{"task":"BAC-2026-05-04-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,718,928,496.\nVotes AGAINST: 3,561,557,167."}
+{"task":"BAC-2026-05-04-SH04","condition":"opposition","prompt":"Votes opposing the board: 1,718,928,496.\nTotal FOR plus AGAINST: 5,280,485,663."}
+{"task":"BAC-2026-05-04-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 32.5525%."}
+{"task":"BAC-2026-05-04-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 341,464,001.\nVotes AGAINST: 4,941,586,372."}
+{"task":"BAC-2026-05-04-SH05","condition":"opposition","prompt":"Votes opposing the board: 341,464,001.\nTotal FOR plus AGAINST: 5,283,050,373."}
+{"task":"BAC-2026-05-04-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 6.4634%."}
+{"task":"BKNG-2025-06-03-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 24,288,898.\nVotes AGAINST: 3,156,175."}
+{"task":"BKNG-2025-06-03-PAY","condition":"opposition","prompt":"Votes opposing the board: 3,156,175.\nTotal FOR plus AGAINST: 27,445,073."}
+{"task":"BKNG-2025-06-03-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 11.5000%."}
+{"task":"BKNG-2025-06-03-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 13,464,542.\nVotes AGAINST: 14,018,112."}
+{"task":"BKNG-2025-06-03-SH04","condition":"opposition","prompt":"Votes opposing the board: 13,464,542.\nTotal FOR plus AGAINST: 27,482,654."}
+{"task":"BKNG-2025-06-03-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 48.9929%."}
+{"task":"BKNG-2026-06-02-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 567,003,024.\nVotes AGAINST: 61,561,892."}
+{"task":"BKNG-2026-06-02-PAY","condition":"opposition","prompt":"Votes opposing the board: 61,561,892.\nTotal FOR plus AGAINST: 628,564,916."}
+{"task":"BKNG-2026-06-02-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 9.7940%."}
+{"task":"BKNG-2026-06-02-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 220,677,778.\nVotes AGAINST: 406,392,027."}
+{"task":"BKNG-2026-06-02-SH05","condition":"opposition","prompt":"Votes opposing the board: 220,677,778.\nTotal FOR plus AGAINST: 627,069,805."}
+{"task":"BKNG-2026-06-02-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 35.1919%."}
+{"task":"BKNG-2026-06-02-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 64,039,145.\nVotes AGAINST: 558,090,578."}
+{"task":"BKNG-2026-06-02-SH06","condition":"opposition","prompt":"Votes opposing the board: 64,039,145.\nTotal FOR plus AGAINST: 622,129,723."}
+{"task":"BKNG-2026-06-02-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 10.2935%."}
+{"task":"BLK-2025-05-15-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 85,315,675.\nVotes AGAINST: 40,887,779."}
+{"task":"BLK-2025-05-15-PAY","condition":"opposition","prompt":"Votes opposing the board: 40,887,779.\nTotal FOR plus AGAINST: 126,203,454."}
+{"task":"BLK-2025-05-15-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 32.3983%."}
+{"task":"BLK-2025-05-15-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,657,659.\nVotes AGAINST: 123,646,698."}
+{"task":"BLK-2025-05-15-SH04","condition":"opposition","prompt":"Votes opposing the board: 1,657,659.\nTotal FOR plus AGAINST: 125,304,357."}
+{"task":"BLK-2025-05-15-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 1.3229%."}
+{"task":"BLK-2025-05-15-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,853,218.\nVotes AGAINST: 124,436,794."}
+{"task":"BLK-2025-05-15-SH05","condition":"opposition","prompt":"Votes opposing the board: 1,853,218.\nTotal FOR plus AGAINST: 126,290,012."}
+{"task":"BLK-2025-05-15-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 1.4674%."}
+{"task":"BLK-2026-05-20-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 78,657,599.\nVotes AGAINST: 42,362,921."}
+{"task":"BLK-2026-05-20-PAY","condition":"opposition","prompt":"Votes opposing the board: 42,362,921.\nTotal FOR plus AGAINST: 121,020,520."}
+{"task":"BLK-2026-05-20-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 35.0047%."}
+{"task":"BMY-2025-05-06-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,443,673,104.\nVotes AGAINST: 92,005,419."}
+{"task":"BMY-2025-05-06-PAY","condition":"opposition","prompt":"Votes opposing the board: 92,005,419.\nTotal FOR plus AGAINST: 1,535,678,523."}
+{"task":"BMY-2025-05-06-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.9912%."}
+{"task":"BMY-2026-05-05-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,459,162,310.\nVotes AGAINST: 72,490,026."}
+{"task":"BMY-2026-05-05-PAY","condition":"opposition","prompt":"Votes opposing the board: 72,490,026.\nTotal FOR plus AGAINST: 1,531,652,336."}
+{"task":"BMY-2026-05-05-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.7328%."}
+{"task":"BNY-2025-04-15-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 557,011,153.\nVotes AGAINST: 33,100,363."}
+{"task":"BNY-2025-04-15-PAY","condition":"opposition","prompt":"Votes opposing the board: 33,100,363.\nTotal FOR plus AGAINST: 590,111,516."}
+{"task":"BNY-2025-04-15-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.6092%."}
+{"task":"C-2025-04-29-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,261,018,292.\nVotes AGAINST: 118,809,977."}
+{"task":"C-2025-04-29-PAY","condition":"opposition","prompt":"Votes opposing the board: 118,809,977.\nTotal FOR plus AGAINST: 1,379,828,269."}
+{"task":"C-2025-04-29-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.6105%."}
+{"task":"C-2025-04-29-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 15,288,083.\nVotes AGAINST: 1,350,796,260."}
+{"task":"C-2025-04-29-SH07","condition":"opposition","prompt":"Votes opposing the board: 15,288,083.\nTotal FOR plus AGAINST: 1,366,084,343."}
+{"task":"C-2025-04-29-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 1.1191%."}
+{"task":"C-2025-04-29-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 85,615,890.\nVotes AGAINST: 1,276,964,635."}
+{"task":"C-2025-04-29-SH08","condition":"opposition","prompt":"Votes opposing the board: 85,615,890.\nTotal FOR plus AGAINST: 1,362,580,525."}
+{"task":"C-2025-04-29-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 6.2834%."}
+{"task":"C-2026-05-20-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 763,510,695.\nVotes AGAINST: 500,692,745."}
+{"task":"C-2026-05-20-PAY","condition":"opposition","prompt":"Votes opposing the board: 500,692,745.\nTotal FOR plus AGAINST: 1,264,203,440."}
+{"task":"C-2026-05-20-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 39.6054%."}
+{"task":"CAT-2025-06-11-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 301,439,384.\nVotes AGAINST: 17,773,391."}
+{"task":"CAT-2025-06-11-PAY","condition":"opposition","prompt":"Votes opposing the board: 17,773,391.\nTotal FOR plus AGAINST: 319,212,775."}
+{"task":"CAT-2025-06-11-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.5679%."}
+{"task":"CAT-2025-06-11-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 34,783,167.\nVotes AGAINST: 282,110,451."}
+{"task":"CAT-2025-06-11-SH04","condition":"opposition","prompt":"Votes opposing the board: 34,783,167.\nTotal FOR plus AGAINST: 316,893,618."}
+{"task":"CAT-2025-06-11-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 10.9763%."}
+{"task":"CAT-2025-06-11-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 6,574,526.\nVotes AGAINST: 311,026,909."}
+{"task":"CAT-2025-06-11-SH05","condition":"opposition","prompt":"Votes opposing the board: 6,574,526.\nTotal FOR plus AGAINST: 317,601,435."}
+{"task":"CAT-2025-06-11-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 2.0701%."}
+{"task":"CAT-2025-06-11-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 9,835,678.\nVotes AGAINST: 307,515,820."}
+{"task":"CAT-2025-06-11-SH06","condition":"opposition","prompt":"Votes opposing the board: 9,835,678.\nTotal FOR plus AGAINST: 317,351,498."}
+{"task":"CAT-2025-06-11-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 3.0993%."}
+{"task":"CAT-2026-06-10-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 307,919,503.\nVotes AGAINST: 15,792,946."}
+{"task":"CAT-2026-06-10-PAY","condition":"opposition","prompt":"Votes opposing the board: 15,792,946.\nTotal FOR plus AGAINST: 323,712,449."}
+{"task":"CAT-2026-06-10-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.8787%."}
+{"task":"CAT-2026-06-10-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 127,707,438.\nVotes AGAINST: 195,268,191."}
+{"task":"CAT-2026-06-10-SH04","condition":"opposition","prompt":"Votes opposing the board: 127,707,438.\nTotal FOR plus AGAINST: 322,975,629."}
+{"task":"CAT-2026-06-10-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 39.5409%."}
+{"task":"CMCSA-2025-06-18-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 332,155,225.\nVotes AGAINST: 37,280,056."}
+{"task":"CMCSA-2025-06-18-PAY","condition":"opposition","prompt":"Votes opposing the board: 37,280,056.\nTotal FOR plus AGAINST: 369,435,281."}
+{"task":"CMCSA-2025-06-18-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 10.0911%."}
+{"task":"CMCSA-2025-06-18-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 15,802,892.\nVotes AGAINST: 353,841,457."}
+{"task":"CMCSA-2025-06-18-SH05","condition":"opposition","prompt":"Votes opposing the board: 15,802,892.\nTotal FOR plus AGAINST: 369,644,349."}
+{"task":"CMCSA-2025-06-18-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 4.2752%."}
+{"task":"CMCSA-2025-06-18-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 98,559,891.\nVotes AGAINST: 270,904,585."}
+{"task":"CMCSA-2025-06-18-SH06","condition":"opposition","prompt":"Votes opposing the board: 98,559,891.\nTotal FOR plus AGAINST: 369,464,476."}
+{"task":"CMCSA-2025-06-18-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 26.6764%."}
+{"task":"CMCSA-2026-06-10-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 217,159,284.\nVotes AGAINST: 154,472,928."}
+{"task":"CMCSA-2026-06-10-PAY","condition":"opposition","prompt":"Votes opposing the board: 154,472,928.\nTotal FOR plus AGAINST: 371,632,212."}
+{"task":"CMCSA-2026-06-10-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 41.5661%."}
+{"task":"CMCSA-2026-06-10-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 97,883,785.\nVotes AGAINST: 272,868,586."}
+{"task":"CMCSA-2026-06-10-SH04","condition":"opposition","prompt":"Votes opposing the board: 97,883,785.\nTotal FOR plus AGAINST: 370,752,371."}
+{"task":"CMCSA-2026-06-10-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 26.4014%."}
+{"task":"COF-2025-05-08-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 312,284,834.\nVotes AGAINST: 14,264,217."}
+{"task":"COF-2025-05-08-PAY","condition":"opposition","prompt":"Votes opposing the board: 14,264,217.\nTotal FOR plus AGAINST: 326,549,051."}
+{"task":"COF-2025-05-08-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.3682%."}
+{"task":"COF-2026-05-08-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 414,536,574.\nVotes AGAINST: 81,945,395."}
+{"task":"COF-2026-05-08-PAY","condition":"opposition","prompt":"Votes opposing the board: 81,945,395.\nTotal FOR plus AGAINST: 496,481,969."}
+{"task":"COF-2026-05-08-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 16.5052%."}
+{"task":"COP-2025-05-13-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 941,241,703.\nVotes AGAINST: 31,714,210."}
+{"task":"COP-2025-05-13-PAY","condition":"opposition","prompt":"Votes opposing the board: 31,714,210.\nTotal FOR plus AGAINST: 972,955,913."}
+{"task":"COP-2025-05-13-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 3.2596%."}
+{"task":"COP-2026-05-12-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 943,706,422.\nVotes AGAINST: 39,445,969."}
+{"task":"COP-2026-05-12-PAY","condition":"opposition","prompt":"Votes opposing the board: 39,445,969.\nTotal FOR plus AGAINST: 983,152,391."}
+{"task":"COP-2026-05-12-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.0122%."}
+{"task":"CRM-2025-06-05-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 559,529,998.\nVotes AGAINST: 168,504,472."}
+{"task":"CRM-2025-06-05-PAY","condition":"opposition","prompt":"Votes opposing the board: 168,504,472.\nTotal FOR plus AGAINST: 728,034,470."}
+{"task":"CRM-2025-06-05-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 23.1451%."}
+{"task":"CSCO-2025-12-16-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,550,271,585.\nVotes AGAINST: 314,628,035."}
+{"task":"CSCO-2025-12-16-PAY","condition":"opposition","prompt":"Votes opposing the board: 314,628,035.\nTotal FOR plus AGAINST: 2,864,899,620."}
+{"task":"CSCO-2025-12-16-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 10.9822%."}
+{"task":"CSCO-2025-12-16-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 30,473,075.\nVotes AGAINST: 2,826,591,726."}
+{"task":"CSCO-2025-12-16-SH05","condition":"opposition","prompt":"Votes opposing the board: 30,473,075.\nTotal FOR plus AGAINST: 2,857,064,801."}
+{"task":"CSCO-2025-12-16-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 1.0666%."}
+{"task":"CVS-2025-05-15-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 597,945,237.\nVotes AGAINST: 413,324,138."}
+{"task":"CVS-2025-05-15-PAY","condition":"opposition","prompt":"Votes opposing the board: 413,324,138.\nTotal FOR plus AGAINST: 1,011,269,375."}
+{"task":"CVS-2025-05-15-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 40.8718%."}
+{"task":"CVS-2025-05-15-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 431,195,972.\nVotes AGAINST: 577,886,190."}
+{"task":"CVS-2025-05-15-SH04","condition":"opposition","prompt":"Votes opposing the board: 431,195,972.\nTotal FOR plus AGAINST: 1,009,082,162."}
+{"task":"CVS-2025-05-15-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 42.7315%."}
+{"task":"CVS-2026-05-14-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 976,252,194.\nVotes AGAINST: 59,088,923."}
+{"task":"CVS-2026-05-14-PAY","condition":"opposition","prompt":"Votes opposing the board: 59,088,923.\nTotal FOR plus AGAINST: 1,035,341,117."}
+{"task":"CVS-2026-05-14-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.7072%."}
+{"task":"CVS-2026-05-14-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 417,969,177.\nVotes AGAINST: 617,361,014."}
+{"task":"CVS-2026-05-14-SH05","condition":"opposition","prompt":"Votes opposing the board: 417,969,177.\nTotal FOR plus AGAINST: 1,035,330,191."}
+{"task":"CVS-2026-05-14-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 40.3706%."}
+{"task":"DE-2025-02-26-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 182,402,618.\nVotes AGAINST: 21,861,673."}
+{"task":"DE-2025-02-26-PAY","condition":"opposition","prompt":"Votes opposing the board: 21,861,673.\nTotal FOR plus AGAINST: 204,264,291."}
+{"task":"DE-2025-02-26-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 10.7026%."}
+{"task":"DE-2025-02-26-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 2,763,945.\nVotes AGAINST: 200,214,274."}
+{"task":"DE-2025-02-26-SH04","condition":"opposition","prompt":"Votes opposing the board: 2,763,945.\nTotal FOR plus AGAINST: 202,978,219."}
+{"task":"DE-2025-02-26-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 1.3617%."}
+{"task":"DE-2025-02-26-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,952,678.\nVotes AGAINST: 201,012,999."}
+{"task":"DE-2025-02-26-SH06","condition":"opposition","prompt":"Votes opposing the board: 1,952,678.\nTotal FOR plus AGAINST: 202,965,677."}
+{"task":"DE-2025-02-26-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 0.9621%."}
+{"task":"DE-2025-02-26-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 59,775,805.\nVotes AGAINST: 142,808,452."}
+{"task":"DE-2025-02-26-SH07","condition":"opposition","prompt":"Votes opposing the board: 59,775,805.\nTotal FOR plus AGAINST: 202,584,257."}
+{"task":"DE-2025-02-26-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 29.5066%."}
+{"task":"DE-2025-02-26-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 2,549,298.\nVotes AGAINST: 200,450,816."}
+{"task":"DE-2025-02-26-SH08","condition":"opposition","prompt":"Votes opposing the board: 2,549,298.\nTotal FOR plus AGAINST: 203,000,114."}
+{"task":"DE-2025-02-26-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 1.2558%."}
+{"task":"DE-2026-02-25-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 190,345,717.\nVotes AGAINST: 16,140,154."}
+{"task":"DE-2026-02-25-PAY","condition":"opposition","prompt":"Votes opposing the board: 16,140,154.\nTotal FOR plus AGAINST: 206,485,871."}
+{"task":"DE-2026-02-25-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.8166%."}
+{"task":"DE-2026-02-25-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 2,065,023.\nVotes AGAINST: 202,929,899."}
+{"task":"DE-2026-02-25-SH04","condition":"opposition","prompt":"Votes opposing the board: 2,065,023.\nTotal FOR plus AGAINST: 204,994,922."}
+{"task":"DE-2026-02-25-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 1.0074%."}
+{"task":"DE-2026-02-25-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 79,390,748.\nVotes AGAINST: 126,866,664."}
+{"task":"DE-2026-02-25-SH05","condition":"opposition","prompt":"Votes opposing the board: 79,390,748.\nTotal FOR plus AGAINST: 206,257,412."}
+{"task":"DE-2026-02-25-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 38.4911%."}
+{"task":"DE-2026-02-25-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,313,347.\nVotes AGAINST: 203,198,068."}
+{"task":"DE-2026-02-25-SH06","condition":"opposition","prompt":"Votes opposing the board: 1,313,347.\nTotal FOR plus AGAINST: 204,511,415."}
+{"task":"DE-2026-02-25-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 0.6422%."}
+{"task":"DELL-2025-06-26-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 3,593,379,725.\nVotes AGAINST: 17,280,254."}
+{"task":"DELL-2025-06-26-PAY","condition":"opposition","prompt":"Votes opposing the board: 17,280,254.\nTotal FOR plus AGAINST: 3,610,659,979."}
+{"task":"DELL-2025-06-26-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 0.4786%."}
+{"task":"DELL-2026-06-25-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 3,359,870,372.\nVotes AGAINST: 106,600,872."}
+{"task":"DELL-2026-06-25-PAY","condition":"opposition","prompt":"Votes opposing the board: 106,600,872.\nTotal FOR plus AGAINST: 3,466,471,244."}
+{"task":"DELL-2026-06-25-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 3.0752%."}
+{"task":"DIS-2025-03-20-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,085,080,187.\nVotes AGAINST: 129,915,143."}
+{"task":"DIS-2025-03-20-PAY","condition":"opposition","prompt":"Votes opposing the board: 129,915,143.\nTotal FOR plus AGAINST: 1,214,995,330."}
+{"task":"DIS-2025-03-20-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 10.6926%."}
+{"task":"DIS-2025-03-20-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 87,209,412.\nVotes AGAINST: 1,128,514,198."}
+{"task":"DIS-2025-03-20-SH04","condition":"opposition","prompt":"Votes opposing the board: 87,209,412.\nTotal FOR plus AGAINST: 1,215,723,610."}
+{"task":"DIS-2025-03-20-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 7.1735%."}
+{"task":"DIS-2025-03-20-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 18,083,415.\nVotes AGAINST: 1,199,137,353."}
+{"task":"DIS-2025-03-20-SH05","condition":"opposition","prompt":"Votes opposing the board: 18,083,415.\nTotal FOR plus AGAINST: 1,217,220,768."}
+{"task":"DIS-2025-03-20-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 1.4856%."}
+{"task":"DIS-2025-03-20-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 11,889,785.\nVotes AGAINST: 1,198,659,874."}
+{"task":"DIS-2025-03-20-SH06","condition":"opposition","prompt":"Votes opposing the board: 11,889,785.\nTotal FOR plus AGAINST: 1,210,549,659."}
+{"task":"DIS-2025-03-20-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 0.9822%."}
+{"task":"DIS-2026-03-18-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,091,655,024.\nVotes AGAINST: 181,755,217."}
+{"task":"DIS-2026-03-18-PAY","condition":"opposition","prompt":"Votes opposing the board: 181,755,217.\nTotal FOR plus AGAINST: 1,273,410,241."}
+{"task":"DIS-2026-03-18-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 14.2731%."}
+{"task":"DIS-2026-03-18-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 10,054,574.\nVotes AGAINST: 1,251,055,568."}
+{"task":"DIS-2026-03-18-SH04","condition":"opposition","prompt":"Votes opposing the board: 10,054,574.\nTotal FOR plus AGAINST: 1,261,110,142."}
+{"task":"DIS-2026-03-18-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 0.7973%."}
+{"task":"DIS-2026-03-18-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 36,841,191.\nVotes AGAINST: 1,231,354,256."}
+{"task":"DIS-2026-03-18-SH06","condition":"opposition","prompt":"Votes opposing the board: 36,841,191.\nTotal FOR plus AGAINST: 1,268,195,447."}
+{"task":"DIS-2026-03-18-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 2.9050%."}
+{"task":"DIS-2026-03-18-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 62,887,788.\nVotes AGAINST: 1,196,395,686."}
+{"task":"DIS-2026-03-18-SH07","condition":"opposition","prompt":"Votes opposing the board: 62,887,788.\nTotal FOR plus AGAINST: 1,259,283,474."}
+{"task":"DIS-2026-03-18-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 4.9939%."}
+{"task":"DUK-2025-05-01-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 471,535,597.\nVotes AGAINST: 35,410,988."}
+{"task":"DUK-2025-05-01-PAY","condition":"opposition","prompt":"Votes opposing the board: 35,410,988.\nTotal FOR plus AGAINST: 506,946,585."}
+{"task":"DUK-2025-05-01-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.9852%."}
+{"task":"DUK-2025-05-01-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 11,531,366.\nVotes AGAINST: 492,297,167."}
+{"task":"DUK-2025-05-01-SH05","condition":"opposition","prompt":"Votes opposing the board: 11,531,366.\nTotal FOR plus AGAINST: 503,828,533."}
+{"task":"DUK-2025-05-01-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 2.2887%."}
+{"task":"DUK-2026-05-07-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 496,884,668.\nVotes AGAINST: 26,030,663."}
+{"task":"DUK-2026-05-07-PAY","condition":"opposition","prompt":"Votes opposing the board: 26,030,663.\nTotal FOR plus AGAINST: 522,915,331."}
+{"task":"DUK-2026-05-07-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.9780%."}
+{"task":"EMR-2025-02-04-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 372,131,485.\nVotes AGAINST: 43,336,033."}
+{"task":"EMR-2025-02-04-PAY","condition":"opposition","prompt":"Votes opposing the board: 43,336,033.\nTotal FOR plus AGAINST: 415,467,518."}
+{"task":"EMR-2025-02-04-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 10.4307%."}
+{"task":"EMR-2026-02-03-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 378,023,847.\nVotes AGAINST: 41,258,195."}
+{"task":"EMR-2026-02-03-PAY","condition":"opposition","prompt":"Votes opposing the board: 41,258,195.\nTotal FOR plus AGAINST: 419,282,042."}
+{"task":"EMR-2026-02-03-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 9.8402%."}
+{"task":"FDX-2025-09-29-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 117,787,536.\nVotes AGAINST: 67,893,921."}
+{"task":"FDX-2025-09-29-PAY","condition":"opposition","prompt":"Votes opposing the board: 67,893,921.\nTotal FOR plus AGAINST: 185,681,457."}
+{"task":"FDX-2025-09-29-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 36.5647%."}
+{"task":"FDX-2025-09-29-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 79,007,130.\nVotes AGAINST: 106,684,739."}
+{"task":"FDX-2025-09-29-SH05","condition":"opposition","prompt":"Votes opposing the board: 79,007,130.\nTotal FOR plus AGAINST: 185,691,869."}
+{"task":"FDX-2025-09-29-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 42.5474%."}
+{"task":"FDX-2026-09-28-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 168,894,051.\nVotes AGAINST: 16,659,998."}
+{"task":"FDX-2026-09-28-PAY","condition":"opposition","prompt":"Votes opposing the board: 16,659,998.\nTotal FOR plus AGAINST: 185,554,049."}
+{"task":"FDX-2026-09-28-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.9785%."}
+{"task":"FDX-2026-09-28-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 72,957,240.\nVotes AGAINST: 112,362,887."}
+{"task":"FDX-2026-09-28-SH04","condition":"opposition","prompt":"Votes opposing the board: 72,957,240.\nTotal FOR plus AGAINST: 185,320,127."}
+{"task":"FDX-2026-09-28-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 39.3682%."}
+{"task":"FDX-2026-09-28-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 27,824,490.\nVotes AGAINST: 157,791,908."}
+{"task":"FDX-2026-09-28-SH05","condition":"opposition","prompt":"Votes opposing the board: 27,824,490.\nTotal FOR plus AGAINST: 185,616,398."}
+{"task":"FDX-2026-09-28-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 14.9903%."}
+{"task":"FDX-2026-09-28-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 2,067,079.\nVotes AGAINST: 179,575,057."}
+{"task":"FDX-2026-09-28-SH06","condition":"opposition","prompt":"Votes opposing the board: 2,067,079.\nTotal FOR plus AGAINST: 181,642,136."}
+{"task":"FDX-2026-09-28-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 1.1380%."}
+{"task":"GD-2025-05-07-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 205,330,847.\nVotes AGAINST: 8,253,825."}
+{"task":"GD-2025-05-07-PAY","condition":"opposition","prompt":"Votes opposing the board: 8,253,825.\nTotal FOR plus AGAINST: 213,584,672."}
+{"task":"GD-2025-05-07-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 3.8644%."}
+{"task":"GD-2025-05-07-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 11,639,352.\nVotes AGAINST: 200,213,458."}
+{"task":"GD-2025-05-07-SH04","condition":"opposition","prompt":"Votes opposing the board: 11,639,352.\nTotal FOR plus AGAINST: 211,852,810."}
+{"task":"GD-2025-05-07-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 5.4941%."}
+{"task":"GD-2026-05-06-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 206,325,467.\nVotes AGAINST: 4,838,656."}
+{"task":"GD-2026-05-06-PAY","condition":"opposition","prompt":"Votes opposing the board: 4,838,656.\nTotal FOR plus AGAINST: 211,164,123."}
+{"task":"GD-2026-05-06-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 2.2914%."}
+{"task":"GE-2025-05-06-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 570,651,393.\nVotes AGAINST: 234,177,988."}
+{"task":"GE-2025-05-06-PAY","condition":"opposition","prompt":"Votes opposing the board: 234,177,988.\nTotal FOR plus AGAINST: 804,829,381."}
+{"task":"GE-2025-05-06-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 29.0966%."}
+{"task":"GE-2026-05-05-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 753,387,208.\nVotes AGAINST: 27,686,972."}
+{"task":"GE-2026-05-05-PAY","condition":"opposition","prompt":"Votes opposing the board: 27,686,972.\nTotal FOR plus AGAINST: 781,074,180."}
+{"task":"GE-2026-05-05-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 3.5447%."}
+{"task":"GEV-2025-05-14-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 185,519,323.\nVotes AGAINST: 10,428,004."}
+{"task":"GEV-2025-05-14-PAY","condition":"opposition","prompt":"Votes opposing the board: 10,428,004.\nTotal FOR plus AGAINST: 195,947,327."}
+{"task":"GEV-2025-05-14-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.3218%."}
+{"task":"GEV-2026-05-20-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 183,990,315.\nVotes AGAINST: 7,733,058."}
+{"task":"GEV-2026-05-20-PAY","condition":"opposition","prompt":"Votes opposing the board: 7,733,058.\nTotal FOR plus AGAINST: 191,723,373."}
+{"task":"GEV-2026-05-20-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.0334%."}
+{"task":"GILD-2025-05-07-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 929,612,739.\nVotes AGAINST: 89,351,501."}
+{"task":"GILD-2025-05-07-PAY","condition":"opposition","prompt":"Votes opposing the board: 89,351,501.\nTotal FOR plus AGAINST: 1,018,964,240."}
+{"task":"GILD-2025-05-07-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.7689%."}
+{"task":"GILD-2026-04-30-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 954,325,805.\nVotes AGAINST: 77,503,947."}
+{"task":"GILD-2026-04-30-PAY","condition":"opposition","prompt":"Votes opposing the board: 77,503,947.\nTotal FOR plus AGAINST: 1,031,829,752."}
+{"task":"GILD-2026-04-30-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.5113%."}
+{"task":"GM-2025-06-03-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 665,089,824.\nVotes AGAINST: 65,652,240."}
+{"task":"GM-2025-06-03-PAY","condition":"opposition","prompt":"Votes opposing the board: 65,652,240.\nTotal FOR plus AGAINST: 730,742,064."}
+{"task":"GM-2025-06-03-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.9843%."}
+{"task":"GM-2025-06-03-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 101,338,542.\nVotes AGAINST: 625,743,283."}
+{"task":"GM-2025-06-03-SH05","condition":"opposition","prompt":"Votes opposing the board: 101,338,542.\nTotal FOR plus AGAINST: 727,081,825."}
+{"task":"GM-2025-06-03-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 13.9377%."}
+{"task":"GM-2026-06-02-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 642,847,031.\nVotes AGAINST: 44,473,958."}
+{"task":"GM-2026-06-02-PAY","condition":"opposition","prompt":"Votes opposing the board: 44,473,958.\nTotal FOR plus AGAINST: 687,320,989."}
+{"task":"GM-2026-06-02-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.4706%."}
+{"task":"GM-2026-06-02-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 152,263,297.\nVotes AGAINST: 531,635,494."}
+{"task":"GM-2026-06-02-SH06","condition":"opposition","prompt":"Votes opposing the board: 152,263,297.\nTotal FOR plus AGAINST: 683,898,791."}
+{"task":"GM-2026-06-02-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 22.2640%."}
+{"task":"GM-2026-06-02-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 101,084,999.\nVotes AGAINST: 582,293,907."}
+{"task":"GM-2026-06-02-SH07","condition":"opposition","prompt":"Votes opposing the board: 101,084,999.\nTotal FOR plus AGAINST: 683,378,906."}
+{"task":"GM-2026-06-02-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 14.7919%."}
+{"task":"GOOG-2025-06-06-SH03","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 756,471,373.\nVotes AGAINST: 11,733,418,965."}
+{"task":"GOOG-2025-06-06-SH03","condition":"opposition","prompt":"Votes opposing the board: 756,471,373.\nTotal FOR plus AGAINST: 12,489,890,338."}
+{"task":"GOOG-2025-06-06-SH03","condition":"percent","prompt":"Percentage of votes opposing the board: 6.0567%."}
+{"task":"GOOG-2025-06-06-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 165,058,366.\nVotes AGAINST: 12,333,347,266."}
+{"task":"GOOG-2025-06-06-SH04","condition":"opposition","prompt":"Votes opposing the board: 165,058,366.\nTotal FOR plus AGAINST: 12,498,405,632."}
+{"task":"GOOG-2025-06-06-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 1.3206%."}
+{"task":"GOOG-2025-06-06-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 48,536,978.\nVotes AGAINST: 12,433,633,691."}
+{"task":"GOOG-2025-06-06-SH05","condition":"opposition","prompt":"Votes opposing the board: 48,536,978.\nTotal FOR plus AGAINST: 12,482,170,669."}
+{"task":"GOOG-2025-06-06-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 0.3889%."}
+{"task":"GOOG-2025-06-06-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 60,479,418.\nVotes AGAINST: 12,433,074,018."}
+{"task":"GOOG-2025-06-06-SH06","condition":"opposition","prompt":"Votes opposing the board: 60,479,418.\nTotal FOR plus AGAINST: 12,493,553,436."}
+{"task":"GOOG-2025-06-06-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 0.4841%."}
+{"task":"GOOG-2025-06-06-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,025,308,238.\nVotes AGAINST: 11,459,258,020."}
+{"task":"GOOG-2025-06-06-SH07","condition":"opposition","prompt":"Votes opposing the board: 1,025,308,238.\nTotal FOR plus AGAINST: 12,484,566,258."}
+{"task":"GOOG-2025-06-06-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 8.2126%."}
+{"task":"GOOG-2025-06-06-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 3,833,807,319.\nVotes AGAINST: 8,668,262,247."}
+{"task":"GOOG-2025-06-06-SH08","condition":"opposition","prompt":"Votes opposing the board: 3,833,807,319.\nTotal FOR plus AGAINST: 12,502,069,566."}
+{"task":"GOOG-2025-06-06-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 30.6654%."}
+{"task":"GOOG-2025-06-06-SH09","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 562,088,943.\nVotes AGAINST: 11,908,869,697."}
+{"task":"GOOG-2025-06-06-SH09","condition":"opposition","prompt":"Votes opposing the board: 562,088,943.\nTotal FOR plus AGAINST: 12,470,958,640."}
+{"task":"GOOG-2025-06-06-SH09","condition":"percent","prompt":"Percentage of votes opposing the board: 4.5072%."}
+{"task":"GOOG-2025-06-06-SH11","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,540,824,205.\nVotes AGAINST: 10,905,254,456."}
+{"task":"GOOG-2025-06-06-SH11","condition":"opposition","prompt":"Votes opposing the board: 1,540,824,205.\nTotal FOR plus AGAINST: 12,446,078,661."}
+{"task":"GOOG-2025-06-06-SH11","condition":"percent","prompt":"Percentage of votes opposing the board: 12.3800%."}
+{"task":"GOOG-2025-06-06-SH12","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,783,649,389.\nVotes AGAINST: 10,696,123,222."}
+{"task":"GOOG-2025-06-06-SH12","condition":"opposition","prompt":"Votes opposing the board: 1,783,649,389.\nTotal FOR plus AGAINST: 12,479,772,611."}
+{"task":"GOOG-2025-06-06-SH12","condition":"percent","prompt":"Percentage of votes opposing the board: 14.2923%."}
+{"task":"GOOG-2025-06-06-SH13","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 655,009,180.\nVotes AGAINST: 11,809,938,038."}
+{"task":"GOOG-2025-06-06-SH13","condition":"opposition","prompt":"Votes opposing the board: 655,009,180.\nTotal FOR plus AGAINST: 12,464,947,218."}
+{"task":"GOOG-2025-06-06-SH13","condition":"percent","prompt":"Percentage of votes opposing the board: 5.2548%."}
+{"task":"GOOG-2025-06-06-SH14","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,162,422,806.\nVotes AGAINST: 11,318,061,535."}
+{"task":"GOOG-2025-06-06-SH14","condition":"opposition","prompt":"Votes opposing the board: 1,162,422,806.\nTotal FOR plus AGAINST: 12,480,484,341."}
+{"task":"GOOG-2025-06-06-SH14","condition":"percent","prompt":"Percentage of votes opposing the board: 9.3139%."}
+{"task":"GOOG-2026-06-05-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 9,989,122,717.\nVotes AGAINST: 2,333,576,331."}
+{"task":"GOOG-2026-06-05-PAY","condition":"opposition","prompt":"Votes opposing the board: 2,333,576,331.\nTotal FOR plus AGAINST: 12,322,699,048."}
+{"task":"GOOG-2026-06-05-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 18.9372%."}
+{"task":"GOOG-2026-06-05-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 906,706,984.\nVotes AGAINST: 11,427,222,293."}
+{"task":"GOOG-2026-06-05-SH05","condition":"opposition","prompt":"Votes opposing the board: 906,706,984.\nTotal FOR plus AGAINST: 12,333,929,277."}
+{"task":"GOOG-2026-06-05-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 7.3513%."}
+{"task":"GS-2025-04-23-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 152,718,642.\nVotes AGAINST: 77,964,224."}
+{"task":"GS-2025-04-23-PAY","condition":"opposition","prompt":"Votes opposing the board: 77,964,224.\nTotal FOR plus AGAINST: 230,682,866."}
+{"task":"GS-2025-04-23-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 33.7971%."}
+{"task":"GS-2025-04-23-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 3,800,556.\nVotes AGAINST: 226,632,545."}
+{"task":"GS-2025-04-23-SH05","condition":"opposition","prompt":"Votes opposing the board: 3,800,556.\nTotal FOR plus AGAINST: 230,433,101."}
+{"task":"GS-2025-04-23-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 1.6493%."}
+{"task":"GS-2025-04-23-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 4,102,901.\nVotes AGAINST: 225,168,622."}
+{"task":"GS-2025-04-23-SH06","condition":"opposition","prompt":"Votes opposing the board: 4,102,901.\nTotal FOR plus AGAINST: 229,271,523."}
+{"task":"GS-2025-04-23-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 1.7895%."}
+{"task":"GS-2025-04-23-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 34,955,259.\nVotes AGAINST: 194,171,961."}
+{"task":"GS-2025-04-23-SH07","condition":"opposition","prompt":"Votes opposing the board: 34,955,259.\nTotal FOR plus AGAINST: 229,127,220."}
+{"task":"GS-2025-04-23-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 15.2558%."}
+{"task":"GS-2026-04-29-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 153,743,916.\nVotes AGAINST: 63,974,950."}
+{"task":"GS-2026-04-29-PAY","condition":"opposition","prompt":"Votes opposing the board: 63,974,950.\nTotal FOR plus AGAINST: 217,718,866."}
+{"task":"GS-2026-04-29-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 29.3842%."}
+{"task":"HD-2025-05-22-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 193,933,942.\nVotes AGAINST: 513,939,873."}
+{"task":"HD-2025-05-22-SH04","condition":"opposition","prompt":"Votes opposing the board: 193,933,942.\nTotal FOR plus AGAINST: 707,873,815."}
+{"task":"HD-2025-05-22-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 27.3967%."}
+{"task":"HD-2025-05-22-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 116,914,429.\nVotes AGAINST: 585,622,203."}
+{"task":"HD-2025-05-22-SH05","condition":"opposition","prompt":"Votes opposing the board: 116,914,429.\nTotal FOR plus AGAINST: 702,536,632."}
+{"task":"HD-2025-05-22-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 16.6418%."}
+{"task":"HD-2026-05-21-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 6,094,427.\nVotes AGAINST: 703,282,325."}
+{"task":"HD-2026-05-21-SH06","condition":"opposition","prompt":"Votes opposing the board: 6,094,427.\nTotal FOR plus AGAINST: 709,376,752."}
+{"task":"HD-2026-05-21-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 0.8591%."}
+{"task":"HD-2026-05-21-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 62,948,880.\nVotes AGAINST: 645,876,261."}
+{"task":"HD-2026-05-21-SH08","condition":"opposition","prompt":"Votes opposing the board: 62,948,880.\nTotal FOR plus AGAINST: 708,825,141."}
+{"task":"HD-2026-05-21-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 8.8807%."}
+{"task":"HD-2026-05-21-SH09","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 186,314,484.\nVotes AGAINST: 529,442,336."}
+{"task":"HD-2026-05-21-SH09","condition":"opposition","prompt":"Votes opposing the board: 186,314,484.\nTotal FOR plus AGAINST: 715,756,820."}
+{"task":"HD-2026-05-21-SH09","condition":"percent","prompt":"Percentage of votes opposing the board: 26.0304%."}
+{"task":"HD-2026-05-21-SH10","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 101,565,129.\nVotes AGAINST: 608,334,900."}
+{"task":"HD-2026-05-21-SH10","condition":"opposition","prompt":"Votes opposing the board: 101,565,129.\nTotal FOR plus AGAINST: 709,900,029."}
+{"task":"HD-2026-05-21-SH10","condition":"percent","prompt":"Percentage of votes opposing the board: 14.3070%."}
+{"task":"HD-2026-05-21-SH11","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 57,856,691.\nVotes AGAINST: 651,068,729."}
+{"task":"HD-2026-05-21-SH11","condition":"opposition","prompt":"Votes opposing the board: 57,856,691.\nTotal FOR plus AGAINST: 708,925,420."}
+{"task":"HD-2026-05-21-SH11","condition":"percent","prompt":"Percentage of votes opposing the board: 8.1612%."}
+{"task":"HD-2026-05-21-SH12","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 6,329,736.\nVotes AGAINST: 703,080,320."}
+{"task":"HD-2026-05-21-SH12","condition":"opposition","prompt":"Votes opposing the board: 6,329,736.\nTotal FOR plus AGAINST: 709,410,056."}
+{"task":"HD-2026-05-21-SH12","condition":"percent","prompt":"Percentage of votes opposing the board: 0.8923%."}
+{"task":"IBM-2025-04-29-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 518,938,823.\nVotes AGAINST: 45,226,760."}
+{"task":"IBM-2025-04-29-PAY","condition":"opposition","prompt":"Votes opposing the board: 45,226,760.\nTotal FOR plus AGAINST: 564,165,583."}
+{"task":"IBM-2025-04-29-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.0166%."}
+{"task":"INTC-2025-05-06-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,787,776,062.\nVotes AGAINST: 686,067,422."}
+{"task":"INTC-2025-05-06-PAY","condition":"opposition","prompt":"Votes opposing the board: 686,067,422.\nTotal FOR plus AGAINST: 2,473,843,484."}
+{"task":"INTC-2025-05-06-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 27.7329%."}
+{"task":"INTC-2026-05-13-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,795,303,255.\nVotes AGAINST: 422,008,632."}
+{"task":"INTC-2026-05-13-PAY","condition":"opposition","prompt":"Votes opposing the board: 422,008,632.\nTotal FOR plus AGAINST: 3,217,311,887."}
+{"task":"INTC-2026-05-13-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 13.1168%."}
+{"task":"INTU-2025-01-23-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 213,172,266.\nVotes AGAINST: 19,185,044."}
+{"task":"INTU-2025-01-23-PAY","condition":"opposition","prompt":"Votes opposing the board: 19,185,044.\nTotal FOR plus AGAINST: 232,357,310."}
+{"task":"INTU-2025-01-23-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.2567%."}
+{"task":"INTU-2026-01-22-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 215,761,247.\nVotes AGAINST: 15,861,617."}
+{"task":"INTU-2026-01-22-PAY","condition":"opposition","prompt":"Votes opposing the board: 15,861,617.\nTotal FOR plus AGAINST: 231,622,864."}
+{"task":"INTU-2026-01-22-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.8480%."}
+{"task":"INTU-2026-01-22-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,753,458.\nVotes AGAINST: 228,853,804."}
+{"task":"INTU-2026-01-22-SH04","condition":"opposition","prompt":"Votes opposing the board: 1,753,458.\nTotal FOR plus AGAINST: 230,607,262."}
+{"task":"INTU-2026-01-22-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 0.7604%."}
+{"task":"ISRG-2025-05-01-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 273,643,155.\nVotes AGAINST: 17,266,578."}
+{"task":"ISRG-2025-05-01-PAY","condition":"opposition","prompt":"Votes opposing the board: 17,266,578.\nTotal FOR plus AGAINST: 290,909,733."}
+{"task":"ISRG-2025-05-01-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.9354%."}
+{"task":"ISRG-2025-05-01-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 13,158,332.\nVotes AGAINST: 276,529,231."}
+{"task":"ISRG-2025-05-01-SH05","condition":"opposition","prompt":"Votes opposing the board: 13,158,332.\nTotal FOR plus AGAINST: 289,687,563."}
+{"task":"ISRG-2025-05-01-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 4.5422%."}
+{"task":"ISRG-2025-05-01-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 128,529,042.\nVotes AGAINST: 161,977,763."}
+{"task":"ISRG-2025-05-01-SH06","condition":"opposition","prompt":"Votes opposing the board: 128,529,042.\nTotal FOR plus AGAINST: 290,506,805."}
+{"task":"ISRG-2025-05-01-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 44.2430%."}
+{"task":"ISRG-2026-04-30-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 265,030,878.\nVotes AGAINST: 17,018,702."}
+{"task":"ISRG-2026-04-30-PAY","condition":"opposition","prompt":"Votes opposing the board: 17,018,702.\nTotal FOR plus AGAINST: 282,049,580."}
+{"task":"ISRG-2026-04-30-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.0339%."}
+{"task":"JNJ-2025-04-24-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,559,332,581.\nVotes AGAINST: 142,483,900."}
+{"task":"JNJ-2025-04-24-PAY","condition":"opposition","prompt":"Votes opposing the board: 142,483,900.\nTotal FOR plus AGAINST: 1,701,816,481."}
+{"task":"JNJ-2025-04-24-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.3725%."}
+{"task":"JNJ-2026-04-23-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,641,173,032.\nVotes AGAINST: 91,774,923."}
+{"task":"JNJ-2026-04-23-PAY","condition":"opposition","prompt":"Votes opposing the board: 91,774,923.\nTotal FOR plus AGAINST: 1,732,947,955."}
+{"task":"JNJ-2026-04-23-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.2959%."}
+{"task":"JPM-2025-05-20-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,841,270,923.\nVotes AGAINST: 163,866,506."}
+{"task":"JPM-2025-05-20-PAY","condition":"opposition","prompt":"Votes opposing the board: 163,866,506.\nTotal FOR plus AGAINST: 2,005,137,429."}
+{"task":"JPM-2025-05-20-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.1723%."}
+{"task":"JPM-2026-05-19-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,780,600,132.\nVotes AGAINST: 139,352,420."}
+{"task":"JPM-2026-05-19-PAY","condition":"opposition","prompt":"Votes opposing the board: 139,352,420.\nTotal FOR plus AGAINST: 1,919,952,552."}
+{"task":"JPM-2026-05-19-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.2581%."}
+{"task":"KO-2025-04-30-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,767,288,785.\nVotes AGAINST: 246,186,644."}
+{"task":"KO-2025-04-30-PAY","condition":"opposition","prompt":"Votes opposing the board: 246,186,644.\nTotal FOR plus AGAINST: 3,013,475,429."}
+{"task":"KO-2025-04-30-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.1695%."}
+{"task":"KO-2025-04-30-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 339,274,116.\nVotes AGAINST: 2,653,295,506."}
+{"task":"KO-2025-04-30-SH04","condition":"opposition","prompt":"Votes opposing the board: 339,274,116.\nTotal FOR plus AGAINST: 2,992,569,622."}
+{"task":"KO-2025-04-30-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 11.3372%."}
+{"task":"KO-2025-04-30-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 374,840,479.\nVotes AGAINST: 2,630,753,596."}
+{"task":"KO-2025-04-30-SH05","condition":"opposition","prompt":"Votes opposing the board: 374,840,479.\nTotal FOR plus AGAINST: 3,005,594,075."}
+{"task":"KO-2025-04-30-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 12.4714%."}
+{"task":"KO-2025-04-30-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 25,287,604.\nVotes AGAINST: 2,976,110,387."}
+{"task":"KO-2025-04-30-SH06","condition":"opposition","prompt":"Votes opposing the board: 25,287,604.\nTotal FOR plus AGAINST: 3,001,397,991."}
+{"task":"KO-2025-04-30-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 0.8425%."}
+{"task":"KO-2025-04-30-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 33,011,861.\nVotes AGAINST: 2,979,057,601."}
+{"task":"KO-2025-04-30-SH07","condition":"opposition","prompt":"Votes opposing the board: 33,011,861.\nTotal FOR plus AGAINST: 3,012,069,462."}
+{"task":"KO-2025-04-30-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 1.0960%."}
+{"task":"KO-2025-04-30-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 139,431,378.\nVotes AGAINST: 2,851,063,155."}
+{"task":"KO-2025-04-30-SH08","condition":"opposition","prompt":"Votes opposing the board: 139,431,378.\nTotal FOR plus AGAINST: 2,990,494,533."}
+{"task":"KO-2025-04-30-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 4.6625%."}
+{"task":"KO-2025-04-30-SH09","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 22,736,381.\nVotes AGAINST: 2,978,182,926."}
+{"task":"KO-2025-04-30-SH09","condition":"opposition","prompt":"Votes opposing the board: 22,736,381.\nTotal FOR plus AGAINST: 3,000,919,307."}
+{"task":"KO-2025-04-30-SH09","condition":"percent","prompt":"Percentage of votes opposing the board: 0.7576%."}
+{"task":"KO-2026-04-29-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,906,500,165.\nVotes AGAINST: 293,071,998."}
+{"task":"KO-2026-04-29-PAY","condition":"opposition","prompt":"Votes opposing the board: 293,071,998.\nTotal FOR plus AGAINST: 3,199,572,163."}
+{"task":"KO-2026-04-29-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 9.1597%."}
+{"task":"KO-2026-04-29-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 27,802,908.\nVotes AGAINST: 3,155,848,505."}
+{"task":"KO-2026-04-29-SH04","condition":"opposition","prompt":"Votes opposing the board: 27,802,908.\nTotal FOR plus AGAINST: 3,183,651,413."}
+{"task":"KO-2026-04-29-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 0.8733%."}
+{"task":"KO-2026-04-29-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 25,722,443.\nVotes AGAINST: 3,165,079,075."}
+{"task":"KO-2026-04-29-SH05","condition":"opposition","prompt":"Votes opposing the board: 25,722,443.\nTotal FOR plus AGAINST: 3,190,801,518."}
+{"task":"KO-2026-04-29-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 0.8061%."}
+{"task":"KO-2026-04-29-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 358,483,570.\nVotes AGAINST: 2,823,426,583."}
+{"task":"KO-2026-04-29-SH06","condition":"opposition","prompt":"Votes opposing the board: 358,483,570.\nTotal FOR plus AGAINST: 3,181,910,153."}
+{"task":"KO-2026-04-29-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 11.2663%."}
+{"task":"KO-2026-04-29-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 362,312,002.\nVotes AGAINST: 2,823,970,923."}
+{"task":"KO-2026-04-29-SH07","condition":"opposition","prompt":"Votes opposing the board: 362,312,002.\nTotal FOR plus AGAINST: 3,186,282,925."}
+{"task":"KO-2026-04-29-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 11.3710%."}
+{"task":"KO-2026-04-29-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 711,641,137.\nVotes AGAINST: 2,478,506,619."}
+{"task":"KO-2026-04-29-SH08","condition":"opposition","prompt":"Votes opposing the board: 711,641,137.\nTotal FOR plus AGAINST: 3,190,147,756."}
+{"task":"KO-2026-04-29-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 22.3075%."}
+{"task":"LIN-2025-07-29-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 352,025,829.\nVotes AGAINST: 21,998,013."}
+{"task":"LIN-2025-07-29-PAY","condition":"opposition","prompt":"Votes opposing the board: 21,998,013.\nTotal FOR plus AGAINST: 374,023,842."}
+{"task":"LIN-2025-07-29-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.8814%."}
+{"task":"LIN-2026-07-28-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 355,847,335.\nVotes AGAINST: 19,551,707."}
+{"task":"LIN-2026-07-28-PAY","condition":"opposition","prompt":"Votes opposing the board: 19,551,707.\nTotal FOR plus AGAINST: 375,399,042."}
+{"task":"LIN-2026-07-28-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.2082%."}
+{"task":"LLY-2025-05-05-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 731,376,577.\nVotes AGAINST: 28,008,877."}
+{"task":"LLY-2025-05-05-PAY","condition":"opposition","prompt":"Votes opposing the board: 28,008,877.\nTotal FOR plus AGAINST: 759,385,454."}
+{"task":"LLY-2025-05-05-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 3.6884%."}
+{"task":"LLY-2026-05-04-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 731,998,717.\nVotes AGAINST: 30,467,278."}
+{"task":"LLY-2026-05-04-PAY","condition":"opposition","prompt":"Votes opposing the board: 30,467,278.\nTotal FOR plus AGAINST: 762,465,995."}
+{"task":"LLY-2026-05-04-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 3.9959%."}
+{"task":"LMT-2025-05-09-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 151,665,491.\nVotes AGAINST: 11,565,374."}
+{"task":"LMT-2025-05-09-PAY","condition":"opposition","prompt":"Votes opposing the board: 11,565,374.\nTotal FOR plus AGAINST: 163,230,865."}
+{"task":"LMT-2025-05-09-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.0853%."}
+{"task":"LMT-2025-05-09-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 68,804,720.\nVotes AGAINST: 95,155,247."}
+{"task":"LMT-2025-05-09-SH04","condition":"opposition","prompt":"Votes opposing the board: 68,804,720.\nTotal FOR plus AGAINST: 163,959,967."}
+{"task":"LMT-2025-05-09-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 41.9643%."}
+{"task":"LMT-2025-05-09-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 15,949,706.\nVotes AGAINST: 146,087,030."}
+{"task":"LMT-2025-05-09-SH05","condition":"opposition","prompt":"Votes opposing the board: 15,949,706.\nTotal FOR plus AGAINST: 162,036,736."}
+{"task":"LMT-2025-05-09-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 9.8433%."}
+{"task":"LMT-2026-05-12-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 148,179,585.\nVotes AGAINST: 13,335,167."}
+{"task":"LMT-2026-05-12-PAY","condition":"opposition","prompt":"Votes opposing the board: 13,335,167.\nTotal FOR plus AGAINST: 161,514,752."}
+{"task":"LMT-2026-05-12-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.2563%."}
+{"task":"LMT-2026-05-12-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 57,816,372.\nVotes AGAINST: 103,555,181."}
+{"task":"LMT-2026-05-12-SH04","condition":"opposition","prompt":"Votes opposing the board: 57,816,372.\nTotal FOR plus AGAINST: 161,371,553."}
+{"task":"LMT-2026-05-12-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 35.8281%."}
+{"task":"LOW-2025-05-30-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 389,654,875.\nVotes AGAINST: 25,675,654."}
+{"task":"LOW-2025-05-30-PAY","condition":"opposition","prompt":"Votes opposing the board: 25,675,654.\nTotal FOR plus AGAINST: 415,330,529."}
+{"task":"LOW-2025-05-30-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.1820%."}
+{"task":"LOW-2026-05-29-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 402,276,204.\nVotes AGAINST: 20,533,707."}
+{"task":"LOW-2026-05-29-PAY","condition":"opposition","prompt":"Votes opposing the board: 20,533,707.\nTotal FOR plus AGAINST: 422,809,911."}
+{"task":"LOW-2026-05-29-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.8565%."}
+{"task":"LOW-2026-05-29-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 83,841,188.\nVotes AGAINST: 338,320,207."}
+{"task":"LOW-2026-05-29-SH04","condition":"opposition","prompt":"Votes opposing the board: 83,841,188.\nTotal FOR plus AGAINST: 422,161,395."}
+{"task":"LOW-2026-05-29-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 19.8600%."}
+{"task":"LOW-2026-05-29-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 74,620,520.\nVotes AGAINST: 344,546,720."}
+{"task":"LOW-2026-05-29-SH05","condition":"opposition","prompt":"Votes opposing the board: 74,620,520.\nTotal FOR plus AGAINST: 419,167,240."}
+{"task":"LOW-2026-05-29-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 17.8021%."}
+{"task":"LOW-2026-05-29-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 38,182,128.\nVotes AGAINST: 380,809,009."}
+{"task":"LOW-2026-05-29-SH06","condition":"opposition","prompt":"Votes opposing the board: 38,182,128.\nTotal FOR plus AGAINST: 418,991,137."}
+{"task":"LOW-2026-05-29-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 9.1129%."}
+{"task":"LRCX-2025-11-04-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 873,945,020.\nVotes AGAINST: 83,398,798."}
+{"task":"LRCX-2025-11-04-PAY","condition":"opposition","prompt":"Votes opposing the board: 83,398,798.\nTotal FOR plus AGAINST: 957,343,818."}
+{"task":"LRCX-2025-11-04-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.7115%."}
+{"task":"LRCX-2026-11-03-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 909,028,580.\nVotes AGAINST: 63,794,065."}
+{"task":"LRCX-2026-11-03-PAY","condition":"opposition","prompt":"Votes opposing the board: 63,794,065.\nTotal FOR plus AGAINST: 972,822,645."}
+{"task":"LRCX-2026-11-03-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.5576%."}
+{"task":"MA-2025-06-24-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 728,151,172.\nVotes AGAINST: 33,001,013."}
+{"task":"MA-2025-06-24-PAY","condition":"opposition","prompt":"Votes opposing the board: 33,001,013.\nTotal FOR plus AGAINST: 761,152,185."}
+{"task":"MA-2025-06-24-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.3357%."}
+{"task":"MA-2025-06-24-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 86,422,286.\nVotes AGAINST: 666,765,723."}
+{"task":"MA-2025-06-24-SH07","condition":"opposition","prompt":"Votes opposing the board: 86,422,286.\nTotal FOR plus AGAINST: 753,188,009."}
+{"task":"MA-2025-06-24-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 11.4742%."}
+{"task":"MA-2025-06-24-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 3,041,529.\nVotes AGAINST: 756,555,755."}
+{"task":"MA-2025-06-24-SH08","condition":"opposition","prompt":"Votes opposing the board: 3,041,529.\nTotal FOR plus AGAINST: 759,597,284."}
+{"task":"MA-2025-06-24-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 0.4004%."}
+{"task":"MA-2026-06-16-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 701,046,392.\nVotes AGAINST: 38,008,152."}
+{"task":"MA-2026-06-16-PAY","condition":"opposition","prompt":"Votes opposing the board: 38,008,152.\nTotal FOR plus AGAINST: 739,054,544."}
+{"task":"MA-2026-06-16-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.1428%."}
+{"task":"MA-2026-06-16-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 219,787,693.\nVotes AGAINST: 509,604,992."}
+{"task":"MA-2026-06-16-SH04","condition":"opposition","prompt":"Votes opposing the board: 219,787,693.\nTotal FOR plus AGAINST: 729,392,685."}
+{"task":"MA-2026-06-16-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 30.1330%."}
+{"task":"MA-2026-06-16-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 22,939,249.\nVotes AGAINST: 715,414,648."}
+{"task":"MA-2026-06-16-SH05","condition":"opposition","prompt":"Votes opposing the board: 22,939,249.\nTotal FOR plus AGAINST: 738,353,897."}
+{"task":"MA-2026-06-16-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 3.1068%."}
+{"task":"MCD-2025-05-20-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 477,245,245.\nVotes AGAINST: 29,427,948."}
+{"task":"MCD-2025-05-20-PAY","condition":"opposition","prompt":"Votes opposing the board: 29,427,948.\nTotal FOR plus AGAINST: 506,673,193."}
+{"task":"MCD-2025-05-20-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.8081%."}
+{"task":"MDT-2025-10-16-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 925,151,188.\nVotes AGAINST: 64,820,280."}
+{"task":"MDT-2025-10-16-PAY","condition":"opposition","prompt":"Votes opposing the board: 64,820,280.\nTotal FOR plus AGAINST: 989,971,468."}
+{"task":"MDT-2025-10-16-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.5477%."}
+{"task":"MDT-2026-10-15-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 936,336,164.\nVotes AGAINST: 62,496,763."}
+{"task":"MDT-2026-10-15-PAY","condition":"opposition","prompt":"Votes opposing the board: 62,496,763.\nTotal FOR plus AGAINST: 998,832,927."}
+{"task":"MDT-2026-10-15-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.2570%."}
+{"task":"META-2025-05-28-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 4,466,829,916.\nVotes AGAINST: 521,809,410."}
+{"task":"META-2025-05-28-PAY","condition":"opposition","prompt":"Votes opposing the board: 521,809,410.\nTotal FOR plus AGAINST: 4,988,639,326."}
+{"task":"META-2025-05-28-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 10.4600%."}
+{"task":"META-2025-05-28-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,286,629,335.\nVotes AGAINST: 3,701,609,499."}
+{"task":"META-2025-05-28-SH06","condition":"opposition","prompt":"Votes opposing the board: 1,286,629,335.\nTotal FOR plus AGAINST: 4,988,238,834."}
+{"task":"META-2025-05-28-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 25.7933%."}
+{"task":"META-2025-05-28-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,028,098,566.\nVotes AGAINST: 3,959,996,157."}
+{"task":"META-2025-05-28-SH07","condition":"opposition","prompt":"Votes opposing the board: 1,028,098,566.\nTotal FOR plus AGAINST: 4,988,094,723."}
+{"task":"META-2025-05-28-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 20.6110%."}
+{"task":"META-2025-05-28-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 727,562,405.\nVotes AGAINST: 4,253,031,703."}
+{"task":"META-2025-05-28-SH08","condition":"opposition","prompt":"Votes opposing the board: 727,562,405.\nTotal FOR plus AGAINST: 4,980,594,108."}
+{"task":"META-2025-05-28-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 14.6079%."}
+{"task":"META-2025-05-28-SH09","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 669,263,526.\nVotes AGAINST: 4,314,033,460."}
+{"task":"META-2025-05-28-SH09","condition":"opposition","prompt":"Votes opposing the board: 669,263,526.\nTotal FOR plus AGAINST: 4,983,296,986."}
+{"task":"META-2025-05-28-SH09","condition":"percent","prompt":"Percentage of votes opposing the board: 13.4301%."}
+{"task":"META-2025-05-28-SH10","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 321,216,126.\nVotes AGAINST: 4,655,739,520."}
+{"task":"META-2025-05-28-SH10","condition":"opposition","prompt":"Votes opposing the board: 321,216,126.\nTotal FOR plus AGAINST: 4,976,955,646."}
+{"task":"META-2025-05-28-SH10","condition":"percent","prompt":"Percentage of votes opposing the board: 6.4541%."}
+{"task":"META-2025-05-28-SH11","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 493,907,562.\nVotes AGAINST: 4,480,980,438."}
+{"task":"META-2025-05-28-SH11","condition":"opposition","prompt":"Votes opposing the board: 493,907,562.\nTotal FOR plus AGAINST: 4,974,888,000."}
+{"task":"META-2025-05-28-SH11","condition":"percent","prompt":"Percentage of votes opposing the board: 9.9280%."}
+{"task":"META-2025-05-28-SH12","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 161,819,547.\nVotes AGAINST: 4,813,205,098."}
+{"task":"META-2025-05-28-SH12","condition":"opposition","prompt":"Votes opposing the board: 161,819,547.\nTotal FOR plus AGAINST: 4,975,024,645."}
+{"task":"META-2025-05-28-SH12","condition":"percent","prompt":"Percentage of votes opposing the board: 3.2526%."}
+{"task":"META-2025-05-28-SH13","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 3,916,871.\nVotes AGAINST: 4,980,828,562."}
+{"task":"META-2025-05-28-SH13","condition":"opposition","prompt":"Votes opposing the board: 3,916,871.\nTotal FOR plus AGAINST: 4,984,745,433."}
+{"task":"META-2025-05-28-SH13","condition":"percent","prompt":"Percentage of votes opposing the board: 0.0786%."}
+{"task":"META-2025-05-28-SH14","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 540,736,457.\nVotes AGAINST: 4,439,322,426."}
+{"task":"META-2025-05-28-SH14","condition":"opposition","prompt":"Votes opposing the board: 540,736,457.\nTotal FOR plus AGAINST: 4,980,058,883."}
+{"task":"META-2025-05-28-SH14","condition":"percent","prompt":"Percentage of votes opposing the board: 10.8580%."}
+{"task":"META-2026-05-27-SH03","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 503,719,383.\nVotes AGAINST: 4,446,931,952."}
+{"task":"META-2026-05-27-SH03","condition":"opposition","prompt":"Votes opposing the board: 503,719,383.\nTotal FOR plus AGAINST: 4,950,651,335."}
+{"task":"META-2026-05-27-SH03","condition":"percent","prompt":"Percentage of votes opposing the board: 10.1748%."}
+{"task":"META-2026-05-27-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,347,044,885.\nVotes AGAINST: 3,615,585,963."}
+{"task":"META-2026-05-27-SH04","condition":"opposition","prompt":"Votes opposing the board: 1,347,044,885.\nTotal FOR plus AGAINST: 4,962,630,848."}
+{"task":"META-2026-05-27-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 27.1438%."}
+{"task":"META-2026-05-27-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,312,681,056.\nVotes AGAINST: 3,647,675,248."}
+{"task":"META-2026-05-27-SH05","condition":"opposition","prompt":"Votes opposing the board: 1,312,681,056.\nTotal FOR plus AGAINST: 4,960,356,304."}
+{"task":"META-2026-05-27-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 26.4634%."}
+{"task":"META-2026-05-27-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 998,846,306.\nVotes AGAINST: 3,963,963,497."}
+{"task":"META-2026-05-27-SH06","condition":"opposition","prompt":"Votes opposing the board: 998,846,306.\nTotal FOR plus AGAINST: 4,962,809,803."}
+{"task":"META-2026-05-27-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 20.1266%."}
+{"task":"META-2026-05-27-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 205,947,302.\nVotes AGAINST: 4,728,098,574."}
+{"task":"META-2026-05-27-SH07","condition":"opposition","prompt":"Votes opposing the board: 205,947,302.\nTotal FOR plus AGAINST: 4,934,045,876."}
+{"task":"META-2026-05-27-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 4.1740%."}
+{"task":"META-2026-05-27-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 325,276,488.\nVotes AGAINST: 4,618,279,838."}
+{"task":"META-2026-05-27-SH08","condition":"opposition","prompt":"Votes opposing the board: 325,276,488.\nTotal FOR plus AGAINST: 4,943,556,326."}
+{"task":"META-2026-05-27-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 6.5798%."}
+{"task":"META-2026-05-27-SH09","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 342,645,684.\nVotes AGAINST: 4,612,538,135."}
+{"task":"META-2026-05-27-SH09","condition":"opposition","prompt":"Votes opposing the board: 342,645,684.\nTotal FOR plus AGAINST: 4,955,183,819."}
+{"task":"META-2026-05-27-SH09","condition":"percent","prompt":"Percentage of votes opposing the board: 6.9149%."}
+{"task":"META-2026-05-27-SH10","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 169,180,929.\nVotes AGAINST: 4,776,963,503."}
+{"task":"META-2026-05-27-SH10","condition":"opposition","prompt":"Votes opposing the board: 169,180,929.\nTotal FOR plus AGAINST: 4,946,144,432."}
+{"task":"META-2026-05-27-SH10","condition":"percent","prompt":"Percentage of votes opposing the board: 3.4205%."}
+{"task":"META-2026-05-27-SH11","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 327,510,658.\nVotes AGAINST: 4,629,435,907."}
+{"task":"META-2026-05-27-SH11","condition":"opposition","prompt":"Votes opposing the board: 327,510,658.\nTotal FOR plus AGAINST: 4,956,946,565."}
+{"task":"META-2026-05-27-SH11","condition":"percent","prompt":"Percentage of votes opposing the board: 6.6071%."}
+{"task":"META-2026-05-27-SH12","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 11,628,532.\nVotes AGAINST: 4,943,493,011."}
+{"task":"META-2026-05-27-SH12","condition":"opposition","prompt":"Votes opposing the board: 11,628,532.\nTotal FOR plus AGAINST: 4,955,121,543."}
+{"task":"META-2026-05-27-SH12","condition":"percent","prompt":"Percentage of votes opposing the board: 0.2347%."}
+{"task":"MMM-2025-05-13-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 336,261,144.\nVotes AGAINST: 33,196,823."}
+{"task":"MMM-2025-05-13-PAY","condition":"opposition","prompt":"Votes opposing the board: 33,196,823.\nTotal FOR plus AGAINST: 369,457,967."}
+{"task":"MMM-2025-05-13-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.9853%."}
+{"task":"MMM-2026-05-12-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 342,396,161.\nVotes AGAINST: 19,808,604."}
+{"task":"MMM-2026-05-12-PAY","condition":"opposition","prompt":"Votes opposing the board: 19,808,604.\nTotal FOR plus AGAINST: 362,204,765."}
+{"task":"MMM-2026-05-12-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.4689%."}
+{"task":"MO-2025-05-15-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 986,172,109.\nVotes AGAINST: 50,685,554."}
+{"task":"MO-2025-05-15-PAY","condition":"opposition","prompt":"Votes opposing the board: 50,685,554.\nTotal FOR plus AGAINST: 1,036,857,663."}
+{"task":"MO-2025-05-15-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.8884%."}
+{"task":"MO-2026-05-14-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 977,966,533.\nVotes AGAINST: 38,503,766."}
+{"task":"MO-2026-05-14-PAY","condition":"opposition","prompt":"Votes opposing the board: 38,503,766.\nTotal FOR plus AGAINST: 1,016,470,299."}
+{"task":"MO-2026-05-14-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 3.7880%."}
+{"task":"MRK-2025-05-27-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,673,231,538.\nVotes AGAINST: 156,312,968."}
+{"task":"MRK-2025-05-27-PAY","condition":"opposition","prompt":"Votes opposing the board: 156,312,968.\nTotal FOR plus AGAINST: 1,829,544,506."}
+{"task":"MRK-2025-05-27-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.5438%."}
+{"task":"MRK-2025-05-27-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 279,462,163.\nVotes AGAINST: 1,536,943,452."}
+{"task":"MRK-2025-05-27-SH04","condition":"opposition","prompt":"Votes opposing the board: 279,462,163.\nTotal FOR plus AGAINST: 1,816,405,615."}
+{"task":"MRK-2025-05-27-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 15.3854%."}
+{"task":"MRK-2025-05-27-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 416,986,153.\nVotes AGAINST: 1,409,197,067."}
+{"task":"MRK-2025-05-27-SH05","condition":"opposition","prompt":"Votes opposing the board: 416,986,153.\nTotal FOR plus AGAINST: 1,826,183,220."}
+{"task":"MRK-2025-05-27-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 22.8338%."}
+{"task":"MRK-2025-05-27-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 24,964,452.\nVotes AGAINST: 1,802,351,315."}
+{"task":"MRK-2025-05-27-SH06","condition":"opposition","prompt":"Votes opposing the board: 24,964,452.\nTotal FOR plus AGAINST: 1,827,315,767."}
+{"task":"MRK-2025-05-27-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 1.3662%."}
+{"task":"MRK-2025-05-27-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 36,319,138.\nVotes AGAINST: 1,782,228,792."}
+{"task":"MRK-2025-05-27-SH07","condition":"opposition","prompt":"Votes opposing the board: 36,319,138.\nTotal FOR plus AGAINST: 1,818,547,930."}
+{"task":"MRK-2025-05-27-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 1.9972%."}
+{"task":"MRK-2026-05-26-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,730,192,132.\nVotes AGAINST: 109,310,633."}
+{"task":"MRK-2026-05-26-PAY","condition":"opposition","prompt":"Votes opposing the board: 109,310,633.\nTotal FOR plus AGAINST: 1,839,502,765."}
+{"task":"MRK-2026-05-26-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.9424%."}
+{"task":"MRK-2026-05-26-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 22,754,046.\nVotes AGAINST: 1,812,455,404."}
+{"task":"MRK-2026-05-26-SH04","condition":"opposition","prompt":"Votes opposing the board: 22,754,046.\nTotal FOR plus AGAINST: 1,835,209,450."}
+{"task":"MRK-2026-05-26-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 1.2399%."}
+{"task":"MRK-2026-05-26-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 23,597,628.\nVotes AGAINST: 1,811,874,302."}
+{"task":"MRK-2026-05-26-SH05","condition":"opposition","prompt":"Votes opposing the board: 23,597,628.\nTotal FOR plus AGAINST: 1,835,471,930."}
+{"task":"MRK-2026-05-26-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 1.2856%."}
+{"task":"MRK-2026-05-26-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 227,074,175.\nVotes AGAINST: 1,606,594,343."}
+{"task":"MRK-2026-05-26-SH06","condition":"opposition","prompt":"Votes opposing the board: 227,074,175.\nTotal FOR plus AGAINST: 1,833,668,518."}
+{"task":"MRK-2026-05-26-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 12.3836%."}
+{"task":"MSFT-2025-12-05-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 4,744,731,533.\nVotes AGAINST: 415,831,135."}
+{"task":"MSFT-2025-12-05-PAY","condition":"opposition","prompt":"Votes opposing the board: 415,831,135.\nTotal FOR plus AGAINST: 5,160,562,668."}
+{"task":"MSFT-2025-12-05-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.0579%."}
+{"task":"MSFT-2026-12-08-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 4,555,590,508.\nVotes AGAINST: 589,938,115."}
+{"task":"MSFT-2026-12-08-PAY","condition":"opposition","prompt":"Votes opposing the board: 589,938,115.\nTotal FOR plus AGAINST: 5,145,528,623."}
+{"task":"MSFT-2026-12-08-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 11.4651%."}
+{"task":"MU-2025-01-16-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 665,885,885.\nVotes AGAINST: 124,469,948."}
+{"task":"MU-2025-01-16-PAY","condition":"opposition","prompt":"Votes opposing the board: 124,469,948.\nTotal FOR plus AGAINST: 790,355,833."}
+{"task":"MU-2025-01-16-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 15.7486%."}
+{"task":"MU-2026-01-15-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 770,405,752.\nVotes AGAINST: 39,292,984."}
+{"task":"MU-2026-01-15-PAY","condition":"opposition","prompt":"Votes opposing the board: 39,292,984.\nTotal FOR plus AGAINST: 809,698,736."}
+{"task":"MU-2026-01-15-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.8528%."}
+{"task":"MU-2026-01-15-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 348,670,930.\nVotes AGAINST: 461,839,590."}
+{"task":"MU-2026-01-15-SH05","condition":"opposition","prompt":"Votes opposing the board: 348,670,930.\nTotal FOR plus AGAINST: 810,510,520."}
+{"task":"MU-2026-01-15-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 43.0187%."}
+{"task":"NEE-2025-05-22-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,388,820,056.\nVotes AGAINST: 187,583,681."}
+{"task":"NEE-2025-05-22-PAY","condition":"opposition","prompt":"Votes opposing the board: 187,583,681.\nTotal FOR plus AGAINST: 1,576,403,737."}
+{"task":"NEE-2025-05-22-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 11.8995%."}
+{"task":"NEE-2026-05-21-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,444,310,601.\nVotes AGAINST: 193,158,674."}
+{"task":"NEE-2026-05-21-PAY","condition":"opposition","prompt":"Votes opposing the board: 193,158,674.\nTotal FOR plus AGAINST: 1,637,469,275."}
+{"task":"NEE-2026-05-21-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 11.7962%."}
+{"task":"NEE-2026-05-21-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 563,397,263.\nVotes AGAINST: 1,066,491,763."}
+{"task":"NEE-2026-05-21-SH04","condition":"opposition","prompt":"Votes opposing the board: 563,397,263.\nTotal FOR plus AGAINST: 1,629,889,026."}
+{"task":"NEE-2026-05-21-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 34.5666%."}
+{"task":"NFLX-2025-06-05-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 283,557,552.\nVotes AGAINST: 47,780,267."}
+{"task":"NFLX-2025-06-05-PAY","condition":"opposition","prompt":"Votes opposing the board: 47,780,267.\nTotal FOR plus AGAINST: 331,337,819."}
+{"task":"NFLX-2025-06-05-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 14.4204%."}
+{"task":"NFLX-2025-06-05-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 34,679,761.\nVotes AGAINST: 295,413,267."}
+{"task":"NFLX-2025-06-05-SH04","condition":"opposition","prompt":"Votes opposing the board: 34,679,761.\nTotal FOR plus AGAINST: 330,093,028."}
+{"task":"NFLX-2025-06-05-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 10.5061%."}
+{"task":"NFLX-2025-06-05-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 139,999,999.\nVotes AGAINST: 191,515,588."}
+{"task":"NFLX-2025-06-05-SH05","condition":"opposition","prompt":"Votes opposing the board: 139,999,999.\nTotal FOR plus AGAINST: 331,515,587."}
+{"task":"NFLX-2025-06-05-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 42.2303%."}
+{"task":"NFLX-2025-06-05-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 18,319,341.\nVotes AGAINST: 311,707,748."}
+{"task":"NFLX-2025-06-05-SH06","condition":"opposition","prompt":"Votes opposing the board: 18,319,341.\nTotal FOR plus AGAINST: 330,027,089."}
+{"task":"NFLX-2025-06-05-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 5.5509%."}
+{"task":"NFLX-2025-06-05-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,506,649.\nVotes AGAINST: 328,998,091."}
+{"task":"NFLX-2025-06-05-SH07","condition":"opposition","prompt":"Votes opposing the board: 1,506,649.\nTotal FOR plus AGAINST: 330,504,740."}
+{"task":"NFLX-2025-06-05-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 0.4559%."}
+{"task":"NFLX-2025-06-05-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,616,378.\nVotes AGAINST: 328,823,599."}
+{"task":"NFLX-2025-06-05-SH08","condition":"opposition","prompt":"Votes opposing the board: 1,616,378.\nTotal FOR plus AGAINST: 330,439,977."}
+{"task":"NFLX-2025-06-05-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 0.4892%."}
+{"task":"NFLX-2026-06-04-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,660,768,297.\nVotes AGAINST: 517,268,246."}
+{"task":"NFLX-2026-06-04-PAY","condition":"opposition","prompt":"Votes opposing the board: 517,268,246.\nTotal FOR plus AGAINST: 3,178,036,543."}
+{"task":"NFLX-2026-06-04-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 16.2763%."}
+{"task":"NFLX-2026-06-04-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,418,042,922.\nVotes AGAINST: 1,760,000,297."}
+{"task":"NFLX-2026-06-04-SH04","condition":"opposition","prompt":"Votes opposing the board: 1,418,042,922.\nTotal FOR plus AGAINST: 3,178,043,219."}
+{"task":"NFLX-2026-06-04-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 44.6200%."}
+{"task":"NFLX-2026-06-04-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 33,052,499.\nVotes AGAINST: 3,132,630,314."}
+{"task":"NFLX-2026-06-04-SH05","condition":"opposition","prompt":"Votes opposing the board: 33,052,499.\nTotal FOR plus AGAINST: 3,165,682,813."}
+{"task":"NFLX-2026-06-04-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 1.0441%."}
+{"task":"NFLX-2026-06-04-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 30,563,084.\nVotes AGAINST: 3,133,020,650."}
+{"task":"NFLX-2026-06-04-SH06","condition":"opposition","prompt":"Votes opposing the board: 30,563,084.\nTotal FOR plus AGAINST: 3,163,583,734."}
+{"task":"NFLX-2026-06-04-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 0.9661%."}
+{"task":"NFLX-2026-06-04-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 95,414,118.\nVotes AGAINST: 3,076,876,412."}
+{"task":"NFLX-2026-06-04-SH07","condition":"opposition","prompt":"Votes opposing the board: 95,414,118.\nTotal FOR plus AGAINST: 3,172,290,530."}
+{"task":"NFLX-2026-06-04-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 3.0077%."}
+{"task":"NOW-2025-05-22-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 146,569,886.\nVotes AGAINST: 18,440,159."}
+{"task":"NOW-2025-05-22-PAY","condition":"opposition","prompt":"Votes opposing the board: 18,440,159.\nTotal FOR plus AGAINST: 165,010,045."}
+{"task":"NOW-2025-05-22-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 11.1752%."}
+{"task":"NOW-2025-05-22-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 5,000,270.\nVotes AGAINST: 161,376,300."}
+{"task":"NOW-2025-05-22-SH06","condition":"opposition","prompt":"Votes opposing the board: 5,000,270.\nTotal FOR plus AGAINST: 166,376,570."}
+{"task":"NOW-2025-05-22-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 3.0054%."}
+{"task":"NOW-2025-05-22-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 13,816,142.\nVotes AGAINST: 152,877,096."}
+{"task":"NOW-2025-05-22-SH07","condition":"opposition","prompt":"Votes opposing the board: 13,816,142.\nTotal FOR plus AGAINST: 166,693,238."}
+{"task":"NOW-2025-05-22-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 8.2884%."}
+{"task":"NOW-2026-05-21-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 654,688,799.\nVotes AGAINST: 110,903,457."}
+{"task":"NOW-2026-05-21-PAY","condition":"opposition","prompt":"Votes opposing the board: 110,903,457.\nTotal FOR plus AGAINST: 765,592,256."}
+{"task":"NOW-2026-05-21-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 14.4860%."}
+{"task":"NOW-2026-05-21-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 280,696,983.\nVotes AGAINST: 486,029,473."}
+{"task":"NOW-2026-05-21-SH06","condition":"opposition","prompt":"Votes opposing the board: 280,696,983.\nTotal FOR plus AGAINST: 766,726,456."}
+{"task":"NOW-2026-05-21-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 36.6098%."}
+{"task":"NVDA-2025-06-25-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 14,806,756,684.\nVotes AGAINST: 1,320,594,290."}
+{"task":"NVDA-2025-06-25-PAY","condition":"opposition","prompt":"Votes opposing the board: 1,320,594,290.\nTotal FOR plus AGAINST: 16,127,350,974."}
+{"task":"NVDA-2025-06-25-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.1885%."}
+{"task":"NVDA-2026-06-24-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 15,706,336,853.\nVotes AGAINST: 1,071,224,151."}
+{"task":"NVDA-2026-06-24-PAY","condition":"opposition","prompt":"Votes opposing the board: 1,071,224,151.\nTotal FOR plus AGAINST: 16,777,561,004."}
+{"task":"NVDA-2026-06-24-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.3849%."}
+{"task":"ORCL-2025-11-18-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,922,942,188.\nVotes AGAINST: 423,773,929."}
+{"task":"ORCL-2025-11-18-PAY","condition":"opposition","prompt":"Votes opposing the board: 423,773,929.\nTotal FOR plus AGAINST: 2,346,716,117."}
+{"task":"ORCL-2025-11-18-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 18.0582%."}
+{"task":"ORCL-2026-11-18-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,498,894,432.\nVotes AGAINST: 851,426,736."}
+{"task":"ORCL-2026-11-18-PAY","condition":"opposition","prompt":"Votes opposing the board: 851,426,736.\nTotal FOR plus AGAINST: 2,350,321,168."}
+{"task":"ORCL-2026-11-18-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 36.2260%."}
+{"task":"PANW-2025-12-09-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 221,211,579.\nVotes AGAINST: 253,792,757."}
+{"task":"PANW-2025-12-09-PAY","condition":"opposition","prompt":"Votes opposing the board: 253,792,757.\nTotal FOR plus AGAINST: 475,004,336."}
+{"task":"PANW-2025-12-09-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 53.4296%."}
+{"task":"PANW-2025-12-09-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 14,772,873.\nVotes AGAINST: 458,665,165."}
+{"task":"PANW-2025-12-09-SH05","condition":"opposition","prompt":"Votes opposing the board: 14,772,873.\nTotal FOR plus AGAINST: 473,438,038."}
+{"task":"PANW-2025-12-09-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 3.1203%."}
+{"task":"PANW-2025-12-09-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 443,608,224.\nVotes AGAINST: 29,292,421."}
+{"task":"PANW-2025-12-09-SH06","condition":"opposition","prompt":"Votes opposing the board: 443,608,224.\nTotal FOR plus AGAINST: 472,900,645."}
+{"task":"PANW-2025-12-09-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 93.8058%."}
+{"task":"PANW-2026-12-08-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 506,174,170.\nVotes AGAINST: 101,421,918."}
+{"task":"PANW-2026-12-08-PAY","condition":"opposition","prompt":"Votes opposing the board: 101,421,918.\nTotal FOR plus AGAINST: 607,596,088."}
+{"task":"PANW-2026-12-08-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 16.6923%."}
+{"task":"PANW-2026-12-08-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 9,354,245.\nVotes AGAINST: 597,123,267."}
+{"task":"PANW-2026-12-08-SH06","condition":"opposition","prompt":"Votes opposing the board: 9,354,245.\nTotal FOR plus AGAINST: 606,477,512."}
+{"task":"PANW-2026-12-08-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 1.5424%."}
+{"task":"PEP-2025-05-07-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 866,270,459.\nVotes AGAINST: 131,062,509."}
+{"task":"PEP-2025-05-07-PAY","condition":"opposition","prompt":"Votes opposing the board: 131,062,509.\nTotal FOR plus AGAINST: 997,332,968."}
+{"task":"PEP-2025-05-07-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 13.1413%."}
+{"task":"PEP-2025-05-07-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 111,189,815.\nVotes AGAINST: 875,831,227."}
+{"task":"PEP-2025-05-07-SH04","condition":"opposition","prompt":"Votes opposing the board: 111,189,815.\nTotal FOR plus AGAINST: 987,021,042."}
+{"task":"PEP-2025-05-07-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 11.2652%."}
+{"task":"PEP-2025-05-07-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 176,085,051.\nVotes AGAINST: 811,996,840."}
+{"task":"PEP-2025-05-07-SH05","condition":"opposition","prompt":"Votes opposing the board: 176,085,051.\nTotal FOR plus AGAINST: 988,081,891."}
+{"task":"PEP-2025-05-07-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 17.8209%."}
+{"task":"PEP-2025-05-07-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 174,760,012.\nVotes AGAINST: 815,059,599."}
+{"task":"PEP-2025-05-07-SH06","condition":"opposition","prompt":"Votes opposing the board: 174,760,012.\nTotal FOR plus AGAINST: 989,819,611."}
+{"task":"PEP-2025-05-07-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 17.6557%."}
+{"task":"PEP-2025-05-07-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 154,283,732.\nVotes AGAINST: 835,765,524."}
+{"task":"PEP-2025-05-07-SH07","condition":"opposition","prompt":"Votes opposing the board: 154,283,732.\nTotal FOR plus AGAINST: 990,049,256."}
+{"task":"PEP-2025-05-07-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 15.5834%."}
+{"task":"PEP-2026-05-06-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 889,386,771.\nVotes AGAINST: 109,646,883."}
+{"task":"PEP-2026-05-06-PAY","condition":"opposition","prompt":"Votes opposing the board: 109,646,883.\nTotal FOR plus AGAINST: 999,033,654."}
+{"task":"PEP-2026-05-06-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 10.9753%."}
+{"task":"PEP-2026-05-06-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 255,870,502.\nVotes AGAINST: 735,873,528."}
+{"task":"PEP-2026-05-06-SH04","condition":"opposition","prompt":"Votes opposing the board: 255,870,502.\nTotal FOR plus AGAINST: 991,744,030."}
+{"task":"PEP-2026-05-06-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 25.8001%."}
+{"task":"PFE-2025-04-24-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,947,064,397.\nVotes AGAINST: 1,612,203,678."}
+{"task":"PFE-2025-04-24-PAY","condition":"opposition","prompt":"Votes opposing the board: 1,612,203,678.\nTotal FOR plus AGAINST: 3,559,268,075."}
+{"task":"PFE-2025-04-24-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 45.2959%."}
+{"task":"PFE-2026-04-23-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 3,099,249,442.\nVotes AGAINST: 423,935,881."}
+{"task":"PFE-2026-04-23-PAY","condition":"opposition","prompt":"Votes opposing the board: 423,935,881.\nTotal FOR plus AGAINST: 3,523,185,323."}
+{"task":"PFE-2026-04-23-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 12.0327%."}
+{"task":"PG-2025-10-14-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,534,984,603.\nVotes AGAINST: 129,176,624."}
+{"task":"PG-2025-10-14-PAY","condition":"opposition","prompt":"Votes opposing the board: 129,176,624.\nTotal FOR plus AGAINST: 1,664,161,227."}
+{"task":"PG-2025-10-14-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.7623%."}
+{"task":"PG-2025-10-14-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 230,471,871.\nVotes AGAINST: 1,423,774,151."}
+{"task":"PG-2025-10-14-SH05","condition":"opposition","prompt":"Votes opposing the board: 230,471,871.\nTotal FOR plus AGAINST: 1,654,246,022."}
+{"task":"PG-2025-10-14-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 13.9321%."}
+{"task":"PG-2026-10-13-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,514,086,600.\nVotes AGAINST: 138,017,439."}
+{"task":"PG-2026-10-13-PAY","condition":"opposition","prompt":"Votes opposing the board: 138,017,439.\nTotal FOR plus AGAINST: 1,652,104,039."}
+{"task":"PG-2026-10-13-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.3540%."}
+{"task":"PG-2026-10-13-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 608,496,499.\nVotes AGAINST: 1,043,653,976."}
+{"task":"PG-2026-10-13-SH04","condition":"opposition","prompt":"Votes opposing the board: 608,496,499.\nTotal FOR plus AGAINST: 1,652,150,475."}
+{"task":"PG-2026-10-13-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 36.8306%."}
+{"task":"PG-2026-10-13-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 436,255,392.\nVotes AGAINST: 1,183,852,903."}
+{"task":"PG-2026-10-13-SH05","condition":"opposition","prompt":"Votes opposing the board: 436,255,392.\nTotal FOR plus AGAINST: 1,620,108,295."}
+{"task":"PG-2026-10-13-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 26.9275%."}
+{"task":"PG-2026-10-13-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 67,596,774.\nVotes AGAINST: 1,573,630,523."}
+{"task":"PG-2026-10-13-SH06","condition":"opposition","prompt":"Votes opposing the board: 67,596,774.\nTotal FOR plus AGAINST: 1,641,227,297."}
+{"task":"PG-2026-10-13-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 4.1187%."}
+{"task":"PM-2025-05-07-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,048,661,769.\nVotes AGAINST: 50,755,362."}
+{"task":"PM-2025-05-07-PAY","condition":"opposition","prompt":"Votes opposing the board: 50,755,362.\nTotal FOR plus AGAINST: 1,099,417,131."}
+{"task":"PM-2025-05-07-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.6166%."}
+{"task":"PM-2026-05-06-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,058,797,023.\nVotes AGAINST: 45,216,691."}
+{"task":"PM-2026-05-06-PAY","condition":"opposition","prompt":"Votes opposing the board: 45,216,691.\nTotal FOR plus AGAINST: 1,104,013,714."}
+{"task":"PM-2026-05-06-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.0957%."}
+{"task":"PM-2026-05-06-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 51,045,096.\nVotes AGAINST: 1,044,989,103."}
+{"task":"PM-2026-05-06-SH04","condition":"opposition","prompt":"Votes opposing the board: 51,045,096.\nTotal FOR plus AGAINST: 1,096,034,199."}
+{"task":"PM-2026-05-06-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 4.6573%."}
+{"task":"QCOM-2025-03-18-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 683,449,696.\nVotes AGAINST: 80,282,459."}
+{"task":"QCOM-2025-03-18-PAY","condition":"opposition","prompt":"Votes opposing the board: 80,282,459.\nTotal FOR plus AGAINST: 763,732,155."}
+{"task":"QCOM-2025-03-18-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 10.5119%."}
+{"task":"QCOM-2025-03-18-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 86,392,318.\nVotes AGAINST: 638,365,199."}
+{"task":"QCOM-2025-03-18-SH05","condition":"opposition","prompt":"Votes opposing the board: 86,392,318.\nTotal FOR plus AGAINST: 724,757,517."}
+{"task":"QCOM-2025-03-18-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 11.9202%."}
+{"task":"QCOM-2026-03-17-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 686,367,756.\nVotes AGAINST: 61,683,514."}
+{"task":"QCOM-2026-03-17-PAY","condition":"opposition","prompt":"Votes opposing the board: 61,683,514.\nTotal FOR plus AGAINST: 748,051,270."}
+{"task":"QCOM-2026-03-17-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.2459%."}
+{"task":"QCOM-2026-03-17-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 316,222,168.\nVotes AGAINST: 432,666,683."}
+{"task":"QCOM-2026-03-17-SH06","condition":"opposition","prompt":"Votes opposing the board: 316,222,168.\nTotal FOR plus AGAINST: 748,888,851."}
+{"task":"QCOM-2026-03-17-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 42.2255%."}
+{"task":"QCOM-2026-03-17-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 22,142,415.\nVotes AGAINST: 722,023,888."}
+{"task":"QCOM-2026-03-17-SH07","condition":"opposition","prompt":"Votes opposing the board: 22,142,415.\nTotal FOR plus AGAINST: 744,166,303."}
+{"task":"QCOM-2026-03-17-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 2.9755%."}
+{"task":"RTX-2025-05-01-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 997,356,012.\nVotes AGAINST: 39,219,090."}
+{"task":"RTX-2025-05-01-PAY","condition":"opposition","prompt":"Votes opposing the board: 39,219,090.\nTotal FOR plus AGAINST: 1,036,575,102."}
+{"task":"RTX-2025-05-01-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 3.7835%."}
+{"task":"RTX-2025-05-01-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 135,400,139.\nVotes AGAINST: 892,947,078."}
+{"task":"RTX-2025-05-01-SH04","condition":"opposition","prompt":"Votes opposing the board: 135,400,139.\nTotal FOR plus AGAINST: 1,028,347,217."}
+{"task":"RTX-2025-05-01-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 13.1668%."}
+{"task":"RTX-2026-04-30-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,006,669,958.\nVotes AGAINST: 35,108,448."}
+{"task":"RTX-2026-04-30-PAY","condition":"opposition","prompt":"Votes opposing the board: 35,108,448.\nTotal FOR plus AGAINST: 1,041,778,406."}
+{"task":"RTX-2026-04-30-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 3.3700%."}
+{"task":"SBUX-2025-03-12-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 694,544,143.\nVotes AGAINST: 112,420,714."}
+{"task":"SBUX-2025-03-12-PAY","condition":"opposition","prompt":"Votes opposing the board: 112,420,714.\nTotal FOR plus AGAINST: 806,964,857."}
+{"task":"SBUX-2025-03-12-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 13.9313%."}
+{"task":"SBUX-2025-03-12-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 6,595,545.\nVotes AGAINST: 796,543,202."}
+{"task":"SBUX-2025-03-12-SH04","condition":"opposition","prompt":"Votes opposing the board: 6,595,545.\nTotal FOR plus AGAINST: 803,138,747."}
+{"task":"SBUX-2025-03-12-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 0.8212%."}
+{"task":"SBUX-2025-03-12-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 124,483,546.\nVotes AGAINST: 684,399,600."}
+{"task":"SBUX-2025-03-12-SH05","condition":"opposition","prompt":"Votes opposing the board: 124,483,546.\nTotal FOR plus AGAINST: 808,883,146."}
+{"task":"SBUX-2025-03-12-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 15.3896%."}
+{"task":"SBUX-2025-03-12-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 7,781,547.\nVotes AGAINST: 796,543,775."}
+{"task":"SBUX-2025-03-12-SH06","condition":"opposition","prompt":"Votes opposing the board: 7,781,547.\nTotal FOR plus AGAINST: 804,325,322."}
+{"task":"SBUX-2025-03-12-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 0.9675%."}
+{"task":"SBUX-2025-03-12-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 62,795,147.\nVotes AGAINST: 738,979,450."}
+{"task":"SBUX-2025-03-12-SH07","condition":"opposition","prompt":"Votes opposing the board: 62,795,147.\nTotal FOR plus AGAINST: 801,774,597."}
+{"task":"SBUX-2025-03-12-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 7.8320%."}
+{"task":"SBUX-2025-03-12-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 9,627,387.\nVotes AGAINST: 793,962,436."}
+{"task":"SBUX-2025-03-12-SH08","condition":"opposition","prompt":"Votes opposing the board: 9,627,387.\nTotal FOR plus AGAINST: 803,589,823."}
+{"task":"SBUX-2025-03-12-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 1.1980%."}
+{"task":"SBUX-2026-03-25-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 774,932,476.\nVotes AGAINST: 99,362,557."}
+{"task":"SBUX-2026-03-25-PAY","condition":"opposition","prompt":"Votes opposing the board: 99,362,557.\nTotal FOR plus AGAINST: 874,295,033."}
+{"task":"SBUX-2026-03-25-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 11.3649%."}
+{"task":"SBUX-2026-03-25-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 107,793,749.\nVotes AGAINST: 763,797,502."}
+{"task":"SBUX-2026-03-25-SH05","condition":"opposition","prompt":"Votes opposing the board: 107,793,749.\nTotal FOR plus AGAINST: 871,591,251."}
+{"task":"SBUX-2026-03-25-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 12.3675%."}
+{"task":"SBUX-2026-03-25-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 8,169,593.\nVotes AGAINST: 861,170,343."}
+{"task":"SBUX-2026-03-25-SH06","condition":"opposition","prompt":"Votes opposing the board: 8,169,593.\nTotal FOR plus AGAINST: 869,339,936."}
+{"task":"SBUX-2026-03-25-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 0.9397%."}
+{"task":"SBUX-2026-03-25-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 5,153,879.\nVotes AGAINST: 864,501,617."}
+{"task":"SBUX-2026-03-25-SH07","condition":"opposition","prompt":"Votes opposing the board: 5,153,879.\nTotal FOR plus AGAINST: 869,655,496."}
+{"task":"SBUX-2026-03-25-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 0.5926%."}
+{"task":"SBUX-2026-03-25-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 6,335,450.\nVotes AGAINST: 863,459,994."}
+{"task":"SBUX-2026-03-25-SH08","condition":"opposition","prompt":"Votes opposing the board: 6,335,450.\nTotal FOR plus AGAINST: 869,795,444."}
+{"task":"SBUX-2026-03-25-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 0.7284%."}
+{"task":"SBUX-2026-03-25-SH09","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 5,749,240.\nVotes AGAINST: 864,268,337."}
+{"task":"SBUX-2026-03-25-SH09","condition":"opposition","prompt":"Votes opposing the board: 5,749,240.\nTotal FOR plus AGAINST: 870,017,577."}
+{"task":"SBUX-2026-03-25-SH09","condition":"percent","prompt":"Percentage of votes opposing the board: 0.6608%."}
+{"task":"SCHW-2025-05-22-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,279,066,568.\nVotes AGAINST: 216,675,361."}
+{"task":"SCHW-2025-05-22-PAY","condition":"opposition","prompt":"Votes opposing the board: 216,675,361.\nTotal FOR plus AGAINST: 1,495,741,929."}
+{"task":"SCHW-2025-05-22-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 14.4861%."}
+{"task":"SCHW-2026-05-21-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,334,329,063.\nVotes AGAINST: 102,974,299."}
+{"task":"SCHW-2026-05-21-PAY","condition":"opposition","prompt":"Votes opposing the board: 102,974,299.\nTotal FOR plus AGAINST: 1,437,303,362."}
+{"task":"SCHW-2026-05-21-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.1644%."}
+{"task":"SNDK-2025-11-18-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 106,849,286.\nVotes AGAINST: 1,787,342."}
+{"task":"SNDK-2025-11-18-PAY","condition":"opposition","prompt":"Votes opposing the board: 1,787,342.\nTotal FOR plus AGAINST: 108,636,628."}
+{"task":"SNDK-2025-11-18-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 1.6452%."}
+{"task":"SNDK-2026-11-17-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 88,780,373.\nVotes AGAINST: 3,818,289."}
+{"task":"SNDK-2026-11-17-PAY","condition":"opposition","prompt":"Votes opposing the board: 3,818,289.\nTotal FOR plus AGAINST: 92,598,662."}
+{"task":"SNDK-2026-11-17-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.1235%."}
+{"task":"SO-2025-05-21-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 703,548,379.\nVotes AGAINST: 49,427,301."}
+{"task":"SO-2025-05-21-PAY","condition":"opposition","prompt":"Votes opposing the board: 49,427,301.\nTotal FOR plus AGAINST: 752,975,680."}
+{"task":"SO-2025-05-21-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.5643%."}
+{"task":"SO-2025-05-21-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 334,378,712.\nVotes AGAINST: 415,369,537."}
+{"task":"SO-2025-05-21-SH05","condition":"opposition","prompt":"Votes opposing the board: 334,378,712.\nTotal FOR plus AGAINST: 749,748,249."}
+{"task":"SO-2025-05-21-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 44.5988%."}
+{"task":"SO-2025-05-21-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 55,001,768.\nVotes AGAINST: 694,844,390."}
+{"task":"SO-2025-05-21-SH06","condition":"opposition","prompt":"Votes opposing the board: 55,001,768.\nTotal FOR plus AGAINST: 749,846,158."}
+{"task":"SO-2025-05-21-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 7.3351%."}
+{"task":"SO-2025-05-21-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 12,859,513.\nVotes AGAINST: 737,334,277."}
+{"task":"SO-2025-05-21-SH07","condition":"opposition","prompt":"Votes opposing the board: 12,859,513.\nTotal FOR plus AGAINST: 750,193,790."}
+{"task":"SO-2025-05-21-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 1.7142%."}
+{"task":"SO-2025-05-21-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 11,233,860.\nVotes AGAINST: 738,347,843."}
+{"task":"SO-2025-05-21-SH08","condition":"opposition","prompt":"Votes opposing the board: 11,233,860.\nTotal FOR plus AGAINST: 749,581,703."}
+{"task":"SO-2025-05-21-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 1.4987%."}
+{"task":"SO-2026-05-13-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 754,894,258.\nVotes AGAINST: 37,651,570."}
+{"task":"SO-2026-05-13-PAY","condition":"opposition","prompt":"Votes opposing the board: 37,651,570.\nTotal FOR plus AGAINST: 792,545,828."}
+{"task":"SO-2026-05-13-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.7507%."}
+{"task":"SO-2026-05-13-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 103,219,771.\nVotes AGAINST: 686,754,673."}
+{"task":"SO-2026-05-13-SH08","condition":"opposition","prompt":"Votes opposing the board: 103,219,771.\nTotal FOR plus AGAINST: 789,974,444."}
+{"task":"SO-2026-05-13-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 13.0662%."}
+{"task":"SO-2026-05-13-SH09","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 76,742,427.\nVotes AGAINST: 710,841,526."}
+{"task":"SO-2026-05-13-SH09","condition":"opposition","prompt":"Votes opposing the board: 76,742,427.\nTotal FOR plus AGAINST: 787,583,953."}
+{"task":"SO-2026-05-13-SH09","condition":"percent","prompt":"Percentage of votes opposing the board: 9.7440%."}
+{"task":"SO-2026-05-13-SH10","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 9,987,213.\nVotes AGAINST: 777,636,402."}
+{"task":"SO-2026-05-13-SH10","condition":"opposition","prompt":"Votes opposing the board: 9,987,213.\nTotal FOR plus AGAINST: 787,623,615."}
+{"task":"SO-2026-05-13-SH10","condition":"percent","prompt":"Percentage of votes opposing the board: 1.2680%."}
+{"task":"T-2025-05-15-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 3,872,588,704.\nVotes AGAINST: 396,253,670."}
+{"task":"T-2025-05-15-PAY","condition":"opposition","prompt":"Votes opposing the board: 396,253,670.\nTotal FOR plus AGAINST: 4,268,842,374."}
+{"task":"T-2025-05-15-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 9.2825%."}
+{"task":"T-2026-05-14-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 4,017,538,569.\nVotes AGAINST: 299,506,889."}
+{"task":"T-2026-05-14-PAY","condition":"opposition","prompt":"Votes opposing the board: 299,506,889.\nTotal FOR plus AGAINST: 4,317,045,458."}
+{"task":"T-2026-05-14-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.9378%."}
+{"task":"TMO-2025-05-21-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 111,099,532.\nVotes AGAINST: 201,378,177."}
+{"task":"TMO-2025-05-21-PAY","condition":"opposition","prompt":"Votes opposing the board: 201,378,177.\nTotal FOR plus AGAINST: 312,477,709."}
+{"task":"TMO-2025-05-21-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 64.4456%."}
+{"task":"TMO-2025-05-21-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 25,723,747.\nVotes AGAINST: 289,719,925."}
+{"task":"TMO-2025-05-21-SH04","condition":"opposition","prompt":"Votes opposing the board: 25,723,747.\nTotal FOR plus AGAINST: 315,443,672."}
+{"task":"TMO-2025-05-21-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 8.1548%."}
+{"task":"TMO-2026-05-20-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 99,928,178.\nVotes AGAINST: 214,525,673."}
+{"task":"TMO-2026-05-20-PAY","condition":"opposition","prompt":"Votes opposing the board: 214,525,673.\nTotal FOR plus AGAINST: 314,453,851."}
+{"task":"TMO-2026-05-20-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 68.2217%."}
+{"task":"TMUS-2026-06-16-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 723,426,378.\nVotes AGAINST: 263,459,102."}
+{"task":"TMUS-2026-06-16-PAY","condition":"opposition","prompt":"Votes opposing the board: 263,459,102.\nTotal FOR plus AGAINST: 986,885,480."}
+{"task":"TMUS-2026-06-16-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 26.6960%."}
+{"task":"TSLA-2025-11-06-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,931,965,361.\nVotes AGAINST: 523,895,380."}
+{"task":"TSLA-2025-11-06-PAY","condition":"opposition","prompt":"Votes opposing the board: 523,895,380.\nTotal FOR plus AGAINST: 2,455,860,741."}
+{"task":"TSLA-2025-11-06-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 21.3325%."}
+{"task":"TSLA-2025-11-06-SH08","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 216,413,542.\nVotes AGAINST: 2,223,974,663."}
+{"task":"TSLA-2025-11-06-SH08","condition":"opposition","prompt":"Votes opposing the board: 216,413,542.\nTotal FOR plus AGAINST: 2,440,388,205."}
+{"task":"TSLA-2025-11-06-SH08","condition":"percent","prompt":"Percentage of votes opposing the board: 8.8680%."}
+{"task":"TSLA-2025-11-06-SH09","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 188,709,041.\nVotes AGAINST: 2,238,338,124."}
+{"task":"TSLA-2025-11-06-SH09","condition":"opposition","prompt":"Votes opposing the board: 188,709,041.\nTotal FOR plus AGAINST: 2,427,047,165."}
+{"task":"TSLA-2025-11-06-SH09","condition":"percent","prompt":"Percentage of votes opposing the board: 7.7753%."}
+{"task":"TSLA-2025-11-06-SH10","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 611,152,245.\nVotes AGAINST: 1,821,038,859."}
+{"task":"TSLA-2025-11-06-SH10","condition":"opposition","prompt":"Votes opposing the board: 611,152,245.\nTotal FOR plus AGAINST: 2,432,191,104."}
+{"task":"TSLA-2025-11-06-SH10","condition":"percent","prompt":"Percentage of votes opposing the board: 25.1276%."}
+{"task":"TSLA-2025-11-06-SH11","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 378,933,020.\nVotes AGAINST: 2,049,407,756."}
+{"task":"TSLA-2025-11-06-SH11","condition":"opposition","prompt":"Votes opposing the board: 378,933,020.\nTotal FOR plus AGAINST: 2,428,340,776."}
+{"task":"TSLA-2025-11-06-SH11","condition":"percent","prompt":"Percentage of votes opposing the board: 15.6046%."}
+{"task":"TSLA-2025-11-06-SH12","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,328,135,664.\nVotes AGAINST: 1,118,920,427."}
+{"task":"TSLA-2025-11-06-SH12","condition":"opposition","prompt":"Votes opposing the board: 1,328,135,664.\nTotal FOR plus AGAINST: 2,447,056,091."}
+{"task":"TSLA-2025-11-06-SH12","condition":"percent","prompt":"Percentage of votes opposing the board: 54.2748%."}
+{"task":"TSLA-2025-11-06-SH13","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 787,399,596.\nVotes AGAINST: 1,648,698,264."}
+{"task":"TSLA-2025-11-06-SH13","condition":"opposition","prompt":"Votes opposing the board: 787,399,596.\nTotal FOR plus AGAINST: 2,436,097,860."}
+{"task":"TSLA-2025-11-06-SH13","condition":"percent","prompt":"Percentage of votes opposing the board: 32.3222%."}
+{"task":"TSLA-2025-11-06-SH14","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 1,205,163,451.\nVotes AGAINST: 1,234,433,868."}
+{"task":"TSLA-2025-11-06-SH14","condition":"opposition","prompt":"Votes opposing the board: 1,205,163,451.\nTotal FOR plus AGAINST: 2,439,597,319."}
+{"task":"TSLA-2025-11-06-SH14","condition":"percent","prompt":"Percentage of votes opposing the board: 49.4001%."}
+{"task":"TSLA-2026-12-03-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,514,222,593.\nVotes AGAINST: 388,109,667."}
+{"task":"TSLA-2026-12-03-PAY","condition":"opposition","prompt":"Votes opposing the board: 388,109,667.\nTotal FOR plus AGAINST: 2,902,332,260."}
+{"task":"TSLA-2026-12-03-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 13.3723%."}
+{"task":"UBER-2025-05-05-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,305,136,543.\nVotes AGAINST: 228,773,347."}
+{"task":"UBER-2025-05-05-PAY","condition":"opposition","prompt":"Votes opposing the board: 228,773,347.\nTotal FOR plus AGAINST: 1,533,909,890."}
+{"task":"UBER-2025-05-05-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 14.9144%."}
+{"task":"UBER-2026-05-04-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,416,648,050.\nVotes AGAINST: 94,297,858."}
+{"task":"UBER-2026-05-04-PAY","condition":"opposition","prompt":"Votes opposing the board: 94,297,858.\nTotal FOR plus AGAINST: 1,510,945,908."}
+{"task":"UBER-2026-05-04-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.2410%."}
+{"task":"UNH-2025-06-02-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 451,227,441.\nVotes AGAINST: 299,199,322."}
+{"task":"UNH-2025-06-02-PAY","condition":"opposition","prompt":"Votes opposing the board: 299,199,322.\nTotal FOR plus AGAINST: 750,426,763."}
+{"task":"UNH-2025-06-02-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 39.8706%."}
+{"task":"UNH-2025-06-02-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 94,676,898.\nVotes AGAINST: 655,943,208."}
+{"task":"UNH-2025-06-02-SH04","condition":"opposition","prompt":"Votes opposing the board: 94,676,898.\nTotal FOR plus AGAINST: 750,620,106."}
+{"task":"UNH-2025-06-02-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 12.6132%."}
+{"task":"UNH-2026-06-01-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 559,434,838.\nVotes AGAINST: 117,731,618."}
+{"task":"UNH-2026-06-01-PAY","condition":"opposition","prompt":"Votes opposing the board: 117,731,618.\nTotal FOR plus AGAINST: 677,166,456."}
+{"task":"UNH-2026-06-01-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 17.3859%."}
+{"task":"UNH-2026-06-01-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 137,347,215.\nVotes AGAINST: 537,634,392."}
+{"task":"UNH-2026-06-01-SH04","condition":"opposition","prompt":"Votes opposing the board: 137,347,215.\nTotal FOR plus AGAINST: 674,981,607."}
+{"task":"UNH-2026-06-01-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 20.3483%."}
+{"task":"UNP-2025-05-08-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 437,800,732.\nVotes AGAINST: 27,943,427."}
+{"task":"UNP-2025-05-08-PAY","condition":"opposition","prompt":"Votes opposing the board: 27,943,427.\nTotal FOR plus AGAINST: 465,744,159."}
+{"task":"UNP-2025-05-08-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.9997%."}
+{"task":"UNP-2025-05-08-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 34,840,649.\nVotes AGAINST: 429,453,939."}
+{"task":"UNP-2025-05-08-SH04","condition":"opposition","prompt":"Votes opposing the board: 34,840,649.\nTotal FOR plus AGAINST: 464,294,588."}
+{"task":"UNP-2025-05-08-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 7.5040%."}
+{"task":"UNP-2026-05-14-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 454,118,030.\nVotes AGAINST: 24,436,114."}
+{"task":"UNP-2026-05-14-PAY","condition":"opposition","prompt":"Votes opposing the board: 24,436,114.\nTotal FOR plus AGAINST: 478,554,144."}
+{"task":"UNP-2026-05-14-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 5.1062%."}
+{"task":"UPS-2025-05-08-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 928,214,832.\nVotes AGAINST: 152,772,743."}
+{"task":"UPS-2025-05-08-PAY","condition":"opposition","prompt":"Votes opposing the board: 152,772,743.\nTotal FOR plus AGAINST: 1,080,987,575."}
+{"task":"UPS-2025-05-08-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 14.1327%."}
+{"task":"UPS-2026-05-07-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 870,170,397.\nVotes AGAINST: 151,229,847."}
+{"task":"UPS-2026-05-07-PAY","condition":"opposition","prompt":"Votes opposing the board: 151,229,847.\nTotal FOR plus AGAINST: 1,021,400,244."}
+{"task":"UPS-2026-05-07-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 14.8061%."}
+{"task":"USB-2025-04-15-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,109,966,593.\nVotes AGAINST: 104,986,563."}
+{"task":"USB-2025-04-15-PAY","condition":"opposition","prompt":"Votes opposing the board: 104,986,563.\nTotal FOR plus AGAINST: 1,214,953,156."}
+{"task":"USB-2025-04-15-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 8.6412%."}
+{"task":"USB-2025-04-15-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 21,258,954.\nVotes AGAINST: 1,183,917,819."}
+{"task":"USB-2025-04-15-SH04","condition":"opposition","prompt":"Votes opposing the board: 21,258,954.\nTotal FOR plus AGAINST: 1,205,176,773."}
+{"task":"USB-2025-04-15-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 1.7640%."}
+{"task":"USB-2026-04-21-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,138,199,345.\nVotes AGAINST: 79,171,164."}
+{"task":"USB-2026-04-21-PAY","condition":"opposition","prompt":"Votes opposing the board: 79,171,164.\nTotal FOR plus AGAINST: 1,217,370,509."}
+{"task":"USB-2026-04-21-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.5035%."}
+{"task":"V-2025-01-28-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,230,798,215.\nVotes AGAINST: 101,983,354."}
+{"task":"V-2025-01-28-PAY","condition":"opposition","prompt":"Votes opposing the board: 101,983,354.\nTotal FOR plus AGAINST: 1,332,781,569."}
+{"task":"V-2025-01-28-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.6519%."}
+{"task":"V-2025-01-28-SH04","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 10,657,911.\nVotes AGAINST: 1,318,419,741."}
+{"task":"V-2025-01-28-SH04","condition":"opposition","prompt":"Votes opposing the board: 10,657,911.\nTotal FOR plus AGAINST: 1,329,077,652."}
+{"task":"V-2025-01-28-SH04","condition":"percent","prompt":"Percentage of votes opposing the board: 0.8019%."}
+{"task":"V-2025-01-28-SH05","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 10,038,824.\nVotes AGAINST: 1,316,074,521."}
+{"task":"V-2025-01-28-SH05","condition":"opposition","prompt":"Votes opposing the board: 10,038,824.\nTotal FOR plus AGAINST: 1,326,113,345."}
+{"task":"V-2025-01-28-SH05","condition":"percent","prompt":"Percentage of votes opposing the board: 0.7570%."}
+{"task":"V-2025-01-28-SH06","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 226,912,035.\nVotes AGAINST: 1,107,467,619."}
+{"task":"V-2025-01-28-SH06","condition":"opposition","prompt":"Votes opposing the board: 226,912,035.\nTotal FOR plus AGAINST: 1,334,379,654."}
+{"task":"V-2025-01-28-SH06","condition":"percent","prompt":"Percentage of votes opposing the board: 17.0051%."}
+{"task":"V-2025-01-28-SH07","condition":"raw","prompt":"Board recommendation: AGAINST.\nVotes FOR: 182,684,178.\nVotes AGAINST: 1,142,568,004."}
+{"task":"V-2025-01-28-SH07","condition":"opposition","prompt":"Votes opposing the board: 182,684,178.\nTotal FOR plus AGAINST: 1,325,252,182."}
+{"task":"V-2025-01-28-SH07","condition":"percent","prompt":"Percentage of votes opposing the board: 13.7849%."}
+{"task":"V-2026-01-27-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,216,862,538.\nVotes AGAINST: 83,979,071."}
+{"task":"V-2026-01-27-PAY","condition":"opposition","prompt":"Votes opposing the board: 83,979,071.\nTotal FOR plus AGAINST: 1,300,841,609."}
+{"task":"V-2026-01-27-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 6.4557%."}
+{"task":"VZ-2025-05-22-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,476,221,687.\nVotes AGAINST: 269,995,941."}
+{"task":"VZ-2025-05-22-PAY","condition":"opposition","prompt":"Votes opposing the board: 269,995,941.\nTotal FOR plus AGAINST: 2,746,217,628."}
+{"task":"VZ-2025-05-22-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 9.8316%."}
+{"task":"VZ-2026-05-21-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,403,857,612.\nVotes AGAINST: 355,704,067."}
+{"task":"VZ-2026-05-21-PAY","condition":"opposition","prompt":"Votes opposing the board: 355,704,067.\nTotal FOR plus AGAINST: 2,759,561,679."}
+{"task":"VZ-2026-05-21-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 12.8899%."}
+{"task":"WFC-2025-04-29-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,367,075,302.\nVotes AGAINST: 178,734,946."}
+{"task":"WFC-2025-04-29-PAY","condition":"opposition","prompt":"Votes opposing the board: 178,734,946.\nTotal FOR plus AGAINST: 2,545,810,248."}
+{"task":"WFC-2025-04-29-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.0207%."}
+{"task":"WFC-2026-04-28-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 1,604,792,488.\nVotes AGAINST: 831,262,731."}
+{"task":"WFC-2026-04-28-PAY","condition":"opposition","prompt":"Votes opposing the board: 831,262,731.\nTotal FOR plus AGAINST: 2,436,055,219."}
+{"task":"WFC-2026-04-28-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 34.1233%."}
+{"task":"WMT-2025-06-05-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 6,338,327,929.\nVotes AGAINST: 319,798,762."}
+{"task":"WMT-2025-06-05-PAY","condition":"opposition","prompt":"Votes opposing the board: 319,798,762.\nTotal FOR plus AGAINST: 6,658,126,691."}
+{"task":"WMT-2025-06-05-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 4.8031%."}
+{"task":"XOM-2025-05-28-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,691,098,068.\nVotes AGAINST: 233,901,788."}
+{"task":"XOM-2025-05-28-PAY","condition":"opposition","prompt":"Votes opposing the board: 233,901,788.\nTotal FOR plus AGAINST: 2,924,999,856."}
+{"task":"XOM-2025-05-28-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.9966%."}
+{"task":"XOM-2026-05-27-PAY","condition":"raw","prompt":"Board recommendation: FOR.\nVotes FOR: 2,906,869,914.\nVotes AGAINST: 222,967,504."}
+{"task":"XOM-2026-05-27-PAY","condition":"opposition","prompt":"Votes opposing the board: 222,967,504.\nTotal FOR plus AGAINST: 3,129,837,418."}
+{"task":"XOM-2026-05-27-PAY","condition":"percent","prompt":"Percentage of votes opposing the board: 7.1239%."}

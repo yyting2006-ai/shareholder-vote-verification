@@ -1,0 +1,10 @@
+model,condition,n,correct,wrong,miss,false,unknown,invalid
+llama,opposition,375,321,54,48,6,0,0
+llama,percent,375,373,2,2,0,0,0
+llama,raw,375,189,186,18,168,0,0
+phi,opposition,375,60,315,0,315,0,0
+phi,percent,375,289,0,0,0,86,86
+phi,raw,375,48,327,0,327,0,0
+qwen,opposition,375,100,275,3,272,0,0
+qwen,percent,375,375,0,0,0,0,0
+qwen,raw,375,181,194,18,176,0,0

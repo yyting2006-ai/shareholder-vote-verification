@@ -1,0 +1,9 @@
+sample,arm,correct,false,unknown
+primary,A,0,89,7
+primary,B,7,14,75
+primary,C,0,88,8
+primary,D,8,18,70
+replication,A,1,90,5
+replication,C,0,84,12
+replication,D,11,7,78
+replication,E,9,21,66

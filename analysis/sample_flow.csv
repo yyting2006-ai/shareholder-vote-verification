@@ -1,0 +1,5 @@
+group,frame_companies,candidate_document_pairs,matched_issuers,exclusions,exclusion_unit,retained_proposals,retained_meetings,retained_issuers
+data,100,488,100,263,proposal,1059,426,94
+external,200,199,196,10,firm,190,190,190
+reserve,200,399,197,23,document pair,376,376,194
+mid,400,401,391,24,document pair,377,377,377

@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-17T14:03:18.259210+00:00",
+  "files": {
+    "external/frame.csv": "42f4dd37030e58dd004458946556ce1dc2dcd2939344406685d3b36dc2023008",
+    "protocol/extension.md": "b19e7a1b585d86d8ad4aaf5027cad31067fe759bef31d266ea6273c41c8e5f5e",
+    "code/external_collect.py": "32306917c7bf1715473ee49a423be538fe10b1d18b16f06d1d234c2bd7eec2fb"
+  }
+}

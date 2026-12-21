@@ -1,0 +1,201 @@
+position,cik,symbol,issuer,industry
+201,1757898,STE,Steris,Health Care
+202,1534701,PSX,Phillips 66,Energy
+203,1090872,A,Agilent Technologies,Health Care
+204,5272,AIG,American International Group,Financials
+205,1393052,VEEV,Veeva Systems,Health Care
+206,1381197,IBKR,Interactive Brokers,Financials
+207,1510295,MPC,Marathon Petroleum,Energy
+208,49826,ITW,Illinois Tool Works,Industrials
+209,769397,ADSK,Autodesk,Information Technology
+210,912595,MAA,Mid-America Apartment Communities,Real Estate
+211,815556,FAST,Fastenal,Industrials
+212,1045609,PLD,Prologis,Real Estate
+213,8670,ADP,Automatic Data Processing,Industrials
+214,8818,AVY,Avery Dennison,Materials
+215,866787,AZO,AutoZone,Consumer Discretionary
+216,1506307,KMI,Kinder Morgan,Energy
+217,45012,HAL,Halliburton,Energy
+218,34903,FRT,Federal Realty Investment Trust,Real Estate
+219,1579241,ALLE,Allegion,Industrials
+220,831259,FCX,Freeport-McMoRan,Materials
+221,1396009,VMC,Vulcan Materials Company,Materials
+222,906163,NVR,"NVR, Inc.",Consumer Discretionary
+223,1113169,TROW,T. Rowe Price,Financials
+224,1137789,STX,Seagate Technology,Information Technology
+225,1682852,MRNA,Moderna,Health Care
+226,765880,DOC,Healthpeak Properties,Real Estate
+227,1058090,CMG,Chipotle Mexican Grill,Consumer Discretionary
+228,1067701,URI,United Rentals,Industrials
+229,1133421,NOC,Northrop Grumman,Industrials
+230,723254,CTAS,Cintas,Industrials
+231,935703,DLTR,Dollar Tree,Consumer Staples
+232,711404,COO,Cooper Companies (The),Health Care
+233,947484,ACGL,Arch Capital Group,Financials
+234,899051,ALL,Allstate,Financials
+235,1539838,FANG,Diamondback Energy,Energy
+236,74208,UDR,"UDR, Inc.",Real Estate
+237,1110803,ILMN,"Illumina, Inc.",Health Care
+238,1690820,CVNA,Carvana,Consumer Discretionary
+239,1324424,EXPE,Expedia Group,Consumer Discretionary
+240,1524472,XYL,Xylem Inc.,Industrials
+241,1099800,EW,Edwards Lifesciences,Health Care
+242,832101,IEX,IDEX Corporation,Industrials
+243,896159,CB,Chubb Limited,Financials
+244,1002910,AEE,Ameren,Utilities
+245,2082247,FDXF,FedEx Freight,Industrials
+246,883241,SNPS,Synopsys,Information Technology
+247,33213,EQT,EQT Corporation,Energy
+248,773840,HON,Honeywell Technologies,Industrials
+249,80661,PGR,Progressive Corporation,Financials
+250,916365,TSCO,Tractor Supply,Consumer Discretionary
+251,1101239,EQIX,Equinix,Real Estate
+252,943819,RMD,ResMed,Health Care
+253,79879,PPG,PPG Industries,Materials
+254,109198,TJX,TJX Companies,Consumer Discretionary
+255,740260,VTR,Ventas,Real Estate
+256,827054,MCHP,Microchip Technology,Information Technology
+257,37996,F,Ford Motor Company,Consumer Discretionary
+258,1297996,DLR,Digital Realty,Real Estate
+259,900075,CPRT,Copart,Industrials
+260,1097864,ON,ON Semiconductor,Information Technology
+261,1442145,VRSK,Verisk Analytics,Industrials
+262,864749,TRMB,Trimble Inc.,Information Technology
+263,1097149,ALGN,Align Technology,Health Care
+264,731802,ATO,Atmos Energy,Utilities
+265,1967680,VLTO,Veralto,Industrials
+266,820313,APH,Amphenol,Information Technology
+267,1868275,CEG,Constellation Energy,Utilities
+268,1403568,ULTA,Ulta Beauty,Consumer Discretionary
+269,788784,PEG,Public Service Enterprise Group,Utilities
+270,72331,NDSN,Nordson Corporation,Industrials
+271,1136869,ZBH,Zimmer Biomet,Health Care
+272,914208,IVZ,Invesco,Financials
+273,107263,WMB,Williams Companies,Energy
+274,759944,CFG,Citizens Financial Group,Financials
+275,779152,JKHY,Jack Henry & Associates,Financials
+276,820318,COHR,Coherent Corp.,Information Technology
+277,1111711,NI,NiSource,Utilities
+278,1324404,CF,CF Industries,Materials
+279,72741,ES,Eversource Energy,Utilities
+280,89800,SHW,Sherwin-Williams,Materials
+281,915913,ALB,Albemarle Corporation,Materials
+282,766704,WELL,Welltower,Real Estate
+283,946581,TTWO,Take-Two Interactive,Communication Services
+284,789570,MGM,MGM Resorts,Consumer Discretionary
+285,1393311,PSA,Public Storage,Real Estate
+286,24741,GLW,Corning Inc.,Information Technology
+287,52988,J,Jacobs Solutions,Industrials
+288,1041061,YUM,Yum! Brands,Consumer Discretionary
+289,1100682,CRL,Charles River Laboratories,Health Care
+290,91142,AOS,A. O. Smith,Industrials
+291,1660134,OKTA,"Okta, Inc.",Information Technology
+292,1659166,FTV,Fortive,Industrials
+293,1260221,TDG,TransDigm Group,Industrials
+294,1043277,CHRW,C.H. Robinson,Industrials
+295,65984,ETR,Entergy,Utilities
+296,21076,CLX,Clorox,Consumer Staples
+297,1466258,TT,Trane Technologies,Industrials
+298,2089271,HONA,Honeywell Aerospace,Industrials
+299,1156375,CME,CME Group,Financials
+300,874766,HIG,Hartford (The),Financials
+301,2128626,VYLR,Vylor,Consumer Staples
+302,60086,L,Loews Corporation,Financials
+303,764622,PNW,Pinnacle West Capital,Utilities
+304,1037038,RL,Ralph Lauren Corporation,Consumer Discretionary
+305,866374,FLEX,Flex Ltd.,Information Technology
+306,1048695,FFIV,"F5, Inc.",Information Technology
+307,1402057,CDW,CDW Corporation,Information Technology
+308,927653,MCK,McKesson,Health Care
+309,943452,WAB,Wabtec,Industrials
+310,105770,WST,West Pharmaceutical Services,Health Care
+311,1792789,DASH,DoorDash,Consumer Discretionary
+312,10795,BDX,Becton Dickinson,Health Care
+313,1645590,HPE,Hewlett Packard Enterprise,Information Technology
+314,11544,WRB,W. R. Berkley Corporation,Financials
+315,728535,JBHT,J.B. Hunt,Industrials
+316,1022079,DGX,Quest Diagnostics,Health Care
+317,1130310,CNP,CenterPoint Energy,Utilities
+318,746515,EXPD,Expeditors International,Industrials
+319,92230,TFC,Truist Financial,Financials
+320,1754301,FOX,Fox Corporation (Class B),Communication Services
+321,745732,ROST,Ross Stores,Consumer Discretionary
+322,749251,IT,Gartner,Information Technology
+323,878927,ODFL,Old Dominion,Industrials
+324,1050915,PWR,Quanta Services,Industrials
+325,1748790,AMCR,Amcor,Materials
+326,1633917,PYPL,PayPal,Financials
+327,1013237,FDS,FactSet,Financials
+328,27419,TGT,Target Corporation,Consumer Staples
+329,813672,CDNS,Cadence Design Systems,Information Technology
+330,1585689,HLT,Hilton Worldwide,Consumer Discretionary
+331,1123360,GPN,Global Payments,Financials
+332,4127,SWKS,Skyworks Solutions,Information Technology
+333,1564708,NWS,News Corp (Class B),Communication Services
+334,2058873,Q,Qnity Electronics,Information Technology
+335,62709,MRSH,Marsh McLennan,Financials
+336,1116132,TPR,"Tapestry, Inc.",Consumer Discretionary
+337,2005951,SW,Smurfit Westrock,Materials
+338,936395,CIEN,Ciena,Information Technology
+339,1013871,NRG,NRG Energy,Utilities
+340,1404912,KKR,KKR & Co.,Financials
+341,1637459,KHC,Kraft Heinz,Consumer Staples
+342,33185,EFX,Equifax,Industrials
+343,860730,HCA,HCA Healthcare,Health Care
+344,1571949,ICE,Intercontinental Exchange,Financials
+345,1035983,FIX,Comfort Systems USA,Industrials
+346,38777,BEN,Franklin Resources,Financials
+347,1300514,LVS,Las Vegas Sands,Consumer Discretionary
+348,47217,HPQ,HP Inc.,Information Technology
+349,1792044,VTRS,Viatris,Health Care
+350,1335258,LYV,Live Nation Entertainment,Communication Services
+351,26172,CMI,Cummins,Industrials
+352,715957,D,Dominion Energy,Utilities
+353,1063761,SPG,Simon Property Group,Real Estate
+354,1805284,RKT,Rocket Companies,Financials
+355,1408198,MSCI,MSCI,Financials
+356,1109357,EXC,Exelon,Utilities
+357,1751008,APP,AppLovin,Communication Services
+358,1071739,CNC,Centene Corporation,Health Care
+359,702165,NSC,Norfolk Southern,Industrials
+360,1561550,DDOG,Datadog,Information Technology
+361,1099219,MET,MetLife,Financials
+362,849395,CRH,CRH plc,Materials
+363,1094285,TDY,Teledyne Technologies,Information Technology
+364,874716,IDXX,Idexx Laboratories,Health Care
+365,49071,HUM,Humana,Health Care
+366,202058,LHX,L3Harris,Industrials
+367,1156039,ELV,Elevance Health,Health Care
+368,1633978,LITE,Lumentum,Information Technology
+369,1022671,STLD,Steel Dynamics,Materials
+370,1781335,OTIS,Otis Worldwide,Industrials
+371,1035002,VLO,Valero Energy,Energy
+372,75677,PKG,Packaging Corporation of America,Materials
+373,1274494,FSLR,First Solar,Information Technology
+374,86312,TRV,Travelers Companies (The),Financials
+375,75362,PCAR,Paccar,Industrials
+376,872589,REGN,Regeneron Pharmaceuticals,Health Care
+377,277135,GWW,W. W. Grainger,Industrials
+378,1289490,EXR,Extra Space Storage,Real Estate
+379,1415404,ECHO,EchoStar,Communication Services
+380,1957132,SN,SharkNinja,Consumer Discretionary
+381,875045,BIIB,Biogen,Health Care
+382,1609711,GDDY,GoDaddy,Information Technology
+383,1086222,AKAM,Akamai Technologies,Information Technology
+384,1267238,AIZ,Assurant,Financials
+385,47111,HSY,Hershey Company (The),Consumer Staples
+386,310764,SYK,Stryker Corporation,Health Care
+387,1091667,CHTR,Charter Communications,Communication Services
+388,1447669,TWLO,Twilio,Information Technology
+389,6281,ADI,Analog Devices,Information Technology
+390,1674101,VRT,Vertiv,Industrials
+391,1280452,MPWR,Monolithic Power Systems,Information Technology
+392,1601046,KEYS,Keysight Technologies,Information Technology
+393,1964738,SOLV,Solventum,Health Care
+394,1034054,SBAC,SBA Communications,Real Estate
+395,1285785,MOS,Mosaic Company (The),Materials
+396,1418135,KDP,Keurig Dr Pepper,Consumer Staples
+397,68505,MSI,Motorola Solutions,Information Technology
+398,1551182,ETN,Eaton Corporation,Industrials
+399,1692819,VST,Vistra Corp.,Utilities
+400,51253,IFF,International Flavors & Fragrances,Materials

@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-17T14:13:57.477635+00:00",
+  "completed_short": 2369,
+  "files": {
+    "code/external_read.py": "ac7ed6990863a834b987f91bd3a4e06408a8db27853a71be17172383bfbb899e",
+    "code/external_verify.py": "f6b2cf8f0771f73e2b86c6910c10eda69b0fcff8390387a762177f85f7924b06",
+    "code/external_finish.py": "30efa2e78c044452954bc2ce03bf9d1d4ce0f73198dbc4bef600d5b4c38f090f",
+    "code/extra.py": "da8de19f982d32e87c83aa61fb5f1ecc53edb12dcb60b1c61d34c22a13647875",
+    "protocol/sensitivity.md": "c4bf2febbd9e4414b37ba9ef0b6d612798fddde729b27f841adf6fcf619362a5",
+    "external/inputs.jsonl": "d42cf6b53513cd0fc063964878e4b479025331ad51534491be05b1f3d6b2a67d",
+    "external/items.jsonl": "5094eef94a9ccc97d529370babaecf9d0c22dbf84eaec4e2c42cc39369908a14",
+    "external/evidence.json": "1691b41982b15a19478c510ebc5591099b94c7c3b7b95c480cf2c97c80394039",
+    "sensitivity/inputs.jsonl": "924534d112d9cbbc4f6bef2afa7b17aa3e88570edccd9a3368e3a19df7faa93e"
+  }
+}

@@ -1,0 +1,11 @@
+position,cik,symbol,issuer,industry,reason
+31,319201,KLAC,KLA Corporation,Information Technology,fractional ballot weights outside integer schema
+48,2041610,SKYD,Skydance,Communication Services,no linked annual pay vote in Item 5.07
+65,922621,ERIE,Erie Indemnity,Financials,no pair in filing window
+84,1811074,TPL,Texas Pacific Land Corporation,Energy,no pair in filing window
+103,1679788,COIN,Coinbase,Financials,no advisory pay tally in Item 5.07
+112,1176948,ARES,Ares Management,Financials,no advisory pay tally in Item 5.07
+117,1711269,EVRG,Evergy,Utilities,no pair in filing window
+122,1535527,CRWD,CrowdStrike,Information Technology,no advisory pay tally in Item 5.07
+169,1973266,TKO,TKO Group Holdings,Communication Services,no advisory pay tally in Item 5.07
+188,1393818,BX,Blackstone Inc.,Financials,no pair in filing window

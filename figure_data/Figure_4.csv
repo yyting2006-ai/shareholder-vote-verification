@@ -1,0 +1,8 @@
+what,sample,gaps,checks,alerts,expected_count,state
+sample,later,26,16,5,3.07692307692,
+sample,external,34,7,0,0,
+sample,reserve,53,14,1,0.264150943396,
+sample,mid,65,16,3,0.738461538462,
+state,,125,0,2,,invariant
+state,,22,22,7,,conflict
+state,,31,31,0,,none

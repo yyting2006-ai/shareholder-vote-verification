@@ -1,0 +1,5 @@
+split,cut,task,for_votes,against_votes,reported_for,reported_against,wrong_action,source
+mid,0.3,ANF-2026-06-03-PAY,37441578,851288,39593508,1740606,0,https://www.sec.gov/Archives/edgar/data/1018840/000101884026000034/anf-20260603.htm
+mid,0.3,NYT-2026-04-22-PAY,754431,0,754431,1020,0,https://www.sec.gov/Archives/edgar/data/71691/000007169126000019/nyt-20260422.htm
+mid,0.3,ST-2026-06-09-PAY,128154297,6593892,129588739,5406931,0,https://www.sec.gov/Archives/edgar/data/1477294/000147729426000036/st-20260609.htm
+mid,0.3,UGI-2026-01-30-PAY,162770981,8703819,153828391,162770981,1,https://www.sec.gov/Archives/edgar/data/884614/000110465926010315/ugi-20260130x8k.htm

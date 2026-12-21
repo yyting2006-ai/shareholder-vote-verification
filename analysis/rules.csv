@@ -1,0 +1,7 @@
+split,policy,n,firms,actual,found,pairs,positive,miss,fp,cost100
+earlier,bound,684,90,155,620,615,150,8,3,6.286549707602339
+earlier,loose,684,90,155,632,632,153,2,0,1.4619883040935673
+external,bound,190,190,8,157,157,8,0,0,0.0
+external,loose,190,190,8,156,156,8,0,0,0.0
+later,bound,375,92,48,350,346,43,6,1,8.266666666666667
+later,loose,375,92,48,349,349,43,5,0,6.666666666666667

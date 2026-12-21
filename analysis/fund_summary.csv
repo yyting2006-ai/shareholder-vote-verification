@@ -1,0 +1,10 @@
+fund,split,kind,linked,split_vote,consistent,agrees,mismatch,usable,opposes,minority
+Fidelity,external,PAY,166,0,164,164,0,164,4.0,4.0
+Fidelity,later,PAY,161,0,161,161,0,161,3.0,3.0
+Fidelity,later,SH,194,0,194,194,0,194,12.0,12.0
+Vanguard,external,PAY,166,146,166,166,0,166,2.0,147.0
+Vanguard,later,PAY,161,63,161,161,0,161,1.0,63.0
+Vanguard,later,SH,194,60,194,194,0,194,7.0,65.0
+iShares,external,PAY,165,88,163,163,0,163,4.0,88.0
+iShares,later,PAY,161,82,160,160,0,160,8.0,82.0
+iShares,later,SH,194,119,187,187,0,187,6.0,120.0

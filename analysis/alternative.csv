@@ -1,0 +1,10 @@
+model,condition,n,valid_pair,missing,malformed,exact,wrong,fn,fp,loss,loss100
+llama,advice,375,375,0,0,0,375,,,,
+llama,full,375,375,0,0,252,123,2.0,46.0,56.0,14.933333333333334
+llama,sibling,277,277,0,0,0,277,,,,
+phi,advice,375,0,375,0,0,0,,,,
+phi,full,375,149,132,94,81,68,30.0,44.0,194.0,51.733333333333334
+phi,sibling,277,216,58,3,0,216,,,,
+qwen,advice,375,0,375,0,0,0,,,,
+qwen,full,375,361,14,0,324,37,2.0,8.0,18.0,4.8
+qwen,sibling,277,208,69,0,0,208,,,,

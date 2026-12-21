@@ -1,0 +1,9 @@
+{
+  "time": "2026-12-17T14:21:07.787739+00:00",
+  "files": {
+    "protocol/followup.md": "116705c7a6e6dab4111a7211386e0d6b7687b266dd498a29b86a98246d74f86a",
+    "code/followup.py": "889f6cce91e0ffa971fb9758e72d3023040359fc9d4303181ff856c9834bdca4",
+    "data/items.jsonl": "4065b19add7f200a77a330c9e79e044b141bbd973d1cd8c52348b0736dbd3add",
+    "data/pairs.csv": "5d37ad8c9570381f24a6e1b7fdcbaf8eeb75357c381292d7466dc2a6b3b87227"
+  }
+}

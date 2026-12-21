@@ -1,0 +1,3 @@
+task,company,rec,for_count,against_count,threshold,low_pct,high_pct,decision
+ANET-2025-05-30-PAY,Arista Networks,FOR,613624231,374475398,30,2.07576550072,37.8985465645,review
+CVS-2025-05-15-SH04,CVS Health,AGAINST,431195972,577886190,30,42.7315027693,97.5977970135,alert

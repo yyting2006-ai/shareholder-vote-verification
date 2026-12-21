@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-17T14:14:45.968295+00:00",
+  "completed_short": 2549,
+  "full": 0,
+  "files": {
+    "code/intervene.py": "d58e4fe8a31749a1b1532c1538d21f43890892ead1621c8d48091189c4e2f38a",
+    "protocol/counterfactual.md": "05e9002dbe484804d4491c54fa0b9c9c470767fd4a091890986b5e50caea1790",
+    "intervention/inputs.jsonl": "3673b33cc59281e8594cb2aa81614c44723c7d24d157a0fba35490ed855573df",
+    "intervention/repeat_ids.txt": "22d5c3ab336caf2c2875b270a7c661c8628a6b0d8c6d800ef3e504a9e0a538db"
+  }
+}

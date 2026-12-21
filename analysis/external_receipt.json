@@ -1,0 +1,20 @@
+[
+  {
+    "model": "qwen",
+    "requests": 190,
+    "valid": 190,
+    "sha256": "99c0240370adda6e6489b513abab7937ab0b91d5e27a9cd6f0a0ff368eb5d298"
+  },
+  {
+    "model": "phi",
+    "requests": 190,
+    "valid": 190,
+    "sha256": "129af5d8d71556ea26ada8990319d89d96dda7fa1afb1836352ec0bc8a6bae73"
+  },
+  {
+    "model": "llama",
+    "requests": 190,
+    "valid": 190,
+    "sha256": "f662ccbd774472499d261a3ec69e732ab0f503a6ebbff22a625c73ffaa74b80d"
+  }
+]
